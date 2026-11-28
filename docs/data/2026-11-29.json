@@ -3,10 +3,10 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-28T16:24:03.737Z",
+  "generatedAt": "2026-11-28T16:37:26.550Z",
   "empty": false,
   "totals": {
-    "commits": 2,
+    "commits": 3,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,14 @@
   "commits": [
     {
       "repo": "sogeisetsu/sogeisetsu",
-      "count": 2,
+      "count": 3,
       "own": true,
       "messages": [
+        {
+          "sha": "f0811d8eda38a002b24f515a7caacceabfa11879",
+          "message": "fix: 用 Create/Public 事件发现新仓，消除首轮提交漏采",
+          "ts": "2026-11-28T16:37:05Z"
+        },
         {
           "sha": "2f9c60df7312c8a385a655fc8772eb861b897a70",
           "message": "chore(providers): 同步下线商汤的 workflow 接线与文档",
@@ -28,11 +33,13 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 0,
-      "automatedBots": []
+      "automated": 1,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
     }
   ],
-  "automatedCommits": 0,
+  "automatedCommits": 1,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -171,18 +178,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "2 own commits retire the SenseTime provider wiring and configuration",
-      "summary": "In `sogeisetsu/sogeisetsu`, the author made **2 own commits** to retire the SenseTime provider. The first synchronized removal of the provider's workflow wiring and documentation. The second removed the provider's configuration, code, and regression coverage. No pull requests, issues, reviews, releases, or discussions were recorded for the day.",
+      "headline": "3 own commits plus 1 automated in sogeisetsu/sogeisetsu",
+      "summary": "**3 own commits** were made in `sogeisetsu/sogeisetsu`, plus 1 automated commit by `github-actions[bot]`. The first own commit changed new-repository discovery to use `Create`/`Public` events, preventing missed commits during the initial round. The next two commits removed SenseTime provider workflow wiring and documentation, then retired the provider's configuration, code, and regression coverage. No pull requests, issues, reviews, releases, stars, replies, state changes, or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "2 次本人提交，移除商汤 provider 的接线与配置",
-      "summary": "在 `sogeisetsu/sogeisetsu` 中，作者完成 **2 次本人提交**，下线商汤 provider。第一次提交同步移除了该 provider 的 workflow 接线与文档。第二次提交删除了其配置、代码及回归测试。当天没有 pull request、issue、review、release 或讨论记录。",
+      "headline": "sogeisetsu/sogeisetsu 有 3 次本人提交，另有 1 次自动提交",
+      "summary": "在 `sogeisetsu/sogeisetsu` 完成 **3 次本人提交**，另有 1 次由 `github-actions[bot]` 自动提交。第一次本人提交将新仓库发现方式改为使用 `Create`/`Public` 事件，避免首轮提交被漏采。随后的两次提交分别下线商汤 provider 的 workflow 接线与文档，以及移除其配置、代码和回归测试。当天没有记录到 pull request、issue、review、发布、star、回复、状态变更或讨论。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "00ac36a3e0ad0bd2c365e331a2816486c45987e1eaddcdf32aa54798c56c3998"
+  "dataHash": "ce03c68ec0e51c0a6af78811edbbc6c6910303c8ff5401aa7ad52d7f17b6e484"
 }
