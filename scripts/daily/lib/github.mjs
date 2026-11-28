@@ -6,7 +6,9 @@
  *
  * 数据源与职责：
  *   1. REST /users/:u/events/public      —— 窗口内动作级事件（PR / Issue / 评审 / 自己的评论），
- *                                          以及 PushEvent（用于发现要扫描提交历史的仓库）
+ *                                          以及仓库发现事件（PushEvent / CreateEvent / PublicEvent，
+ *                                          用于发现要扫描提交历史的仓库；新建仓库的 PublicEvent
+ *                                          可能早于 /users/:u/repos 列出它）
  *   2. REST /repos/:o/:r/commits         —— 按提交日期归属：某仓窗口内的提交历史，
  *                                          拆成用户本人（含别名，见 COMMIT_AUTHOR_ALIASES）
  *                                          vs 机器人（[bot]）两类
@@ -72,7 +74,10 @@ const TARGET_MAX = 25; // “我发起的条目”检索上限（回复 / 状态
 // AI 因此只能看到「What's Changed」的前两条，摘要全是空话 —— 放宽到 6000 覆盖常见长度。
 const NOTES_MAX = 6000;
 const EXCERPT_MAX = 200; // 回复摘录折叠空白后截断长度
-const COMMIT_SCAN_REPOS_MAX = 30; // 提交历史扫描的仓库数上限（PushEvent 仓库优先）
+const COMMIT_SCAN_REPOS_MAX = 30; // 提交历史扫描的仓库数上限（事件发现的仓库优先）
+// 能从事件流发现「该扫提交历史」的仓库类型：Push 之外还要认新仓创建 / 转公开，
+// 否则刚建好就提交的仓库会同时错过 PushEvent（事件流延迟）与 /users/repos（索引延迟）。
+const REPO_DISCOVERY_EVENTS = new Set(["PushEvent", "CreateEvent", "PublicEvent"]);
 const COMMIT_PAGES_MAX = 2; // 每仓 /commits 分页上限（per_page=100）
 const COMMIT_MSG_MAX = 160; // 提交标题（message 首行）折叠空白后的截断长度
 // 提交归属别名：同一人可能用非 GitHub 账号邮箱提交（如本地配置的 suyue@localhost），
@@ -573,7 +578,7 @@ export function identityLookup(attribution, commit) {
 
 /**
  * 按提交日期归属统计各仓窗口内的提交（不再走 PushEvent / compare —— 推送时间 ≠ 提交时间会漏计）：
- * 扫描仓库集 = (a) 窗口内 PushEvent 的仓库（优先） + (b) ownRepos 中 pushed_at ≥ 窗口起点的仓库，
+ * 扫描仓库集 = (a) 窗口内 Push/Create/Public 事件的仓库（优先） + (b) ownRepos 中 pushed_at ≥ 窗口起点的仓库，
  * 按 owner/repo 去重、上限 COMMIT_SCAN_REPOS_MAX。
  * 逐条提交判定（合并提交整体排除：parents 多于 1 个的提交在归属判定与 sha 去重之前即跳过，
  * 既不算用户本人提交、也不算机器人提交，不产生 messages）：
@@ -599,7 +604,7 @@ async function buildCommits(
 ) {
   // 本人身份集合（username + 别名，大小写不敏感）：提交归属判定用（见 COMMIT_AUTHOR_ALIASES）
   const me = new Set([username, ...COMMIT_AUTHOR_ALIASES].map((s) => String(s).toLowerCase()));
-  // --- 扫描仓库集：(a) PushEvent 仓库优先，再补 (b) 窗口内推送过的自有仓库 ---
+  // --- 扫描仓库集：(a) 事件流发现的仓库优先，再补 (b) 窗口内推送过的自有仓库 ---
   const queue = selectScanRepos(rawEvents, ownRepos, win, username);
 
   const seenSha = new Set(); // 全局 sha 去重（fork 会带来同一提交出现在多个扫描仓库的情况）
@@ -697,8 +702,9 @@ export function filterPublicRepos(list) {
 }
 
 /**
- * 提交扫描的仓库队列（纯函数，便于确定性测试）：(a) 窗口内 PushEvent 的仓库优先
- * （公共事件流本身只含公开活动），再补 (b) ownRepos 中 pushed_at ≥ 窗口起点的仓库，
+ * 提交扫描的仓库队列（纯函数，便于确定性测试）：(a) 窗口内仓库发现事件
+ * （Push/Create/Public，公共事件流本身只含公开活动）的仓库优先，
+ * 再补 (b) ownRepos 中 pushed_at ≥ 窗口起点的仓库，
  * 按 owner/repo 去重、上限 COMMIT_SCAN_REPOS_MAX。返回 [{ owner, repoName, full }]。
  */
 export function selectScanRepos(rawEvents, ownRepos, win, username) {
@@ -712,7 +718,7 @@ export function selectScanRepos(rawEvents, ownRepos, win, username) {
     queue.push({ owner: m[1], repoName: m[2], full });
   };
   for (const ev of rawEvents || []) {
-    if (ev.type !== "PushEvent" || !inWindow(tsOf(ev.created_at), win)) continue;
+    if (!REPO_DISCOVERY_EVENTS.has(ev.type) || !inWindow(tsOf(ev.created_at), win)) continue;
     addRepo(ev.repo && ev.repo.name); // (a)
   }
   for (const r of ownRepos || []) {

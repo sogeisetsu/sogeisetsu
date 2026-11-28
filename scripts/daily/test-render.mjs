@@ -1030,6 +1030,8 @@ check("repos: 私有 / internal / 窗口外仓库都不进提交扫描队列", (
   const events = [
     { type: "PushEvent", created_at: "2026-10-03T09:00:00Z", repo: { name: "someone-else/their-repo" } },
     { type: "PushEvent", created_at: "2026-10-01T09:00:00Z", repo: { name: "out/of-window" } },
+    { type: "PublicEvent", created_at: "2026-10-03T09:00:00Z", repo: { name: "me/just-published" } },
+    { type: "CreateEvent", created_at: "2026-10-03T09:00:00Z", repo: { name: "me/just-created" } },
     { type: "IssuesEvent", created_at: "2026-10-03T09:00:00Z", repo: { name: "ignored/wrong-type" } },
   ];
   const queue = selectScanRepos(events, ownRepos, win, "me");
@@ -1045,6 +1047,8 @@ check("repos: 私有 / internal / 窗口外仓库都不进提交扫描队列", (
     ["queueNoOld", !names.includes("me/old-repo")],
     ["queueHasPublic", names.includes("me/public-repo")],
     ["queueHasPushedEvent", names.includes("someone-else/their-repo")],
+    ["queueHasPublicEvent", names.includes("me/just-published")],
+    ["queueHasCreateEvent", names.includes("me/just-created")],
     ["queueNoOutOfWindow", !names.includes("out/of-window")],
     ["queueNoWrongType", !names.includes("ignored/wrong-type")],
     ["queueShape", queue.every((q) => q.owner && q.repoName && q.full === `${q.owner}/${q.repoName}`)],
