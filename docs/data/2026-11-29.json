@@ -3,7 +3,7 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-28T21:45:58.152Z",
+  "generatedAt": "2026-11-28T22:51:18.762Z",
   "empty": false,
   "totals": {
     "commits": 3,
@@ -33,13 +33,13 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 7,
+      "automated": 8,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 7,
+  "automatedCommits": 8,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -178,18 +178,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "3 own commits plus 7 automated commits in sogeisetsu/sogeisetsu",
-      "summary": "**3 own commits** were made in `sogeisetsu/sogeisetsu`, plus 7 automated commits by `github-actions[bot]`. The own commits changed repository discovery to use Create/Public events so first-round commits are no longer missed. They also removed SenseTime workflow wiring and documentation, then retired the SenseTime provider configuration, code, and regression coverage. No pull requests, issues, reviews, or releases were recorded on 2026-11-29.",
+      "headline": "3 own commits plus 8 automated by github-actions[bot] in sogeisetsu/sogeisetsu",
+      "summary": "The day produced **3** own commits and 8 automated commits by `github-actions[bot]`, all in `sogeisetsu/sogeisetsu`. The first commit switched to using Create/Public events to discover new repositories, eliminating the initial-commit gap. The next two commits removed the SenseTime provider entirely — syncing down its workflow wiring and documentation, then deleting its configuration, code, and regression tests. No pull requests, issues, reviews, releases, or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "sogeisetsu/sogeisetsu 完成 3 次本人提交，另有 7 次自动提交",
-      "summary": "在 `sogeisetsu/sogeisetsu` 完成 **3 次本人提交**，另有 7 次由 `github-actions[bot]` 自动提交。本人提交将新仓库发现逻辑改为使用 Create/Public 事件，避免漏采首轮提交。随后下线了商汤的 workflow 接线与文档，并移除商汤 provider 的配置、代码及回归测试。2026-11-29 未记录 pull request、issue、review 或发布。",
+      "headline": "3 次本人提交，另有 8 次由 github-actions[bot] 自动提交，均在 sogeisetsu/sogeisetsu",
+      "summary": "当天完成 **3** 次本人提交，另有 8 次由 `github-actions[bot]` 自动提交，全部在 `sogeisetsu/sogeisetsu`。首个提交改用 Create/Public 事件发现新仓库，消除首轮提交漏采。随后两个提交彻底下线商汤 provider：先同步移除其工作流接线与文档，再删除配置、代码与回归测试。当天无拉取请求、Issue、代码审查、发版或讨论记录。",
       "releaseNotes": []
     }
   },
-  "aiProvider": "nvidia-minimax-flash",
-  "aiModel": "minimaxai/minimax-m3.1-flash",
+  "aiProvider": "nvidia-nemotron-ultra",
+  "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "8aa3a50d840dc1fed300a2858c3abd9ca504e4d4f70e61b8c2b2132a9651fce6"
+  "dataHash": "b3a9cb3c6f30a8e920ee37152f41912c99cf0619bc882445ade48fbb1a1dbd5d"
 }
