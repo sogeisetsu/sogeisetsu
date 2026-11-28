@@ -3,17 +3,17 @@
 ![GitHub activity over the last 30 days](./assets/30-day-activity.svg)
 
 <!--START:activity-->
-_Updated automatically: 2026-11-28_
+_Updated automatically: 2026-11-29_
 
 <details><summary>🔨 Owned repos</summary>
 
-- 📝 Pushed 99 commits to `sogeisetsu/opencode-agent-sandbox`
-- 📝 Pushed 86 commits to `sogeisetsu/subagent-preset-select`
+- 📝 Pushed 103 commits to `sogeisetsu/subagent-preset-select`
+- 📝 Pushed 98 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 54 commits to `sogeisetsu/pixel-logo-toolkit`
-- 📝 Pushed 52 commits to `sogeisetsu/opencode-skill-management`
+- 📝 Pushed 43 commits to `sogeisetsu/opencode-skill-management`
 - 📝 Pushed 30 commits to `sogeisetsu/dsh-openchamber-plugins`
-- 📝 Pushed 29 commits to `sogeisetsu/opencode-go-model-picker`
-- 📝 Pushed 17 commits to `sogeisetsu/sogeisetsu`
+- 📝 Pushed 19 commits to `sogeisetsu/opencode-go-model-picker`
+- 📝 Pushed 16 commits to `sogeisetsu/sogeisetsu`
 - 📝 Pushed 11 commits to `sogeisetsu/dsh-ecosystem-report`
 - 📝 Pushed 3 commits to `sogeisetsu/sopen-translate`
 - 📝 Pushed 1 commit to `sogeisetsu/myBlog`
@@ -23,8 +23,6 @@ _Updated automatically: 2026-11-28_
 <details><summary>🌐 Contributed to</summary>
 
 - 🐛 Opened issue [\[Shortcut Guide\] Hold-Win activation throws NullReferenceException and shows nothing when the runner process cannot be inspected](https://github.com/microsoft/PowerToys/issues/52004) in `microsoft/PowerToys`
-- 💬 Commented on [openchamber/openchamber#5879](https://github.com/openchamber/openchamber/issues/5879): Storage management: see which temp files a task produced, where they are, and clear them
-- 🐛 Opened issue [\[Bug\] Settings > MCP omits the Console MCP server that OpenCode adds at runtime](https://github.com/openchamber/openchamber/issues/5935) in `openchamber/openchamber`
 
 </details>
 <!--END:activity-->
