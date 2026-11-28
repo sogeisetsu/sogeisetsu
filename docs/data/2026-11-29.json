@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-29",
+  "windowStart": "2026-11-29T00:00:00+08:00",
+  "windowEnd": "2026-11-30T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-11-28T16:24:03.737Z",
+  "empty": false,
+  "totals": {
+    "commits": 2,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "2f9c60df7312c8a385a655fc8772eb861b897a70",
+          "message": "chore(providers): 同步下线商汤的 workflow 接线与文档",
+          "ts": "2026-11-28T16:22:45Z"
+        },
+        {
+          "sha": "327b14336b5442e66c0bc478c9cb6188c1bd53c6",
+          "message": "chore(providers): 下线商汤 provider 的配置、代码与回归",
+          "ts": "2026-11-28T16:22:45Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [],
+  "ai": {
+    "en": {
+      "headline": "2 own commits retire the SenseTime provider wiring and configuration",
+      "summary": "In `sogeisetsu/sogeisetsu`, the author made **2 own commits** to retire the SenseTime provider. The first synchronized removal of the provider's workflow wiring and documentation. The second removed the provider's configuration, code, and regression coverage. No pull requests, issues, reviews, releases, or discussions were recorded for the day.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "2 次本人提交，移除商汤 provider 的接线与配置",
+      "summary": "在 `sogeisetsu/sogeisetsu` 中，作者完成 **2 次本人提交**，下线商汤 provider。第一次提交同步移除了该 provider 的 workflow 接线与文档。第二次提交删除了其配置、代码及回归测试。当天没有 pull request、issue、review、release 或讨论记录。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
+  "aiFailure": null,
+  "dataHash": "00ac36a3e0ad0bd2c365e331a2816486c45987e1eaddcdf32aa54798c56c3998"
+}

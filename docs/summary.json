@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-10-29",
-  "windowEnd": "2026-11-27",
+  "windowStart": "2026-10-30",
+  "windowEnd": "2026-11-28",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-28T14:43:45.517Z",
+  "generatedAt": "2026-11-28T16:24:55.104Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 229,
+    "commits": 287,
     "prs": 1,
     "issues": 3,
     "reviews": 0
   },
-  "automatedCommits": 577,
+  "automatedCommits": 578,
   "sources": {
-    "2026-10-29": "daily",
     "2026-10-30": "daily",
     "2026-10-31": "daily",
     "2026-11-01": "daily",
@@ -45,11 +44,12 @@
     "2026-11-24": "daily",
     "2026-11-25": "daily",
     "2026-11-26": "daily",
-    "2026-11-27": "daily"
+    "2026-11-27": "daily",
+    "2026-11-28": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "47125bdbec8574683ae6ec6b3eeb1b5d16942a6ae3c5ff0fe6d70d8bb3622962",
+  "dataHash": "2b8e45e68dc7a0584cebaf649685bf56bdc5cbc19d6947152a985da96ba547ba",
   "ai": {
     "en": {
       "headline": "221 own commits across 11 repos, 7 releases, and one open PR",

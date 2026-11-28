@@ -3,10 +3,10 @@
   "windowStart": "2026-11-28T00:00:00+08:00",
   "windowEnd": "2026-11-29T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-28T14:42:18.814Z",
+  "generatedAt": "2026-11-28T16:23:01.082Z",
   "empty": false,
   "totals": {
-    "commits": 49,
+    "commits": 58,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,54 @@
   "commits": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "count": 47,
+      "count": 56,
       "own": true,
       "messages": [
+        {
+          "sha": "c8c6809bee8335bbf61e1412d8f6d2d8ee8b5cf5",
+          "message": "docs: use a natural Chinese license line",
+          "ts": "2026-11-28T15:57:51Z"
+        },
+        {
+          "sha": "fc832a637884a445030198b48ffbcd10fc0c5c8d",
+          "message": "docs: align both READMEs and add the bundle override example",
+          "ts": "2026-11-28T15:57:08Z"
+        },
+        {
+          "sha": "25ca28b3b6a6600cb41f9c2e4dd48c873fbd128b",
+          "message": "docs: state Lead is standard with one change and use the full npm spec",
+          "ts": "2026-11-28T15:36:30Z"
+        },
+        {
+          "sha": "6e11d23f336c5bc78b1a253d2a5a97830aa42e1a",
+          "message": "feat(presets): give each preset its own icon",
+          "ts": "2026-11-28T15:29:30Z"
+        },
+        {
+          "sha": "47786185490c7271bc530bac66f417fff3212f7b",
+          "message": "docs: clarify custom preset requirements and the desktop profile",
+          "ts": "2026-11-28T15:29:30Z"
+        },
+        {
+          "sha": "6a899c857db058b365205114a8352fa757ea8134",
+          "message": "docs: clean up the READMEs per final review",
+          "ts": "2026-11-28T15:22:01Z"
+        },
+        {
+          "sha": "1a45b7c640e72ee59d770e7094c2fbd8e66178a0",
+          "message": "docs: restructure the READMEs as standard user documentation",
+          "ts": "2026-11-28T15:15:38Z"
+        },
+        {
+          "sha": "0b4d89f0687f2d152cf1cff0df9c4386c59b0d6b",
+          "message": "docs: center the READMEs on Lead and the presets it can assign",
+          "ts": "2026-11-28T15:10:44Z"
+        },
+        {
+          "sha": "9474edee49d2507370a5fa2159247c2dfb61e528",
+          "message": "docs: rewrite the READMEs after an independent review",
+          "ts": "2026-11-28T15:01:42Z"
+        },
         {
           "sha": "3a3a78b44b3493406e8368cb008d0e062166a257",
           "message": "docs: tighten the README opening to three sentences",
@@ -272,13 +317,13 @@
           "ts": "2026-11-28T14:40:21Z"
         }
       ],
-      "automated": 17,
+      "automated": 19,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 17,
+  "automatedCommits": 19,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -316,7 +361,13 @@
       "notes": "# v1.2.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **核心能力**：新增的 `Lead` 智能体预设，让主智能体在调用 `subagent` 时通过 `agent_preset` 为它派生的每个子智能体指定不同的预设（`worker` / `reader` / `cordis`）；不传该参数时，子智能体继承父智能体的预设。\n- 同时新增两个队友预设：**Worker**（可写：文件、搜索、shell、子智能体控制工具）与 **Reader**（只读：只有读取与搜索工具，没有任何写入或 shell 工具）。\n- 插件名在中英文界面统一为英文 `Subagent preset select`；插件简介重写，突出“Lead 让每个子智能体使用不同预设”这一核心，而不是“新增了三个预设”。\n- preset 卡片简介改为中英双语单行（DSH 不对自定义 preset 的显示文案做本地化，见上游 Discussion #3610）。\n- 新增 `CONTRIBUTING.md` 与中文 `CHANGELOG.md`。\n\n### 安装\n\n1. 下载本 Release 的 `dsh-subagent-preset-select-1.2.0.tgz`。\n2. 任选其一：\n - 命令行：`dsh plugin --profile <profile> add <下载目录>/dsh-subagent-preset-select-1.2.0.tgz`\n - 桌面端：Plugins → Add plugin，填写该 `.tgz` 的绝对路径。\n3. 在 Settings → Agent Preset 里把 `Lead` 设为新会话默认（或对单个会话选择 Lead）。\n\n> `.zip` 只是同样的文件、方便浏览；给 DSH 安装请用 `.tgz`。\n\n### 要求\n\n- DSH `0.2.2-rc.5` Desktop（`package.json` 的 `engines.dsh` 为 `>=0.2.2-rc.5 <0.3.0`）。\n- 仅本地校验脚本需要 Node.js ≥ 22.15。\n\n### 回滚\n\n- 在 Settings → Agent Preset 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载本插件。\n- 官方 `standard` 预设没有被覆盖，不需要恢复任何官方定义。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，可用 `sha256sum -c SHA256SUMS.txt` 或 Windows 的 `Get-FileHash` 核对。\n\n## English\n\n### What this release is\n\n- **Core capability:** the new `Lead` Agent preset lets the main agent pass `agent_preset` to `subagent` and give every spawned child a different preset (`worker` / `reader` / `cordis`); omitting the parameter inherits the parent's preset.\n- Two teammate presets ship alongside it: **Worker** (writable: files, search, shell, subagent controls) and **Reader** (read-only: read and search only, with no write or shell tool).\n- The plugin name is English in every UI language (`Subagent preset select`), and the description was rewritten to lead with the capability — Lead lets each subagent run a different preset — instead of “adds three presets”.\n- Preset roster descriptions are bilingual single-line strings (DSH does not localize user-authored preset metadata; see upstream Discussion #3610).\n- Added `CONTRIBUTING.md` and a Chinese `CHANGELOG.md`.\n\n### Install\n\n1. Download `dsh-subagent-preset-select-1.2.0.tgz` from this release.\n2. Either:\n - CLI: `dsh plugin --profile <profile> add <downloads>/dsh-subagent-preset-select-1.2.0.tgz`\n - Desktop: Plugins → Add plugin, then the absolute path of the `.tgz`.\n3. Pick `Lead` as the new-session default in Settings → Agent Preset (or select it for a single session).\n\n> The `.zip` holds the same files for browsing; install DSH from the `.tgz`.\n\n### Requirements\n\n- DSH `0.2.2-rc.5` Desktop (`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`).\n- Node.js >= 22.15 only for the local validation script.\n\n### Rollback\n\n- Switch the new-session default back to `Standard` in Settings → Agent Preset, or disable/uninstall the bundle in Plugins.\n- The shipped `standard` preset is never overwritten.\n\n### Verification\n\n- `SHA256SUMS.txt` is attached; verify with `sha256sum -c SHA256SUMS.txt` (or `Get-FileHash` on Windows).\n\n## Assets\n\n| Asset | Purpose |\n| --- | --- |\n| `dsh-subagent-preset-select-1.2.0.tgz` | installable plugin package |\n| `dsh-subagent-preset-select-1.2.0.zip` | the same files, for browsing |\n| `SHA256SUMS.txt` | checksums for both archives |\n\n**Full Changelog**: <https://github.com/sogeisetsu/subagent-preset-select/commits/v1.2.0>"
     }
   ],
-  "stars": [],
+  "stars": [
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "delta": -1,
+      "total": 23
+    }
+  ],
   "starInventory": [
     {
       "repo": "sogeisetsu/WOW-Csharp",
@@ -324,7 +375,7 @@
     },
     {
       "repo": "sogeisetsu/shumeipai",
-      "total": 24
+      "total": 23
     },
     {
       "repo": "sogeisetsu/OGFont",
@@ -450,54 +501,54 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "49 own commits plus 17 automated, and four plugin releases",
-      "summary": "**49 own commits** landed on 2026-11-28, plus **17 automated commits** by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, 47 own commits tightened the README opening and install requirements, documented trusted publishing and its pitfalls, and reworked the npm OIDC flow in CI by pinning npm 11, using `--provenance`, and stopping `setup-node` from shadowing the token exchange. In `sogeisetsu/sogeisetsu`, 2 own commits aligned the summary highlights number prompt with its validation and synchronized summary figures after backfilling so the daily-report publishing gate was released. Four releases were published for `sogeisetsu/subagent-preset-select`: `v1.2.0`, `v1.2.1`, `v1.2.2`, and `v1.3.0`. No pull requests, issues, or reviews were recorded.",
+      "headline": "58 own commits plus 19 automated; four releases for subagent-preset-select",
+      "summary": "**58 own commits** were recorded, plus 19 automated commits by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, 56 own commits added per-preset icons, restructured both READMEs around the Lead preset, clarified custom preset requirements and the desktop profile, and documented the full npm specification. In `sogeisetsu/sogeisetsu`, 2 own commits aligned the summary highlights number prompt with its validation rules and synchronized summary figures after final-day backfill to clear the daily-report publishing gate. Four releases were published for `sogeisetsu/subagent-preset-select`: `v1.2.0`, `v1.2.1`, `v1.2.2`, and `v1.3.0`. No pull requests, issues, reviews, or discussions were opened or recorded, and `sogeisetsu/shumeipai` lost one star.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.3.0",
-          "summary": "The `worker` and `reader` teammate presets now mount `skill-filesystem` and `tool-skill`, letting child agents use project and user skills while `dsh-doc` stays lead-only. The plugin icon was redrawn as a transparent 36×36 parent-to-two-children graphic, and the `Lead` card description was updated in both locales. The bilingual README gained Usage and License sections, npm installation was added, and each preset declaration moved into its own unit directory with the root `cordis.patch.yml` removed. Publishing now uses npm Trusted Publishing via OIDC instead of a long-lived token."
+          "summary": "The `worker` and `reader` teammate presets now mount `skill-filesystem` and `tool-skill`, letting child agents use project and user skills while `dsh-doc` remains lead-only. The plugin icon was redrawn as a transparent 36×36 parent-to-children graphic, and the `Lead` card description now presents it as standard mode plus per-subagent preset choice. Both READMEs gained Usage and License sections, npm installation was added, and each preset declaration moved into its own unit directory with the root `cordis.patch.yml` removed. The package is now published to npm via Trusted Publishing with OIDC."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.2.2",
-          "summary": "This release corrects the documentation claim that a Git-address install pulls the whole repository: Git and release `.tgz` installs produce the same lean package of 17 runtime files. The earlier wording in `v1.2.0` and `v1.2.1` was wrong and the Git-install examples now pin `v1.2.2`. No runtime behavior changed; the patch, the `lead` / `worker` / `reader` presets, and the locales are untouched."
+          "summary": "This release corrects the documentation stating that a Git-address install pulls the entire repository. Git installation and the release `.tgz` now produce the same lean package of 17 runtime files, and the Git-install examples are pinned to `v1.2.2`. No runtime behavior changed: the patch, the `lead`, `worker`, and `reader` presets, and the locales were untouched."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.2.1",
-          "summary": "The `package.json` `files` list was narrowed to runtime files only, so `AGENTS.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `docs/`, `scripts/`, and `.github/` are no longer installed with the plugin. Installing directly from a GitHub address, optionally pinned to a tag, was added alongside the release tarball and local checkout paths. The `.tgz` asset shrank from about 25 KB to about 10 KB with 17 files, and the `.zip` shrank accordingly."
+          "summary": "The `package.json` `files` list was reduced to runtime files only, excluding `AGENTS.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `docs/`, `scripts/`, and `.github/`. Installation directly from a GitHub address or a pinned tag was added, and both paths produce the same lean package. The release `.tgz` shrank from about 25 KB to about 10 KB with 17 files, and the `.zip` was reduced accordingly."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.2.0",
-          "summary": "The new `Lead` agent preset lets the main agent pass `agent_preset` to `subagent` so each spawned child can use a different preset such as `worker`, `reader`, or `cordis`, while omitting the parameter inherits the parent's preset. Two teammate presets were added: `Worker` with file, search, shell, and subagent-control tools, and `Reader` limited to read and search tools. The plugin name was unified as `Subagent preset select`, the description was rewritten around per-subagent preset selection, and `CONTRIBUTING.md` plus a Chinese `CHANGELOG.md` were added."
+          "summary": "The new `Lead` agent preset lets the main agent pass `agent_preset` to `subagent` so each child can use `worker`, `reader`, or `cordis`, while omitting the parameter inherits the parent preset. Two teammate presets were added: writable `Worker` with file, search, shell, and subagent-control tools, and read-only `Reader` with only read and search tools. The plugin name was unified as `Subagent preset select`, its description was rewritten around per-subagent preset selection, and preset roster descriptions became bilingual single-line strings. `CONTRIBUTING.md` and a Chinese `CHANGELOG.md` were added."
         }
       ]
     },
     "zh": {
-      "headline": "49 次本人提交，另有 17 次自动提交，并发布四个插件版本",
-      "summary": "2026-11-28 共落地 **49 次本人提交**，另有 **17 次由 `github-actions[bot]` 自动提交**。在 `sogeisetsu/subagent-preset-select` 的 47 次本人提交中，收紧了 README 开头与安装说明，记录了可信发布配置及其常见问题，并重做 CI 中的 npm OIDC 流程，包括固定 npm 11、使用 `--provenance` 以及避免 `setup-node` 覆盖令牌交换。在 `sogeisetsu/sogeisetsu` 的 2 次本人提交中，对齐了总结 highlights 的数字提示词与校验口径，并在日补录后同步总结数字，解除日报发布门禁。`sogeisetsu/subagent-preset-select` 当天发布了 `v1.2.0`、`v1.2.1`、`v1.2.2` 和 `v1.3.0` 四个版本。未记录拉取请求、issue 或评审。",
+      "headline": "58 次本人提交，另有 19 次自动提交；subagent-preset-select 发布四个版本",
+      "summary": "当天记录 **58 次本人提交**，另有 19 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/subagent-preset-select` 的 56 次本人提交中，为各预设添加独立图标，围绕 Lead 预设重构中英双语 README，澄清自定义预设要求与桌面端配置，并补充完整 npm 安装说明。在 `sogeisetsu/sogeisetsu` 的 2 次本人提交中，对齐总结 highlights 的数字提示词与校验口径，并在日补录定稿后同步总结数字，解除日报发布门禁。`sogeisetsu/subagent-preset-select` 当天发布 `v1.2.0`、`v1.2.1`、`v1.2.2` 和 `v1.3.0` 四个版本。未记录拉取请求、issue、评审或讨论活动，`sogeisetsu/shumeipai` 减少 1 个 star。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.3.0",
-          "summary": "`worker` 与 `reader` 队友预设现在挂载 `skill-filesystem` 和 `tool-skill`，使子智能体可使用项目技能与用户技能，而 `dsh-doc` 仍仅提供给 lead。插件图标重绘为 36×36 透明背景的父节点连接两个不同形状子节点图形，`Lead` 卡片简介也在两种语言中同步更新。中英双语 README 新增 Usage 与 License 章节并补充 npm 安装方式，每个 preset 的声明移入各自的 unit 目录，根 `cordis.patch.yml` 被移除。发布改用 npm Trusted Publishing 的 OIDC 流程，不再依赖长期 token。"
+          "summary": "`worker` 与 `reader` 队友预设现在挂载 `skill-filesystem` 和 `tool-skill`，使子智能体可使用项目技能与用户技能，而 `dsh-doc` 仍仅提供给 lead。插件图标重绘为 36×36 透明背景的父节点到子节点图形，`Lead` 卡片简介改为标准模式加上按子智能体选择预设。中英双语 README 新增 Usage 与 License 章节并补充 npm 安装方式，各预设声明移入各自的 unit 目录，根 `cordis.patch.yml` 被移除。安装包现通过 Trusted Publishing（OIDC）发布到 npm。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.2.2",
-          "summary": "本次发布更正了“Git 地址安装会拉取整个仓库”的文档说法：Git 安装与 Release `.tgz` 安装得到的是同一个包含 17 个运行时文件的精简包。`v1.2.0` 与 `v1.2.1` 中的旧表述有误，Git 安装示例现已固定到 `v1.2.2`。运行时行为没有变化，补丁、`lead` / `worker` / `reader` 三个预设与 locale 均未改动。"
+          "summary": "本版本更正了“Git 地址安装会拉取整个仓库”的文档说法。Git 安装与 Release `.tgz` 现在得到相同的精简包，均包含 17 个运行时文件，Git 安装示例也钉到 `v1.2.2`。运行时行为没有变化，补丁、`lead`、`worker`、`reader` 三个预设及 locale 均未改动。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.2.1",
-          "summary": "`package.json` 的 `files` 列表被精简为仅保留运行时文件，`AGENTS.md`、`CHANGELOG.md`、`CONTRIBUTING.md`、`docs/`、`scripts/` 和 `.github/` 不再随插件安装。新增从 GitHub 地址安装的方式，可选择固定到某个 tag，与 Release 压缩包和本地目录安装并列。`.tgz` 资产由约 25 KB 降至约 10 KB，共 17 个文件，`.zip` 也同步缩小。"
+          "summary": "`package.json` 的 `files` 精简为仅保留运行时文件，不再包含 `AGENTS.md`、`CHANGELOG.md`、`CONTRIBUTING.md`、`docs/`、`scripts/` 和 `.github/`。新增从 GitHub 地址或指定 tag 直接安装的方式，两条路径得到相同的精简包。Release `.tgz` 从约 25 KB 降至约 10 KB，共 17 个文件，`.zip` 也同步缩小。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.2.0",
-          "summary": "新增的 `Lead` 智能体预设允许主智能体在调用 `subagent` 时传入 `agent_preset`，为每个派生的子智能体指定 `worker`、`reader` 或 `cordis` 等不同预设，不传该参数则继承父智能体预设。同时新增两个队友预设：`Worker` 具备文件、搜索、shell 与子智能体控制工具，`Reader` 仅保留读取与搜索工具。插件名称统一为 `Subagent preset select`，简介改写为突出按子智能体选择预设，并新增 `CONTRIBUTING.md` 与中文 `CHANGELOG.md`。"
+          "summary": "新增的 `Lead` 智能体预设允许主智能体向 `subagent` 传入 `agent_preset`，为每个子智能体选择 `worker`、`reader` 或 `cordis`，不传该参数时继承父预设。同时新增可写的 `Worker` 预设（文件、搜索、shell 与子智能体控制工具）和只读的 `Reader` 预设（仅读取与搜索工具）。插件名统一为 `Subagent preset select`，简介改以按子智能体选择预设为核心，预设列表简介改为中英双语单行字符串，并新增 `CONTRIBUTING.md` 与中文 `CHANGELOG.md`。"
         }
       ]
     }
@@ -505,5 +556,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "b39e294a22c9f9e4f3f0f2ae09f9b1675437642f1759a6a4d0273f56383df231"
+  "dataHash": "0b0e77f6b42fd53a2441301a7a0f31e27e57f534ea67febdba16a66734e49fc9"
 }
