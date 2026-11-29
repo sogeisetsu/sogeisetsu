@@ -3,10 +3,10 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T03:07:05.645Z",
+  "generatedAt": "2026-11-29T04:51:02.404Z",
   "empty": false,
   "totals": {
-    "commits": 14,
+    "commits": 21,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,24 @@
   "commits": [
     {
       "repo": "sogeisetsu/sogeisetsu",
-      "count": 8,
+      "count": 11,
       "own": true,
       "messages": [
+        {
+          "sha": "2e87ab21f3694a0c50577235bb3e9d7d2837baef",
+          "message": "docs(AGENTS): 补上 .ghcache/ 与 .acl-recovery/ 的忽略说明",
+          "ts": "2026-11-29T03:34:11Z"
+        },
+        {
+          "sha": "5e01a1c95d64bdb3055e88ebdfb6291cb29876dd",
+          "message": "docs(AGENTS): 记录「按仓库」段的两层事实来源",
+          "ts": "2026-11-29T03:18:26Z"
+        },
+        {
+          "sha": "3dd0207f7a506c6dfb9b934cf58656553b7ab37c",
+          "message": "fix(summary): 「按仓库」的行与数字改由代码决定，AI 只提供叙述",
+          "ts": "2026-11-29T03:18:20Z"
+        },
         {
           "sha": "f592160e32ec7c7fe107e785241ff313cc162714",
           "message": "chore(gitignore): 忽略 .ghcache/ 与 .acl-recovery/",
@@ -58,7 +73,7 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 13,
+      "automated": 16,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -101,9 +116,38 @@
       ],
       "automated": 0,
       "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "cd5b46cc8d41a89bfb5ad6e6cf9fb19e4bab273b",
+          "message": "docs: mark ai-rename and model-favorites as delivered; update todo",
+          "ts": "2026-11-29T03:41:47Z"
+        },
+        {
+          "sha": "e8965d343244f35bd273230df646178e5a367315",
+          "message": "feat(dsh-model-favorites): OpenChamber-style model picker with favorites",
+          "ts": "2026-11-29T03:41:35Z"
+        },
+        {
+          "sha": "35d30a951fbcf165147d7b12e2af231fafd75ead",
+          "message": "feat(dsh-ai-rename): AI rename for the sidebar session menu",
+          "ts": "2026-11-29T03:41:30Z"
+        },
+        {
+          "sha": "de4fef6c7d2697cea6513495e8e004c6e914aba0",
+          "message": "feat(skills): add handoff-review skill",
+          "ts": "2026-11-29T03:41:23Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
     }
   ],
-  "automatedCommits": 13,
+  "automatedCommits": 16,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -251,24 +295,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "14 own commits plus 13 automated commits across two repositories",
-      "summary": "**14 own commits** were recorded across `sogeisetsu/sogeisetsu` and `sogeisetsu/subagent-preset-select`, alongside 13 automated commits by `github-actions[bot]`. In `sogeisetsu/sogeisetsu`, work tightened summary validation so `byRepo` must cover every input repository, added a file-redirection fallback for subprocess output capture in sandboxes without named pipes, and switched new-repository discovery to Create/Public events to avoid missing first-round commits. The same repository also documented `lib/child-output.mjs`, synchronized `AGENTS.md` with deployed behavior, and removed the SenseTime provider's workflow wiring, configuration, code, and regression coverage. In `sogeisetsu/subagent-preset-select`, documentation rules were tightened, a release-assets helper was added, and bundle override behavior was explained. The `v1.4.0` release gave the `lead`, `worker`, and `reader` presets separate icons, restructured the bilingual README, and kept runtime behavior unchanged. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "21 own commits plus 16 automated across three repositories",
+      "summary": "**21 own commits** were recorded across three repositories, plus 16 automated commits by `github-actions[bot]`. In `sogeisetsu/sogeisetsu`, 11 own commits updated `AGENTS.md` and `.gitignore`, made the “by repository” summary rows data-driven, rejected missing repositories, documented `lib/child-output.mjs`, and added a file-redirection fallback when named pipes are unavailable. The same repository also switched new-repository discovery to Create/Public events and removed the SenseTime workflow wiring and documentation. In `sogeisetsu/subagent-preset-select`, 6 own commits tightened documentation, added a release-assets helper, and published `v1.4.0`. In `sogeisetsu/dsh-openchamber-plugins`, 4 own commits added an OpenChamber-style model picker with favorites, AI renaming for the sidebar session menu, and a handoff-review skill. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "The `lead`, `worker`, and `reader` presets now ship distinct icons exported through `./<id>/icon`, so the Plugins page no longer shows one shared image for all three component rows. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior was unchanged: preset declarations, toolsets, persona, and locale text stayed the same, while the package grew from 19 to 22 files with the three preset icons added."
+          "summary": "Each preset now exports its own `./<id>/icon`, giving the `lead`, `worker`, and `reader` rows distinct icons in the Plugins page. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package now contains 22 files, including three new preset icons."
         }
       ]
     },
     "zh": {
-      "headline": "14 次本人提交，另有 13 次自动提交，涉及两个仓库",
-      "summary": "当天在 `sogeisetsu/sogeisetsu` 和 `sogeisetsu/subagent-preset-select` 共记录 **14 次本人提交**，另有 13 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/sogeisetsu`，工作收紧了汇总校验，要求 `byRepo` 必须覆盖输入中的每个仓库，并为禁止命名管道的沙箱增加子进程输出捕获的文件重定向回退方案，还改用 Create/Public 事件发现新仓库以避免漏采首轮提交。该仓库同时记录了 `lib/child-output.mjs` 的职责，将 `AGENTS.md` 同步到已上线行为，并下线商汤 provider 的 workflow 接线、配置、代码与回归测试。在 `sogeisetsu/subagent-preset-select`，提交收紧了分支与环境规则文档，新增发布资源辅助脚本，并解释了 bundle 覆盖规则。`v1.4.0` 为 `lead`、`worker`、`reader` 三个 preset 分别加入图标，重构了中英双语 README，运行时行为保持不变。当天没有 pull request、issue、review 或讨论记录。",
+      "headline": "21 次本人提交，另有 16 次自动提交，涉及三个仓库",
+      "summary": "当天在三个仓库完成 **21 次本人提交**，另有 16 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/sogeisetsu` 的 11 次本人提交中，更新了 `AGENTS.md` 与 `.gitignore`，让“按仓库”汇总行和数字由代码决定，并在漏写仓库时拒收，同时记录了 `lib/child-output.mjs` 的职责。该仓库还为禁止命名管道的沙箱增加文件重定向回退，改用 Create/Public 事件发现新仓，并下线商汤的 workflow 接线与文档。在 `sogeisetsu/subagent-preset-select` 的 6 次本人提交中，收紧了文档规则、新增 release-assets 辅助脚本并发布 `v1.4.0`。在 `sogeisetsu/dsh-openchamber-plugins` 的 4 次本人提交中，加入了带收藏功能的 OpenChamber 风格模型选择器、侧边栏会话菜单 AI 重命名和 handoff-review 技能。当天没有 pull request、issue 或 review 记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "`lead`、`worker`、`reader` 三个 preset 现在各自随包提供独立图标，并通过 `./<id>/icon` 导出，Plugins 页的组件行不再共用同一张图片。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为没有变化，preset 声明、工具集、人设和 locale 文案均保持原样；包内文件从 19 个增加到 22 个，新增了三个 preset 图标。"
+          "summary": "每个 preset 现在都导出各自的 `./<id>/icon`，Plugins 页的 `lead`、`worker` 和 `reader` 三行使用不同图标。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为、preset 声明、工具集、人设和 locale 文案均未改动；安装包现有 22 个文件，其中新增 3 个 preset 图标。"
         }
       ]
     }
@@ -276,5 +320,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "78e59fce4efd67c13c44baedbd2d26e7ca46e30bc143bf96b8c3ef4a007bada8"
+  "dataHash": "038046d0c5172e7ce4fc7ad4cb705f2bc87fa04fcb5762e3b80e07bc73adb5dc"
 }
