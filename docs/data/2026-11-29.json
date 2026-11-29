@@ -3,7 +3,7 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T04:51:02.404Z",
+  "generatedAt": "2026-11-29T06:51:10.200Z",
   "empty": false,
   "totals": {
     "commits": 21,
@@ -73,7 +73,7 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 16,
+      "automated": 18,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -147,7 +147,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 16,
+  "automatedCommits": 18,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -295,24 +295,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "21 own commits plus 16 automated across three repositories",
-      "summary": "**21 own commits** were recorded across three repositories, plus 16 automated commits by `github-actions[bot]`. In `sogeisetsu/sogeisetsu`, 11 own commits updated `AGENTS.md` and `.gitignore`, made the “by repository” summary rows data-driven, rejected missing repositories, documented `lib/child-output.mjs`, and added a file-redirection fallback when named pipes are unavailable. The same repository also switched new-repository discovery to Create/Public events and removed the SenseTime workflow wiring and documentation. In `sogeisetsu/subagent-preset-select`, 6 own commits tightened documentation, added a release-assets helper, and published `v1.4.0`. In `sogeisetsu/dsh-openchamber-plugins`, 4 own commits added an OpenChamber-style model picker with favorites, AI renaming for the sidebar session menu, and a handoff-review skill. No pull requests, issues, or reviews were recorded.",
+      "headline": "21 own commits plus 18 automated commits across three repositories",
+      "summary": "**21 own commits** were recorded across three repositories, plus 18 automated commits by `github-actions[bot]`. In `sogeisetsu/sogeisetsu`, 11 own commits updated `AGENTS.md`, ignored `.ghcache/` and `.acl-recovery/`, made `byRepo` reject missing repositories, added file-based fallback for subprocess output capture, and switched new-repository discovery to Create/Public events. Six commits in `sogeisetsu/subagent-preset-select` tightened documentation, added a release-assets helper, and prepared `v1.4.0`. Four commits in `sogeisetsu/dsh-openchamber-plugins` added an OpenChamber-style model picker with favorites, AI renaming for the sidebar session menu, and a handoff-review skill. The `v1.4.0` release of `sogeisetsu/subagent-preset-select` gave the `lead`, `worker`, and `reader` presets separate icons and restructured the bilingual README without changing runtime behavior. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "Each preset now exports its own `./<id>/icon`, giving the `lead`, `worker`, and `reader` rows distinct icons in the Plugins page. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package now contains 22 files, including three new preset icons."
+          "summary": "The `lead`, `worker`, and `reader` presets now each export a distinct icon through `./<id>/icon`, so the Plugins page no longer shows one shared image for all three component rows. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior was unchanged: preset declarations, toolsets, persona, and locale text stayed the same, and the package now contains 22 files, including three new preset icons."
         }
       ]
     },
     "zh": {
-      "headline": "21 次本人提交，另有 16 次自动提交，涉及三个仓库",
-      "summary": "当天在三个仓库完成 **21 次本人提交**，另有 16 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/sogeisetsu` 的 11 次本人提交中，更新了 `AGENTS.md` 与 `.gitignore`，让“按仓库”汇总行和数字由代码决定，并在漏写仓库时拒收，同时记录了 `lib/child-output.mjs` 的职责。该仓库还为禁止命名管道的沙箱增加文件重定向回退，改用 Create/Public 事件发现新仓，并下线商汤的 workflow 接线与文档。在 `sogeisetsu/subagent-preset-select` 的 6 次本人提交中，收紧了文档规则、新增 release-assets 辅助脚本并发布 `v1.4.0`。在 `sogeisetsu/dsh-openchamber-plugins` 的 4 次本人提交中，加入了带收藏功能的 OpenChamber 风格模型选择器、侧边栏会话菜单 AI 重命名和 handoff-review 技能。当天没有 pull request、issue 或 review 记录。",
+      "headline": "21 次本人提交，另有 18 次自动提交，覆盖三个仓库",
+      "summary": "当天在三个仓库完成 **21 次本人提交**，另有 18 次由 `github-actions[bot]` 自动提交。`sogeisetsu/sogeisetsu` 的 11 次本人提交更新了 `AGENTS.md`，将 `.ghcache/` 与 `.acl-recovery/` 加入忽略，令 `byRepo` 拒绝缺失仓库，在禁止命名管道时改用文件重定向捕获子进程输出，并以 Create/Public 事件发现新仓库。`sogeisetsu/subagent-preset-select` 的 6 次提交收紧文档规则、添加发布资源辅助脚本并准备 `v1.4.0`。`sogeisetsu/dsh-openchamber-plugins` 的 4 次提交新增带收藏功能的 OpenChamber 风格模型选择器、侧边栏会话菜单 AI 重命名和 handoff-review 技能。`sogeisetsu/subagent-preset-select` 发布 `v1.4.0`，为 `lead`、`worker`、`reader` 三个预设分别提供图标，并重构中英双语 README，运行行为未变。当天没有 pull request、issue 或 review 记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "每个 preset 现在都导出各自的 `./<id>/icon`，Plugins 页的 `lead`、`worker` 和 `reader` 三行使用不同图标。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为、preset 声明、工具集、人设和 locale 文案均未改动；安装包现有 22 个文件，其中新增 3 个 preset 图标。"
+          "summary": "`lead`、`worker`、`reader` 三个预设现在分别通过 `./<id>/icon` 导出独立图标，Plugins 页的三行组件不再共用同一张图片。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行行为没有变化，预设声明、工具集、人设和 locale 文案均保持不变；安装包现有 22 个文件，其中新增 3 个预设图标。"
         }
       ]
     }
@@ -320,5 +320,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "038046d0c5172e7ce4fc7ad4cb705f2bc87fa04fcb5762e3b80e07bc73adb5dc"
+  "dataHash": "6beca474a5b60251990deb5e3bd733f16d02308641509d569a6d43f538b4db47"
 }
