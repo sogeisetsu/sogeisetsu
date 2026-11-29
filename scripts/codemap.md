@@ -9,7 +9,7 @@
 3. **30 天 AI 总结线**：编排入口 `summary/index.mjs`（详见 `scripts/summary/codemap.md`）。
 4. **本地预检**：`daily/check.mjs` = 语法检查 + 确定性测试 + `verify.mjs`（其覆盖范围见 Notes）。
 
-跨线共享件：`cst.mjs` —— **+08 自然日口径的唯一本体**（零 import，三条产物线都从它取日期），`daily/lib/days.mjs` 只做转出。`lib/` —— 三条线共用的零依赖规则（`paths` 根目录 / `domain` 可见段 / `rules` 叙述口径与 headline 上限 / `dataset` 数据字段与哈希排除名单）。`site/` —— daily 与 summary 共用的表现层（`css` / `shell` / `md` / `indexPage`）。`providers.mjs` —— provider 配置的薄 CLI（`add` / `probe` / `status` / `check` / `list` / `show` / `lane` / `set` / `enable|disable`），逻辑在 `daily/lib/providers.mjs`，事实来源是根级 `config/providers.json`。
+跨线共享件：`cst.mjs` —— **+08 自然日口径的唯一本体**（零 import，三条产物线都从它取日期），`daily/lib/days.mjs` 只做转出。`lib/` —— 三条线共用的零依赖规则（`paths` 根目录 / `domain` 可见段 / `rules` 叙述口径与 headline 上限 / `dataset` 数据字段与哈希排除名单 / `child-output` 子进程输出捕获——管道不可用时退回文件重定向）。`site/` —— daily 与 summary 共用的表现层（`css` / `shell` / `md` / `indexPage`）。`providers.mjs` —— provider 配置的薄 CLI（`add` / `probe` / `status` / `check` / `list` / `show` / `lane` / `set` / `enable|disable`），逻辑在 `daily/lib/providers.mjs`，事实来源是根级 `config/providers.json`。
 
 本 codemap 只展开 1；2/3 各有子目录 codemap，此处仅记接口接线。
 
