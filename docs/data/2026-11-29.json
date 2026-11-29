@@ -3,10 +3,10 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T13:28:46.974Z",
+  "generatedAt": "2026-11-29T14:51:07.023Z",
   "empty": false,
   "totals": {
-    "commits": 60,
+    "commits": 63,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -207,6 +207,80 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 13,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6f789fa0f7be333bd8add3df62a331ae1cfda216",
+          "message": "docs: record the upstream submission channel and rules",
+          "ts": "2026-11-29T13:48:09Z"
+        },
+        {
+          "sha": "b61b41ebcf562c5c142f36b97cbf04aeaf9db07d",
+          "message": "docs: record the 1.4.0 npm install and icon check",
+          "ts": "2026-11-29T13:39:38Z"
+        },
+        {
+          "sha": "346744ae35dd043a9852cb88bdad24631542fc6a",
+          "message": "docs: pin the install example to the current release",
+          "ts": "2026-11-29T12:08:41Z"
+        },
+        {
+          "sha": "05717f227acfb733dc3c1d21dc4479eb79719edc",
+          "message": "docs(skill): add terminology and version-example checks",
+          "ts": "2026-11-29T12:06:23Z"
+        },
+        {
+          "sha": "507fbb4ca6928684a21f6471faf518c99a371fbe",
+          "message": "docs: move post-release changelog entries and pin the writing rule",
+          "ts": "2026-11-29T12:06:23Z"
+        },
+        {
+          "sha": "b8bad43a98f39da3e330c1f1a1c9fa300d985b63",
+          "message": "docs(agents): record delete-pending ghost entries",
+          "ts": "2026-11-29T11:59:28Z"
+        },
+        {
+          "sha": "0ef52c5b6282d4855a20f68a47c58bf31f5a7899",
+          "message": "feat(scripts): add Windows lock-triage tools",
+          "ts": "2026-11-29T11:58:53Z"
+        },
+        {
+          "sha": "f9ac6c7069eb560760266dbb91c1e9ea0994ed90",
+          "message": "docs: tighten branch and environment rules",
+          "ts": "2026-11-29T02:42:18Z"
+        },
+        {
+          "sha": "f57de9e5eb2da8ce57eebb213ec69a07bf46833c",
+          "message": "docs: add Chinese terminology and documentation checklist",
+          "ts": "2026-11-29T02:42:17Z"
+        },
+        {
+          "sha": "15cb3a6f20c6577bae627a674b09dc2d707bb2d7",
+          "message": "feat(scripts): add release-assets helper",
+          "ts": "2026-11-29T02:42:17Z"
+        },
+        {
+          "sha": "0cedcf0bc5db521044aa1250d2fd60415d7c7cd0",
+          "message": "release: v1.4.0",
+          "ts": "2026-11-29T01:37:49Z"
+        },
+        {
+          "sha": "4f62bc6fc314e9069a0af842574094c6d3d9a1a4",
+          "message": "docs: note that the base bundle stays installed",
+          "ts": "2026-11-29T01:34:07Z"
+        },
+        {
+          "sha": "3d9e90ee791bb40ac419c15991c9277679c7c5ae",
+          "message": "docs: explain the bundle override rule instead of a one-line hack",
+          "ts": "2026-11-29T01:33:29Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 12,
       "own": true,
@@ -272,77 +346,27 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 28,
+      "automated": 29,
       "automatedBots": [
         "github-actions[bot]"
       ]
     },
     {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "count": 11,
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 1,
       "own": true,
       "messages": [
         {
-          "sha": "346744ae35dd043a9852cb88bdad24631542fc6a",
-          "message": "docs: pin the install example to the current release",
-          "ts": "2026-11-29T12:08:41Z"
-        },
-        {
-          "sha": "05717f227acfb733dc3c1d21dc4479eb79719edc",
-          "message": "docs(skill): add terminology and version-example checks",
-          "ts": "2026-11-29T12:06:23Z"
-        },
-        {
-          "sha": "507fbb4ca6928684a21f6471faf518c99a371fbe",
-          "message": "docs: move post-release changelog entries and pin the writing rule",
-          "ts": "2026-11-29T12:06:23Z"
-        },
-        {
-          "sha": "b8bad43a98f39da3e330c1f1a1c9fa300d985b63",
-          "message": "docs(agents): record delete-pending ghost entries",
-          "ts": "2026-11-29T11:59:28Z"
-        },
-        {
-          "sha": "0ef52c5b6282d4855a20f68a47c58bf31f5a7899",
-          "message": "feat(scripts): add Windows lock-triage tools",
-          "ts": "2026-11-29T11:58:53Z"
-        },
-        {
-          "sha": "f9ac6c7069eb560760266dbb91c1e9ea0994ed90",
-          "message": "docs: tighten branch and environment rules",
-          "ts": "2026-11-29T02:42:18Z"
-        },
-        {
-          "sha": "f57de9e5eb2da8ce57eebb213ec69a07bf46833c",
-          "message": "docs: add Chinese terminology and documentation checklist",
-          "ts": "2026-11-29T02:42:17Z"
-        },
-        {
-          "sha": "15cb3a6f20c6577bae627a674b09dc2d707bb2d7",
-          "message": "feat(scripts): add release-assets helper",
-          "ts": "2026-11-29T02:42:17Z"
-        },
-        {
-          "sha": "0cedcf0bc5db521044aa1250d2fd60415d7c7cd0",
-          "message": "release: v1.4.0",
-          "ts": "2026-11-29T01:37:49Z"
-        },
-        {
-          "sha": "4f62bc6fc314e9069a0af842574094c6d3d9a1a4",
-          "message": "docs: note that the base bundle stays installed",
-          "ts": "2026-11-29T01:34:07Z"
-        },
-        {
-          "sha": "3d9e90ee791bb40ac419c15991c9277679c7c5ae",
-          "message": "docs: explain the bundle override rule instead of a one-line hack",
-          "ts": "2026-11-29T01:33:29Z"
+          "sha": "d60cfbbd613a0539e30f9caec78355161b4ab147",
+          "message": "docs(knowledge): 收录 DSH 插件热加载的三条通道与两个门槛",
+          "ts": "2026-11-29T14:14:28Z"
         }
       ],
       "automated": 0,
       "automatedBots": []
     }
   ],
-  "automatedCommits": 28,
+  "automatedCommits": 29,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -487,27 +511,39 @@
       "hits": false
     }
   },
-  "discussions": [],
+  "discussions": [
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "number": 13191,
+      "title": "[Bug] Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13191",
+      "category": "General",
+      "comments": 1,
+      "action": "commented",
+      "ts": "2026-11-29T13:47:35.000Z",
+      "own": false
+    }
+  ],
   "ai": {
     "en": {
-      "headline": "60 commits across three repositories and one v1.4.0 release",
-      "summary": "**60 commits** were recorded across three repositories, with no pull requests, issues, or reviews. In `sogeisetsu/dsh-openchamber-plugins`, 37 own commits archived the paused `ui-preview` skill, added a Chinese skills README and a third `zh-doc-sync` doc pair, introduced a zero-dependency frontmatter check, and adjusted skill invocation and menu visibility. In `sogeisetsu/sogeisetsu`, 12 own commits corrected summary generation and handoff-review assertions, made `byRepo` reject missing repositories, added file-based subprocess output fallback for sandboxes without named pipes, and switched new-repository discovery to Create/Public events. That repository also received 28 automated commits by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, 11 own commits added Windows lock-triage tools, a release-assets helper, documentation checks, and release preparation for `v1.4.0`. The `v1.4.0` release added distinct icons for the `lead`, `worker`, and `reader` presets and restructured the bilingual README without changing runtime behavior.",
+      "headline": "63 commits across 4 repos, plus 29 automated commits",
+      "summary": "**63 commits** were recorded across four repositories, alongside 29 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, work archived the paused `ui-preview` skill, added a Chinese skills README and a third documentation sync pair, introduced a zero-dependency frontmatter check, and adjusted skill invocation and menu visibility rules. In `sogeisetsu/subagent-preset-select`, documentation covered upstream submission rules, npm installation and icon checks, terminology and version examples, while Windows lock-triage tools and a release-assets helper were added. In `sogeisetsu/sogeisetsu`, summary generation was corrected to derive per-repository rows and numbers from code, reject missing repositories, and align prompts with handoff review; child-process output capture fell back to file redirection where named pipes are blocked, and new repositories are now discovered through Create/Public events. The user also added a knowledge entry about three DSH plugin hot-reload channels and two thresholds in `sogeisetsu/opencode-agent-sandbox`, and commented on the existing discussion “[Bug] Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)” in `deepseek-ai/deepseek-harness`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "The release gives the `lead`, `worker`, and `reader` presets separate icons, exported as `./<id>/icon`, so the Plugins page no longer shows one shared image for all three rows. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package now contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` Desktop or later within the `>=0.2.2-rc.5 <0.3.0` range."
+          "summary": "Each preset now ships its own icon: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book, exported as `./<id>/icon`. The bilingual README was restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declaration and bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text are unchanged; the package now contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` Desktop."
         }
       ]
     },
     "zh": {
-      "headline": "三个仓库共 60 次提交，并发布 v1.4.0",
-      "summary": "当天在三个仓库共记录 **60 次提交**，没有拉取请求、issue 或评审。`sogeisetsu/dsh-openchamber-plugins` 的 37 次本人提交归档了暂停使用的 `ui-preview` 技能，新增中文技能 README 和第三组 `zh-doc-sync` 文档配对，加入零依赖的 frontmatter 检查，并调整技能调用方式与菜单可见性。`sogeisetsu/sogeisetsu` 的 12 次本人提交修正摘要生成与 handoff review 断言，使 `byRepo` 拒绝遗漏仓库，为禁用命名管道的沙箱加入文件重定向回退，并改用 Create/Public 事件发现新仓库；该仓库另有 28 次由 `github-actions[bot]` 自动提交。`sogeisetsu/subagent-preset-select` 的 11 次本人提交加入 Windows 锁排查工具、发布资源辅助脚本、文档检查，并完成 `v1.4.0` 的发布准备。`v1.4.0` 为 `lead`、`worker` 和 `reader` 三个 preset 分别加入图标，并重构中英双语 README，未改变运行时行为。",
+      "headline": "4 个仓库共 63 次提交，另有 29 次自动提交",
+      "summary": "当天在四个仓库共记录 **63 次提交**，另有 29 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins`，工作包括归档暂停的 `ui-preview` 技能、新增中文技能 README 与第三组文档同步配对、加入零依赖的 frontmatter 检查，并调整技能调用与菜单显示规则。在 `sogeisetsu/subagent-preset-select`，文档补充了上游提交渠道与规则、npm 安装和图标检查、术语与版本示例，同时新增 Windows 锁排查工具和发布资源辅助脚本。在 `sogeisetsu/sogeisetsu`，修正了摘要生成逻辑，使“按仓库”的行与数字由代码决定、漏写仓库即拒收，并统一 prompt 与交接评审口径；子进程输出捕获在禁止命名管道的沙箱下改为文件重定向，新仓库通过 Create/Public 事件发现。用户还在 `sogeisetsu/opencode-agent-sandbox` 收录了 DSH 插件热加载三条通道与两个门槛的知识条目，并在 `deepseek-ai/deepseek-harness` 的现有讨论“[Bug] Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)”中发表评论。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "该版本为 `lead`、`worker` 和 `reader` 三个 preset 分别提供图标，通过 `./<id>/icon` 导出，Plugins 页的三行不再共用同一张图片。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、安装、使用和回滚。运行时行为、preset 声明、工具集、人设与 locale 文案均未改动；安装包现有 22 个文件，其中新增 3 个 preset 图标，并要求 DSH `0.2.2-rc.5` Desktop 及 `>=0.2.2-rc.5 <0.3.0` 范围内的版本。"
+          "summary": "三个 preset 现在各自提供图标：`lead` 为父节点分支到两个子节点，`worker` 为蓝铅笔配琥珀色笔尖，`reader` 为开卷书，均以 `./<id>/icon` 导出。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明与 bundle 覆盖、安装、使用和回滚。运行时行为、preset 声明、工具集、人设与 locale 文案均未改变；安装包现有 22 个文件，新增三个 preset 图标，并要求 DSH `0.2.2-rc.5` Desktop。"
         }
       ]
     }
@@ -515,5 +551,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "c0a7e0aadb6db954ea4e6f91f0118ae4bf6c01b25040e402b2b6d8deb9e89102"
+  "dataHash": "943124b9ca5708bbde821c27c13aff54347a731969cdadfabd9b9948fd5e0760"
 }
