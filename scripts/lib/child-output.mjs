@@ -12,6 +12,10 @@
  * 于是：管道可用就用管道（CI / Linux / 非受限会话行为完全不变），管道返回
  * spawn 错误时退回把 stdout/stderr 重定向到临时文件再读回来 —— 退出码与输出
  * 语义等价，只是不再区分 stdout / stderr 两路（调用方都只关心"把失败原因打印出来"）。
+ *
+ * 两个刻意不处理的限制（现有调用方都不触发）：fallback 对**任何** spawn 错误生效，
+ * 不止命名管道 EPERM（ENOENT 会白跑一次，但本来也起不来）；`options.stdio` 与
+ * `options.input` 在回退分支被重定向覆盖 —— 需要它们的调用方不该用本函数。
  */
 import { spawnSync } from "node:child_process";
 import { closeSync, mkdtempSync, openSync, readFileSync, rmSync } from "node:fs";

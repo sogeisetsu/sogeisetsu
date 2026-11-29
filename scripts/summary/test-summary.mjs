@@ -806,6 +806,22 @@ await check("validate: byRepo 按真实仓库数放宽（不再固定 8 条砍�
   ];
 });
 
+await check("接线: index.mjs 必须传 repoOrder 并落盘 repos（锁住生产接线本身）", () => {
+  // 行为测试用测试数据重建了同样的接线，删掉 index.mjs 里的那两行仍会全绿 ——
+  // 这正是 2026-11 事故第二层：渲染器与校验器各自正确，生产入口漏接就退回
+  // 「页面完全由 AI 决定仓库」。按仓库既有做法（providers.mjs check 的 workflow
+  // 接线断言）做纯文本扫描，先剔注释行，避免注释里的字样造成假阳性。
+  const src = fs.readFileSync(path.resolve("scripts", "summary", "index.mjs"), "utf8");
+  const code = src
+    .split("\n")
+    .filter((l) => !/^\s*(\/\/|\*|#)/.test(l))
+    .join("\n");
+  return [
+    ["repoOrderPassed", /repoOrder:\s*collected\.aiPayload\.repos\.map\(/.test(code)],
+    ["reposPersisted", /repos:\s*collected\.aiPayload\.repos\b/.test(code)],
+  ];
+});
+
 await check("validate: byRepo 必须覆盖 repoOrder 里的每个仓库（漏一个就拒收）", () => {
   // 2026-11 事故回归：输入里排第 2 的仓库被模型漏写，页面「按仓库」静默少一节。
   const order = ["sogeisetsu/big-repo", "sogeisetsu/dropped-repo", "sogeisetsu/small-repo"];
@@ -916,6 +932,9 @@ await check("prompt: summaryFeedback 按原因给章节式纠正提示（3-6 段
     ["mdOnlySubset", md.includes("### ") && md.includes("markdown")],
     ["issueActions", /issue actions/.test(iss) && iss.includes("互动") && iss.startsWith("REJECTED:")],
     ["missingNumber", /MUST carry `number`/.test(summaryFeedback("en.highlights[7].number 必须是正整数: null", 0))],
+    ["coverageBranch", /EVERY repo listed there/.test(summaryFeedback("en.byRepo 漏掉输入里的仓库: sogeisetsu/dropped-repo", 0))],
+    ["duplicateBranch", /exactly ONE entry/.test(summaryFeedback("zh.byRepo 重复仓库: sogeisetsu/twice", 0))],
+    ["coverageNotGeneric", !summaryFeedback("en.byRepo 漏掉输入里的仓库: sogeisetsu/dropped-repo", 0).startsWith("Return ONLY")],
   ];
 });
 
@@ -966,10 +985,17 @@ console.error = () => {}; // 屏蔽 ai.mjs 的调试日志
 
 requests.length = 0;
 queue = [chatResp(JSON.stringify(baseRaw()))];
+  const validateSummaryLikeProduction = (p) =>
+    validateSummary(p, {
+      ...ctx,
+      // 与 index.mjs 接线一致：覆盖率按 aiPayload.repos 的顺序核（否则这段 e2e
+      // 会走 ctx.repos 的旧默认口径，锁不住「index 漏传 repoOrder」的回归）
+      repoOrder: c1.aiPayload.repos.map((r) => r.repo),
+    });
 const e2e = await generateStructured({
   system: SUMMARY_SYSTEM,
   user,
-  validate: (p) => validateSummary(p, ctx),
+  validate: validateSummaryLikeProduction,
   providers: [provider],
   feedback: summaryFeedback,
 });
@@ -997,6 +1023,9 @@ if (e2e) {
     backfilled: c1.backfilled,
     backfillLimits: c1.backfillLimits,
     dataHash: c1.dataHash,
+    // 与 index.mjs 落盘的结构一致：e2e 必须走代码 repos 驱动的渲染分支，
+    // 否则 index 漏写 repos 时这段仍全绿（事故原本的失效点会原样回归）
+    repos: c1.aiPayload.repos,
     ai: e2e.value,
     aiProvider: e2e.provider,
   };
@@ -1030,7 +1059,8 @@ await check("e2e: Highlights / By repository 标题都带条数 pill", () => {
   return [
     ["twoPills", pills.length === 2],
     ["highlightsPill", pills[0] === String(e2eSummary.ai.en.highlights.length)],
-    ["byRepoPill", pills[1] === String(e2eSummary.ai.en.byRepo.length)],
+    ["byRepoPill", pills[1] === String(e2eSummary.repos.length)],
+    ["byRepoRowsFromCode", e2eSummary.repos.every((r) => html.includes(`<div class="repo byrepo-title">${r.repo}</div>`)) && html.includes('<div class="byrepo-nums')],
   ];
 });
 

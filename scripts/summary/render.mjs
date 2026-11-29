@@ -772,4 +772,6 @@ html[data-lang="zh"] .ai-h3{font-size:1rem;letter-spacing:.01em}
 .byrepo-title{font-size:.92rem;font-weight:750;color:var(--on-surface)}
 /* 「按仓库」每行由代码统计的数字行：与 AI 叙述并列，等宽小字、比标题浅一档 */
 .byrepo-nums{font-family:var(--mono);font-size:.78rem;color:var(--on-surface-variant);margin:3px 0 0}
+/* 全局 .i18n[data-lang] 是 inline；数字行要像标题一样独占一行，margin 才生效 */
+.byrepo-nums.i18n[data-lang]{display:block}
 `;
