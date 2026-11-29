@@ -157,7 +157,7 @@ git push
 - 活动卡片线的事件翻页**只认 `Link` 头**（`decideEventPage()`），别用「满页即有下一页」推断 —— 最后一页恰好满页时会请求不存在的页并拿到 `HTTP 422 pagination is limited for this resource`（历史坑，已修）。第 2 页起的 422 / 4xx / 5xx 重试耗尽属「分页到底」：告警 + 停 + 保留已取部分并置 `stoppedByLimit`。**只有第 1 页取不到才 fail**。看到 `stoppedByLimit` 告警是预期行为。
 - `update-activity.yml` 没有 push 触发 —— 看到它被 `workflow_dispatch` 触发，是 Cloudflare watchdog 在补 GitHub 丢掉的 schedule，不是有人手动跑。
 - 日报连续多轮卡在「校验生成物」并报 `summary: totals = 逐日 Σ: commits N≠ΣM`：定稿日补录了新提交、summary 没跟上（2026-11-28 实证）。现在日报 workflow 在门禁前跑 `summary --sync` 自动对齐；若仍红先确认这一步还在，别手改 `docs/summary.json`。
-- `.openchamber/`、`.opencode/`、`.slim/`、`.history/`、`data/ai-failure.json`、`data/ai-diagnosis.md`、`scripts/preview-*.svg`、`assets/_preview.html`、`daily-pipeline.excalidraw` 都在 `.gitignore` 里 —— 不用管，也别提交。
+- `.openchamber/`、`.opencode/`、`.slim/`、`.history/`、`.ghcache/`、`.acl-recovery/`、`data/ai-failure.json`、`data/ai-diagnosis.md`、`scripts/preview-*.svg`、`assets/_preview.html`、`daily-pipeline.excalidraw` 都在 `.gitignore` 里 —— 不用管，也别提交。**`.ghcache/upstream/` 是一份完整的上游克隆**（排查 / 对比时拉的），里面的 `AGENTS.md`、`MODELS.md`、`scripts/` 全是副本 —— 动手前先确认自己在仓库根目录，别把改动落在副本上。
 
 ## Repository Map
 
