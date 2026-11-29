@@ -7,8 +7,8 @@ _Updated automatically: 2026-11-29_
 
 <details><summary>🔨 Owned repos</summary>
 
-- 📝 Pushed 121 commits to `sogeisetsu/subagent-preset-select`
-- 📝 Pushed 98 commits to `sogeisetsu/opencode-agent-sandbox`
+- 📝 Pushed 125 commits to `sogeisetsu/subagent-preset-select`
+- 📝 Pushed 99 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 79 commits to `sogeisetsu/dsh-openchamber-plugins`
 - 📝 Pushed 54 commits to `sogeisetsu/pixel-logo-toolkit`
 - 📝 Pushed 43 commits to `sogeisetsu/opencode-skill-management`
