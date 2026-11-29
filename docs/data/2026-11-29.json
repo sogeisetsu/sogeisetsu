@@ -3,7 +3,7 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T02:51:02.259Z",
+  "generatedAt": "2026-11-29T03:04:30.691Z",
   "empty": false,
   "totals": {
     "commits": 10,
@@ -77,13 +77,13 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 10,
+      "automated": 12,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 10,
+  "automatedCommits": 12,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -231,24 +231,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "10 own commits plus 10 automated commits across two repositories",
-      "summary": "**10 own commits** were recorded across `sogeisetsu/subagent-preset-select` and `sogeisetsu/sogeisetsu`, alongside 10 automated commits by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, documentation was tightened around branch and environment rules, Chinese terminology, checklists, bundle overrides, and the base bundle remaining installed, while a release-assets helper script was added. The repository also published `v1.4.0`. In `sogeisetsu/sogeisetsu`, `AGENTS.md` was synchronized with deployed behavior, new-repository discovery was changed to use Create/Public events to avoid missing first-round commits, and the SenseTime provider was retired from workflow wiring, configuration, code, and regression coverage. No pull requests, issues, or reviews were recorded.",
+      "headline": "10 own commits plus 12 automated commits; subagent-preset-select v1.4.0",
+      "summary": "**10 own commits** were made across two repositories, plus 12 automated commits by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, six commits tightened branch and environment rules, added Chinese terminology and a documentation checklist, introduced a release-assets helper, documented bundle override behavior, and prepared `v1.4.0`. In `sogeisetsu/sogeisetsu`, four commits synchronized `AGENTS.md` with deployed behavior, changed new-repository discovery to use `Create`/`Public` events to avoid missing first commits, and removed the SenseTime provider's workflow wiring, configuration, code, and regression coverage. The `v1.4.0` release of `sogeisetsu/subagent-preset-select` gave `lead`, `worker`, and `reader` separate icons exported through `./<id>/icon`, and restructured the bilingual README into user documentation covering features, preset assignment, custom presets, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package now contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` or later within the `<0.3.0` range. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "Each preset now ships a distinct icon exported as `./<id>/icon`: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book. The bilingual README files were restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` Desktop."
+          "summary": "The `lead`, `worker`, and `reader` presets now have distinct icons exported as `./<id>/icon`, so the Plugins page no longer shows one shared image for all three component rows. The English and Chinese READMEs were restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior was unchanged: preset declarations, toolsets, persona, and locale text were untouched. The package grew from 19 to 22 files with the three preset icons, and custom preset pools copied from `lead/preset.patch.yml` must copy the new declaration again before reapplying allowlist changes."
         }
       ]
     },
     "zh": {
-      "headline": "两个仓库共 10 次本人提交，另有 10 次自动提交",
-      "summary": "当天在 `sogeisetsu/subagent-preset-select` 和 `sogeisetsu/sogeisetsu` 共完成 **10 次本人提交**，另有 10 次由 `github-actions[bot]` 自动提交。`sogeisetsu/subagent-preset-select` 收紧了分支与环境规则、中文术语、文档检查清单、bundle 覆盖方式及基础 bundle 保持安装的说明，并新增 release-assets 辅助脚本，随后发布 `v1.4.0`。`sogeisetsu/sogeisetsu` 将 `AGENTS.md` 与已上线行为同步，改用 Create/Public 事件发现新仓以消除首轮提交漏采，并下线商汤 provider 的 workflow 接线、配置、代码与回归覆盖。当天没有 pull request、issue 或 review 记录。",
+      "headline": "10 次本人提交，另有 12 次自动提交；subagent-preset-select v1.4.0",
+      "summary": "当天在两个仓库完成 **10 次本人提交**，另有 12 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/subagent-preset-select` 的六次提交中，收紧了分支与环境规则，补充中文术语和文档检查清单，新增 release-assets 辅助脚本，记录 bundle 覆盖行为，并完成 `v1.4.0` 发布准备。在 `sogeisetsu/sogeisetsu` 的四次提交中，将 `AGENTS.md` 与已上线行为同步，改用 `Create`/`Public` 事件发现新仓以避免漏采首轮提交，并下线商汤 provider 的 workflow 接线、配置、代码与回归测试。`sogeisetsu/subagent-preset-select` 的 `v1.4.0` 为 `lead`、`worker` 和 `reader` 分别提供图标，并通过 `./<id>/icon` 导出，同时将中英双语 README 重构为涵盖特性、预设指派、自定义预设、安装、使用和回滚的用户文档。运行时行为、preset 声明、工具集、人设与 locale 文案均未改变；安装包文件数由 19 个增至 22 个，新增三个 preset 图标，并要求 DSH `0.2.2-rc.5` 及以上且低于 `0.3.0`。当天没有 pull request、issue、review 或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "三个 preset 现在各自提供图标，并通过 `./<id>/icon` 导出：`lead` 为父节点分支到两个子节点，`worker` 为蓝铅笔配琥珀色笔尖，`reader` 为开卷书。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖、安装、使用与回滚。运行时行为、preset 声明、工具集、人设和 locale 文案均未改变；安装包共 22 个文件，新增 3 个 preset 图标，并要求 DSH `0.2.2-rc.5` Desktop。"
+          "summary": "`lead`、`worker` 和 `reader` 三个 preset 现各用独立图标，并通过 `./<id>/icon` 导出，Plugins 页不再让三行组件共用同一图像。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 的对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为没有变化，preset 声明、工具集、人设和 locale 文案均未改动。安装包由 19 个文件增至 22 个，新增三个 preset 图标；从 `lead/preset.patch.yml` 复制过自定义预设池的用户，升级后需重新复制新版声明再修改白名单。"
         }
       ]
     }
@@ -256,5 +256,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "0fad2a2f38bbec60e1ddc6d1265ddd749c31736f9646e431525f93e40b25ece9"
+  "dataHash": "7b2faebb0895d70186bf2f06d4cb37afb91324d8e33d4e937766c240dd5fb206"
 }
