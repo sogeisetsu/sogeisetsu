@@ -3,7 +3,7 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T14:51:07.023Z",
+  "generatedAt": "2026-11-29T16:51:02.126Z",
   "empty": false,
   "totals": {
     "commits": 63,
@@ -346,7 +346,7 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 29,
+      "automated": 31,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -366,7 +366,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 29,
+  "automatedCommits": 31,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -526,24 +526,24 @@
   ],
   "ai": {
     "en": {
-      "headline": "63 commits across 4 repos, plus 29 automated commits",
-      "summary": "**63 commits** were recorded across four repositories, alongside 29 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, work archived the paused `ui-preview` skill, added a Chinese skills README and a third documentation sync pair, introduced a zero-dependency frontmatter check, and adjusted skill invocation and menu visibility rules. In `sogeisetsu/subagent-preset-select`, documentation covered upstream submission rules, npm installation and icon checks, terminology and version examples, while Windows lock-triage tools and a release-assets helper were added. In `sogeisetsu/sogeisetsu`, summary generation was corrected to derive per-repository rows and numbers from code, reject missing repositories, and align prompts with handoff review; child-process output capture fell back to file redirection where named pipes are blocked, and new repositories are now discovered through Create/Public events. The user also added a knowledge entry about three DSH plugin hot-reload channels and two thresholds in `sogeisetsu/opencode-agent-sandbox`, and commented on the existing discussion “[Bug] Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)” in `deepseek-ai/deepseek-harness`.",
+      "headline": "63 commits across 4 repos, plus 31 automated commits",
+      "summary": "**63 commits** were recorded across four repositories, alongside 31 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, work archived the paused `ui-preview` skill, added a Chinese skills README and a third documentation pair, introduced a zero-dependency frontmatter check, and adjusted skill invocation and menu visibility. In `sogeisetsu/subagent-preset-select`, documentation covered upstream submission rules, installation and version examples, terminology checks, branch and environment rules, and Chinese checklists, while Windows lock-triage tools and a release-assets helper were added. In `sogeisetsu/sogeisetsu`, summary generation was corrected to derive repository rows and numbers from code, reject missing repositories, and align prompts and wiring assertions; child-process output capture fell back to file redirection where named pipes are prohibited, and new-repository discovery switched to Create/Public events. The user also documented DSH plugin hot-loading channels in `sogeisetsu/opencode-agent-sandbox` and joined the existing discussion “Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)” in `deepseek-ai/deepseek-harness` #13191.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "Each preset now ships its own icon: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book, exported as `./<id>/icon`. The bilingual README was restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declaration and bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text are unchanged; the package now contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` Desktop."
+          "summary": "The `lead`, `worker`, and `reader` presets now each ship a distinct icon, exported as `./<id>/icon`, so the Plugins page no longer shows one shared image for all three rows. The bilingual README was restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declarations, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` Desktop or later within the `<0.3.0` range."
         }
       ]
     },
     "zh": {
-      "headline": "4 个仓库共 63 次提交，另有 29 次自动提交",
-      "summary": "当天在四个仓库共记录 **63 次提交**，另有 29 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins`，工作包括归档暂停的 `ui-preview` 技能、新增中文技能 README 与第三组文档同步配对、加入零依赖的 frontmatter 检查，并调整技能调用与菜单显示规则。在 `sogeisetsu/subagent-preset-select`，文档补充了上游提交渠道与规则、npm 安装和图标检查、术语与版本示例，同时新增 Windows 锁排查工具和发布资源辅助脚本。在 `sogeisetsu/sogeisetsu`，修正了摘要生成逻辑，使“按仓库”的行与数字由代码决定、漏写仓库即拒收，并统一 prompt 与交接评审口径；子进程输出捕获在禁止命名管道的沙箱下改为文件重定向，新仓库通过 Create/Public 事件发现。用户还在 `sogeisetsu/opencode-agent-sandbox` 收录了 DSH 插件热加载三条通道与两个门槛的知识条目，并在 `deepseek-ai/deepseek-harness` 的现有讨论“[Bug] Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)”中发表评论。",
+      "headline": "4 个仓库共 63 次提交，另有 31 次自动提交",
+      "summary": "当天在四个仓库记录了 **63 次提交**，另有 31 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，工作归档了暂停使用的 `ui-preview` 技能，新增中文技能 README 和第三组文档配对，加入零依赖的 frontmatter 检查，并调整技能调用方式与菜单可见性。在 `sogeisetsu/subagent-preset-select` 中，文档补充了上游提交规则、安装与版本示例、术语检查、分支和环境规则及中文清单，同时加入 Windows 锁排查工具和发布资源辅助脚本。在 `sogeisetsu/sogeisetsu` 中，摘要生成改为由代码决定仓库行与数字，缺少仓库时直接拒收，并统一 prompt 口径与接线断言；禁止命名管道的沙箱下，子进程输出捕获退回文件重定向，新仓库发现改用 Create/Public 事件。用户还在 `sogeisetsu/opencode-agent-sandbox` 记录了 DSH 插件热加载通道，并在 `deepseek-ai/deepseek-harness` #13191 的既有讨论“Host process burns ~150% CPU indefinitely: chokidar watcher left on a deleted directory (Windows)”中参与讨论。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "三个 preset 现在各自提供图标：`lead` 为父节点分支到两个子节点，`worker` 为蓝铅笔配琥珀色笔尖，`reader` 为开卷书，均以 `./<id>/icon` 导出。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明与 bundle 覆盖、安装、使用和回滚。运行时行为、preset 声明、工具集、人设与 locale 文案均未改变；安装包现有 22 个文件，新增三个 preset 图标，并要求 DSH `0.2.2-rc.5` Desktop。"
+          "summary": "`lead`、`worker` 和 `reader` 三个 preset 现在各自提供独立图标，通过 `./<id>/icon` 导出，Plugins 页的三行不再共用同一张图片。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义 preset 声明、安装、使用和回滚。运行时行为、preset 声明、工具集、人设和 locale 文案均未改变；安装包共 22 个文件，其中新增三个 preset 图标，要求 DSH `0.2.2-rc.5` Desktop 及 `<0.3.0` 范围内的更高版本。"
         }
       ]
     }
@@ -551,5 +551,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "943124b9ca5708bbde821c27c13aff54347a731969cdadfabd9b9948fd5e0760"
+  "dataHash": "44ab75b37b5c985196384a7a322f8fa253646b1a2d5002b0cd186f25471edb1f"
 }

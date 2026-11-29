@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-10-30",
-  "windowEnd": "2026-11-28",
+  "windowStart": "2026-10-31",
+  "windowEnd": "2026-11-29",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T07:18:06.563Z",
+  "generatedAt": "2026-11-29T16:51:37.142Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 287,
+    "commits": 332,
     "prs": 1,
-    "issues": 3,
+    "issues": 1,
     "reviews": 0
   },
-  "automatedCommits": 578,
+  "automatedCommits": 583,
   "sources": {
-    "2026-10-30": "daily",
     "2026-10-31": "daily",
     "2026-11-01": "daily",
     "2026-11-02": "daily",
@@ -45,11 +44,12 @@
     "2026-11-25": "daily",
     "2026-11-26": "daily",
     "2026-11-27": "daily",
-    "2026-11-28": "daily"
+    "2026-11-28": "daily",
+    "2026-11-29": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "2b8e45e68dc7a0584cebaf649685bf56bdc5cbc19d6947152a985da96ba547ba",
+  "dataHash": "2eb8b12f7888c68810957e5b9cff0aab5ea5b29f10c3412a178759a7e80cad04",
   "repos": [
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
@@ -62,21 +62,30 @@
     },
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "commits": 64,
+      "commits": 77,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 4
+      "releases": 5
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "commits": 56,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
     },
     {
       "repo": "sogeisetsu/opencode-skill-management",
-      "commits": 39,
+      "commits": 32,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 2
+      "releases": 1
     },
     {
       "repo": "sogeisetsu/pixel-logo-toolkit",
@@ -88,31 +97,22 @@
       "releases": 2
     },
     {
-      "repo": "sogeisetsu/opencode-go-model-picker",
-      "commits": 20,
-      "automated": 0,
-      "prs": 0,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 3
-    },
-    {
-      "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "commits": 19,
-      "automated": 0,
-      "prs": 0,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
       "repo": "sogeisetsu/sogeisetsu",
-      "commits": 15,
-      "automated": 578,
+      "commits": 25,
+      "automated": 583,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
       "releases": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "commits": 12,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 2
     },
     {
       "repo": "sogeisetsu/dsh-ecosystem-report",
@@ -120,15 +120,6 @@
       "automated": 0,
       "prs": 0,
       "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
-      "repo": "openchamber/openchamber",
-      "commits": 0,
-      "automated": 0,
-      "prs": 0,
-      "issues": 2,
       "reviews": 0,
       "releases": 0
     },
