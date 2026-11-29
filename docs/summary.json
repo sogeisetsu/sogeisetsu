@@ -3,7 +3,7 @@
   "windowEnd": "2026-11-28",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T03:08:09.446Z",
+  "generatedAt": "2026-11-29T03:19:31.639Z",
   "missing": {
     "days": 0,
     "dates": []
@@ -50,42 +50,152 @@
   "backfilled": [],
   "backfillLimits": {},
   "dataHash": "2b8e45e68dc7a0584cebaf649685bf56bdc5cbc19d6947152a985da96ba547ba",
+  "repos": [
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "commits": 87,
+      "automated": 0,
+      "prs": 1,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "commits": 64,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 4
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "commits": 39,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 2
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "commits": 29,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 2
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "commits": 20,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 3
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "commits": 19,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "commits": 15,
+      "automated": 578,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "commits": 11,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "openchamber/openchamber",
+      "commits": 0,
+      "automated": 0,
+      "prs": 0,
+      "issues": 2,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "commits": 2,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "microsoft/PowerToys",
+      "commits": 0,
+      "automated": 0,
+      "prs": 0,
+      "issues": 1,
+      "reviews": 0,
+      "releases": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "commits": 1,
+      "automated": 0,
+      "prs": 0,
+      "issues": 0,
+      "reviews": 0,
+      "releases": 0
+    }
+  ],
   "ai": {
     "en": {
-      "headline": "287 own commits across 12 repos, with 11 releases and a sandbox PR",
-      "teaser": "Most of the window went into OpenCode skill tooling: a sandbox knowledge base, a subagent preset bundle, skill management and a Go model picker, each shipped as tagged releases.",
-      "overview": "The window was dominated by OpenCode skill and plugin tooling, spread over several small repositories that were each pushed toward a tagged release. Own commits totalled 287, alongside 578 automated commits, 1 pull request, 3 issue actions and no reviews.\n\n### Sandbox and knowledge base\n\n`sogeisetsu/opencode-agent-sandbox` took the largest share of work: the knowledge base was reorganised around V2 plugin and tool registration, GitHub agent installables, CLI versus MCP selection and instruction injection layers. Review commands were split by role, a minimum verification step was added to the ingest flow, and the plain-language skill was tightened after an oracle review, with its execution section removed and tool constraints folded into the opening.\n\n### Presets, skills and model picker\n\n`sogeisetsu/subagent-preset-select` was renamed to `dsh-subagent-preset-select`, flattened to the repo root and split into subpath plugins per preset, with Chinese READMEs and locale metadata added and a shipped skill-path resolution fixed in the lead preset. `sogeisetsu/opencode-skill-management` moved all four actions to a single JSON object with a declared output schema, serialised disable/enable to stop concurrent writes from overwriting each other, and shipped 1.1.0 and 1.2.1. `sogeisetsu/opencode-go-model-picker` landed priced accounting with Console calibration and output v2, then a 3.0.0 rewrite that cut the model-facing text by roughly an order of magnitude, followed by 3.0.1 enforcing the candidate menu and per-source chains.\n\n### Tooling, reports and upstream issues\n\n`sogeisetsu/pixel-logo-toolkit` gained automatic text wrapping with overflow protection, a bilingual CLI and a 40-image command gallery, released as 0.2.0 and 0.3.0. `sogeisetsu/dsh-openchamber-plugins` started porting OpenChamber features into DSH plugins, adding a hidden-files toggle and init and doc-sync skills. `sogeisetsu/dsh-ecosystem-report` was reworked for mobile viewports and given a new theme switcher and GitHub button. On the upstream side, an issue was opened against `microsoft/PowerToys` about a Shortcut Guide NullReferenceException, and two issues were raised or followed in `openchamber/openchamber`, including one about the Console MCP server missing from settings.",
+      "headline": "OpenCode skill tooling, DSH plugins and a pixel logo CLI across 30 days",
+      "teaser": "Most work went into OpenCode skill and plugin repositories: sandbox knowledge docs, subagent preset packaging, JSON tool output, and a pixel logo CLI with wrapping and overflow protection.",
+      "overview": "Across the 2026-10-30 to 2026-11-28 window the account recorded 287 own commits plus 578 automated commits, 1 pull request, 3 issue actions (opened, closed or commented) and no reviews. All 30 days carry data; no day is missing.\n\n### OpenCode skill and plugin work\n\nThe largest share of effort went to `sogeisetsu/opencode-agent-sandbox`, where knowledge documents were collected and corrected: V2 plugin and tool registration findings, the division of labour between three review commands, GitHub agent installable layers, CLI versus MCP selection, and instruction-injection levels, plus a WAL mechanism section merged into the openchamber-storage notes. The plain-language skill was tightened against an oracle review and its execution section removed. One pull request was opened in that repository.\n\n`sogeisetsu/subagent-preset-select` was renamed to `dsh-subagent-preset-select`, flattened to the repository root, and split into per-preset subpath plugins; Chinese READMEs, per-language plugin metadata and a shipped skill-path fix in the lead preset followed. `sogeisetsu/opencode-skill-management` moved all four actions to a single JSON object with a declared output schema, serialized disable/enable writes to stop concurrent overwrites, and shipped 1.1.0, 1.2.0 and 1.2.1.\n\n### Pixel logo CLI and model picker\n\n`sogeisetsu/pixel-logo-toolkit` gained automatic text wrapping with overflow protection, a bilingual command line, an English-default README with a Chinese version, a 40-image command gallery, and a Korean font fix because Ark Pixel's ko build lacks Hangul; it released 0.2.0 and 0.3.0. `sogeisetsu/opencode-go-model-picker` delivered priced accounting with Console calibration and output v2, then a 3.0.0 rewrite that cut the model-facing text by roughly 92 percent, followed by 3.0.1 enforcing the candidate menu and per-source chains.\n\n### Profile, reports and smaller repos\n\n`sogeisetsu/sogeisetsu` tightened AGENTS.md, added a Xiaohongshu Dots provider as a daily-report fallback, added a generated-artifact gate to the daily workflow, and fed full release notes into the AI summary. `sogeisetsu/dsh-openchamber-plugins` ported OpenChamber features into DSH plugins, adding a hidden-files toggle and init and zh-doc-sync skills. `sogeisetsu/dsh-ecosystem-report` fixed mobile layout at 375 and 414 widths and reworked theme switching and visual styling. `sogeisetsu/sopen-translate` documented the Google 2 key path, and `sogeisetsu/myBlog` added screenshots of a DSH stats bug.\n\nOutside own repositories, an issue was opened against `microsoft/PowerToys` about a Shortcut Guide NullReferenceException, and two issues were opened or commented on in `openchamber/openchamber` about storage management and a missing Console MCP server.",
       "highlights": [
         {
           "repo": "sogeisetsu/opencode-agent-sandbox",
           "number": 1,
           "kind": "pr",
-          "text": "Opened a pull request in the sandbox repository, the only PR of the window.",
+          "text": "Opened a pull request in the sandbox repository during the knowledge-documentation push.",
           "url": "https://github.com/sogeisetsu/opencode-agent-sandbox/pull/1"
-        },
-        {
-          "repo": "sogeisetsu/opencode-go-model-picker",
-          "kind": "release",
-          "text": "Released 2.0.0 with priced accounting and Console calibration, then 3.0.0 and 3.0.1.",
-          "url": "https://github.com/sogeisetsu/opencode-go-model-picker/releases/tag/v2.0.0"
         },
         {
           "repo": "sogeisetsu/opencode-skill-management",
           "kind": "release",
-          "text": "Released 1.1.0 with JSON output for all four actions and 1.2.0 with divergence and frontmatter fixes.",
+          "text": "v1.1.0 made all four skill_management actions return one JSON object with a declared output schema.",
           "url": "https://github.com/sogeisetsu/opencode-skill-management/releases/tag/v1.1.0"
         },
         {
-          "repo": "sogeisetsu/subagent-preset-select",
+          "repo": "sogeisetsu/opencode-go-model-picker",
           "kind": "release",
-          "text": "Released 1.2.0 through 1.3.0, adding the Lead preset and a lean npm package.",
-          "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
+          "text": "3.0.0 reduced the model-facing Markdown from 104,181 to 8,291 characters.",
+          "url": "https://github.com/sogeisetsu/opencode-go-model-picker/releases/tag/v2.0.0"
         },
         {
           "repo": "sogeisetsu/pixel-logo-toolkit",
           "kind": "release",
-          "text": "Released 0.2.0 and 0.3.0 with automatic wrapping and overflow protection.",
+          "text": "v0.3.0 added automatic text wrapping, overflow protection and a full CLI manual.",
           "url": "https://github.com/sogeisetsu/pixel-logo-toolkit/releases/tag/v0.3.0"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "kind": "release",
+          "text": "v1.2.0 introduced the Lead preset so each subagent can be given a different preset.",
+          "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "microsoft/PowerToys",
@@ -105,89 +215,89 @@
       "byRepo": [
         {
           "repo": "sogeisetsu/opencode-agent-sandbox",
-          "text": "87 own commits and 1 pull request, no automated commits. The knowledge base was rebuilt around V2 plugin and tool registration, GitHub agent installables, CLI/MCP selection and instruction injection, with a minimum verification step added to the ingest flow and the plain-language skill tightened after review."
+          "text": "87 own commits, 0 automated commits, 1 pull request, 0 issue actions, 0 reviews, 0 releases. Work centred on knowledge documents: V2 plugin and tool registration findings, review-command division of labour, GitHub agent installable layers, CLI versus MCP selection, instruction-injection levels, and a WAL section merged into openchamber-storage. The plain-language skill was tightened and its execution section removed."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
-          "text": "64 own commits and 4 releases. The package was renamed to `dsh-subagent-preset-select`, flattened to the repo root and split into per-preset subpath plugins, with Chinese READMEs, locale metadata and a fix to skill-path resolution in the lead preset."
+          "text": "64 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 4 releases. The package was renamed to dsh-subagent-preset-select, flattened to the repository root and split into per-preset subpath plugins; Chinese READMEs and per-language metadata were added and the lead preset's skill-path resolution restored. Releases 1.2.0, 1.2.1, 1.2.2 and 1.3.0 covered the Lead preset, a lean package, a Git-install documentation correction and npm publishing."
         },
         {
           "repo": "sogeisetsu/opencode-skill-management",
-          "text": "39 own commits and 2 releases. All four actions now return one JSON object with a declared output schema, disable/enable writes were serialised to avoid concurrent overwrites, and the README, changelog and site pages were updated for 1.1.0 and 1.2.1."
+          "text": "39 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 2 releases. All four actions now return a single JSON object with a declared output schema, disable/enable writes were serialized to avoid concurrent overwrites, and the docs site and README moved to the 1.1.0 contract. Releases 1.1.0 and 1.2.0 shipped, the latter fixing the diverged-skill summary and frontmatter boolean handling."
         },
         {
           "repo": "sogeisetsu/pixel-logo-toolkit",
-          "text": "29 own commits and 2 releases. Text now wraps automatically with overflow protection, the CLI is bilingual, Korean switched to the Galmuri font, and a 40-image command gallery plus rewritten README usage section were added."
+          "text": "29 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 2 releases. Added automatic text wrapping and overflow protection, a bilingual command line, an English-default README with a Chinese version, a 40-image example gallery, and a Korean font fix since Ark Pixel's ko build lacks Hangul. Releases 0.2.0 and 0.3.0 shipped."
         },
         {
           "repo": "sogeisetsu/opencode-go-model-picker",
-          "text": "20 own commits and 3 releases. Priced accounting with Console calibration and output v2 landed, then 3.0.0 simplified the skill to one entry point and one reference, and 3.0.1 enforced the candidate menu and per-source chains."
+          "text": "20 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 3 releases. Priced accounting, Console calibration and output v2 landed in 2.0.0; 3.0.0 collapsed the skill to one entry point and one reference, cutting model-facing text by about 92 percent; 3.0.1 enforced the candidate menu, per-source chains and a comparing check gate."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
-          "text": "19 own commits, no releases. OpenChamber features began being ported as DSH plugins, adding a hidden-files toggle and init and zh-doc-sync skills, plus a Chinese README, porting rules and a todo backlog."
+          "text": "19 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 0 releases. OpenChamber features were ported into DSH plugins, with a hidden-files toggle, an init project-instructions skill and a zh-doc-sync skill added, plus a Chinese README, porting rules and a packed reinstall flow."
         },
         {
           "repo": "sogeisetsu/sogeisetsu",
-          "text": "15 own commits plus 578 automated commits. The daily report workflow gained a generated-output gate, release notes are now fed fully into the AI with a collapsible page section, and the summary rules were tightened to reject bare issue counts."
+          "text": "15 own commits plus 578 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 0 releases. AGENTS.md was tightened, a Xiaohongshu Dots provider added as a daily-report fallback, a generated-artifact gate added to the daily workflow, and full release notes fed into the AI summary with a collapsible page layout."
         },
         {
           "repo": "sogeisetsu/dsh-ecosystem-report",
-          "text": "11 own commits, no releases. Mobile layout was fixed for 375 and 414 viewports, the theme switcher became a single button with a popup menu, and the report gained a GitHub button, LICENSE and three newly listed plugins."
+          "text": "11 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 0 releases. Mobile layout was fixed at 375 and 414 widths, theme switching became a single button with a popup menu, and visual styling was refined; three plugins were merged into the resource list and a GitHub repository button added."
         },
         {
           "repo": "openchamber/openchamber",
-          "text": "No commits; 2 issue actions. One issue was opened about Settings > MCP omitting the Console MCP server OpenCode adds at runtime, and a storage-management issue about temp files was followed."
+          "text": "0 own commits, 0 automated commits, 0 pull requests, 2 issue actions, 0 reviews, 0 releases. One issue was opened about Settings > MCP omitting the Console MCP server OpenCode adds at runtime, and a storage-management issue about seeing and clearing a task's temp files was commented on."
         },
         {
           "repo": "sogeisetsu/sopen-translate",
-          "text": "2 own commits, no releases. The settings card now explains how to obtain a Google 2 key, and the G2 status documentation was corrected."
+          "text": "2 own commits, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 0 releases. The G2 status was corrected and the settings card now explains how to obtain a Google 2 key."
         },
         {
           "repo": "microsoft/PowerToys",
-          "text": "No commits; 1 issue action. An issue was opened reporting that Hold-Win activation in Shortcut Guide throws a NullReferenceException and shows nothing when the runner process cannot be inspected."
+          "text": "0 own commits, 0 automated commits, 0 pull requests, 1 issue action, 0 reviews, 0 releases. An issue was opened reporting that Hold-Win activation in Shortcut Guide throws a NullReferenceException and shows nothing when the runner process cannot be inspected."
         },
         {
           "repo": "sogeisetsu/myBlog",
-          "text": "1 own commit, no releases. Screenshots of the DSH stats show-context-delta bug were added to the blog."
+          "text": "1 own commit, 0 automated commits, 0 pull requests, 0 issue actions, 0 reviews, 0 releases. Screenshots of the DSH stats show-context-delta bug were added to the blog."
         }
       ]
     },
     "zh": {
-      "headline": "12 个仓库共 287 次本人提交，11 个版本发布与 1 个沙箱 PR",
-      "teaser": "本期主要投入 OpenCode 技能工具链：沙箱知识库、子智能体预设包、技能管理与 Go 模型选择器，各自都推进到带标签的版本发布。",
-      "overview": "本期工作集中在 OpenCode 技能与插件工具链上，分散在若干小仓库中，每个仓库都推进到了带标签的发布。本人提交共 287 次，另有 578 次自动提交，1 个拉取请求，3 次 issue 互动（新开、关闭或评论），没有代码评审。\n\n### 沙箱与知识库\n\n`sogeisetsu/opencode-agent-sandbox` 占的份额最大：知识库围绕 V2 插件与工具注册、GitHub agent 可安装物、CLI 与 MCP 的选型以及指令注入层级重新整理。审查命令按职责拆分，入库流程补上了最小验证步骤，plain-language 技能按评审意见收紧，删掉执行章节并把工具约束并入开头。\n\n### 预设、技能与模型选择器\n\n`sogeisetsu/subagent-preset-select` 改名为 `dsh-subagent-preset-select`，包结构压平到仓库根目录并按预设拆成 subpath 插件，补上中文 README 与本地化元数据，并修复了 lead 预设中随包分发的技能路径解析。`sogeisetsu/opencode-skill-management` 把四个动作统一输出为单个 JSON 对象并声明 output schema，disable/enable 改为串行化以避免并发写互相覆盖，先后发布 1.1.0 与 1.2.1。`sogeisetsu/opencode-go-model-picker` 落地了带价格的计费与 Console 校准及输出 v2，随后 3.0.0 把模型需要阅读的文本压缩了约一个数量级，3.0.1 又强制了候选模型菜单与按来源的链长。\n\n### 工具、报告与上游 issue\n\n`sogeisetsu/pixel-logo-toolkit` 新增文本自动折行与溢出保护、中英双语命令行和 40 张命令示例画廊，发布 0.2.0 与 0.3.0。`sogeisetsu/dsh-openchamber-plugins` 开始把 OpenChamber 功能移植为 DSH 插件，加入隐藏文件开关以及 init 与文档同步技能。`sogeisetsu/dsh-ecosystem-report` 针对移动端视口重做布局，并换成单按钮主题切换和 GitHub 仓库按钮。上游方面，向 `microsoft/PowerToys` 提交了 Shortcut Guide 空引用异常的 issue，在 `openchamber/openchamber` 新开或跟进两个 issue，其中一个关于设置页缺少 Console MCP 服务器。",
+      "headline": "30 天：OpenCode 技能工具、DSH 插件与像素 Logo 命令行",
+      "teaser": "主要精力放在 OpenCode 技能与插件仓库：沙箱知识文档、子智能体预设打包、JSON 工具输出，以及支持自动折行的像素 Logo 命令行。",
+      "overview": "2026-10-30 至 2026-11-28 这个窗口内，账号共记录 287 次本人提交，另有 578 次自动提交，1 个拉取请求，3 次 issue 互动（新开、关闭或评论），评审为 0。30 天全部有数据，没有缺失日期。\n\n### OpenCode 技能与插件\n\n投入最多的是 `sogeisetsu/opencode-agent-sandbox`，集中整理与纠错知识文档：V2 插件与工具注册实测、三种审查命令的分工、GitHub agent 四层可安装物、CLI 与 MCP 的选型、指令注入层级，并把 WAL 机制并入 openchamber-storage 篇。plain-language 技能按 oracle 评审收紧，并删去执行章节。该仓库还开了一个拉取请求。\n\n`sogeisetsu/subagent-preset-select` 改名为 `dsh-subagent-preset-select`，包结构拍平到仓库根，并按预设拆成子路径插件；随后补了中文 README、按语言的插件元数据，并修复 lead 预设的技能路径解析。`sogeisetsu/opencode-skill-management` 把四个动作统一输出单个 JSON 对象并声明 output schema，disable/enable 写入改为串行化以避免并发覆盖，先后发布 1.1.0、1.2.0 与 1.2.1。\n\n### 像素 Logo 命令行与模型选择器\n\n`sogeisetsu/pixel-logo-toolkit` 新增文本自动折行与溢出保护、中英双语命令行、英文默认加中文版的 README、40 张命令示例画廊，并因 Ark Pixel 的 ko 版不含谚文而改用 Galmuri 字体；发布了 0.2.0 与 0.3.0。`sogeisetsu/opencode-go-model-picker` 完成计价核算、Console 校准与输出 v2，随后 3.0.0 把模型需读的文本压缩约 92%，3.0.1 又强制候选菜单、按来源决定链长并加入比对校验。\n\n### 个人主页、报告与其余仓库\n\n`sogeisetsu/sogeisetsu` 收紧 AGENTS.md，接入小红书 Dots 作为日报链尾兜底，日报 workflow 增加生成物校验门禁，并把完整 release notes 喂入 AI 摘要。`sogeisetsu/dsh-openchamber-plugins` 把 OpenChamber 功能移植为 DSH 插件，新增隐藏文件开关以及 init、zh-doc-sync 两个技能。`sogeisetsu/dsh-ecosystem-report` 修复 375 与 414 视口的移动端布局，并重做主题切换与视觉样式。`sogeisetsu/sopen-translate` 补充 Google 2 密钥获取路径，`sogeisetsu/myBlog` 加入 DSH 统计 bug 的截图。\n\n在本人仓库之外，向 `microsoft/PowerToys` 提了一个关于 Shortcut Guide 空引用异常的 issue，并在 `openchamber/openchamber` 就存储管理与缺失的 Console MCP 服务器新开或评论了两个 issue。",
       "highlights": [
         {
           "repo": "sogeisetsu/opencode-agent-sandbox",
           "number": 1,
           "kind": "pr",
-          "text": "在沙箱仓库开了一个拉取请求，是本期唯一的 PR。",
+          "text": "在知识文档整理期间，于沙箱仓库开了一个拉取请求。",
           "url": "https://github.com/sogeisetsu/opencode-agent-sandbox/pull/1"
-        },
-        {
-          "repo": "sogeisetsu/opencode-go-model-picker",
-          "kind": "release",
-          "text": "发布 2.0.0，带价格计费与 Console 校准，随后发布 3.0.0 与 3.0.1。",
-          "url": "https://github.com/sogeisetsu/opencode-go-model-picker/releases/tag/v2.0.0"
         },
         {
           "repo": "sogeisetsu/opencode-skill-management",
           "kind": "release",
-          "text": "发布 1.1.0，四个动作改为 JSON 输出；1.2.0 修复分歧统计与 frontmatter 布尔值问题。",
+          "text": "v1.1.0 让 skill_management 的四个动作统一返回单个 JSON 对象并声明 output schema。",
           "url": "https://github.com/sogeisetsu/opencode-skill-management/releases/tag/v1.1.0"
         },
         {
-          "repo": "sogeisetsu/subagent-preset-select",
+          "repo": "sogeisetsu/opencode-go-model-picker",
           "kind": "release",
-          "text": "从 1.2.0 到 1.3.0 连续发布，新增 Lead 预设并精简为 npm 安装包。",
-          "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
+          "text": "3.0.0 把模型需读的 Markdown 从 104,181 字符压到 8,291 字符。",
+          "url": "https://github.com/sogeisetsu/opencode-go-model-picker/releases/tag/v2.0.0"
         },
         {
           "repo": "sogeisetsu/pixel-logo-toolkit",
           "kind": "release",
-          "text": "发布 0.2.0 与 0.3.0，加入自动折行与溢出保护。",
+          "text": "v0.3.0 新增自动折行、溢出保护与完整的命令行手册。",
           "url": "https://github.com/sogeisetsu/pixel-logo-toolkit/releases/tag/v0.3.0"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "kind": "release",
+          "text": "v1.2.0 引入 Lead 预设，可为每个子智能体指定不同预设。",
+          "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "microsoft/PowerToys",
@@ -200,58 +310,58 @@
           "repo": "openchamber/openchamber",
           "number": 5935,
           "kind": "issue",
-          "text": "提交 issue，指出设置页 MCP 缺少 OpenCode 运行时添加的 Console MCP 服务器。",
+          "text": "提交 issue，指出设置中的 MCP 页缺少 OpenCode 运行时添加的 Console MCP 服务器。",
           "url": "https://github.com/openchamber/openchamber/issues/5935"
         }
       ],
       "byRepo": [
         {
           "repo": "sogeisetsu/opencode-agent-sandbox",
-          "text": "87 次本人提交，0 次自动提交，1 个拉取请求。知识库围绕 V2 插件与工具注册、GitHub agent 可安装物、CLI/MCP 选型与指令注入重建，入库流程补上最小验证步骤，plain-language 技能按评审收紧。"
+          "text": "87 次本人提交，0 次自动提交，1 个拉取请求，0 次 issue 互动，0 次评审，0 个发布。工作集中在知识文档：V2 插件与工具注册实测、审查命令分工、GitHub agent 可安装物、CLI 与 MCP 选型、指令注入层级，并把 WAL 一节并入 openchamber-storage。plain-language 技能被收紧并删去执行章节。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
-          "text": "64 次本人提交，0 次自动提交，4 个版本发布。包改名为 `dsh-subagent-preset-select`，压平到仓库根目录并按预设拆成 subpath 插件，补中文 README 与本地化元数据，修复 lead 预设的技能路径解析。"
+          "text": "64 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，4 个发布。包改名为 dsh-subagent-preset-select，拍平到仓库根并按预设拆成子路径插件；补了中文 README 与按语言元数据，修复 lead 预设的技能路径解析。1.2.0、1.2.1、1.2.2、1.3.0 四个版本分别覆盖 Lead 预设、精简安装包、Git 安装文档更正与 npm 发布。"
         },
         {
           "repo": "sogeisetsu/opencode-skill-management",
-          "text": "39 次本人提交，0 次自动提交，2 个版本发布。四个动作统一返回单个 JSON 对象并声明 output schema，disable/enable 串行化避免并发覆盖，README、CHANGELOG 与站点页同步到 1.1.0 和 1.2.1。"
+          "text": "39 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，2 个发布。四个动作改为输出单个 JSON 对象并声明 output schema，disable/enable 写入串行化以避免并发覆盖，文档站与 README 同步到 1.1.0 契约。发布 1.1.0 与 1.2.0，后者修复了技能差异汇总与 frontmatter 布尔值处理。"
         },
         {
           "repo": "sogeisetsu/pixel-logo-toolkit",
-          "text": "29 次本人提交，0 次自动提交，2 个版本发布。文本支持自动折行与溢出保护，命令行改为中英双语，韩语改用 Galmuri 字体，并新增 40 张示例画廊与重写的 README 用法章节。"
+          "text": "29 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，2 个发布。新增自动折行与溢出保护、中英双语命令行、英文默认加中文版的 README、40 张示例画廊，并因 Ark Pixel 的 ko 版不含谚文而改用 Galmuri 字体。发布 0.2.0 与 0.3.0。"
         },
         {
           "repo": "sogeisetsu/opencode-go-model-picker",
-          "text": "20 次本人提交，0 次自动提交，3 个版本发布。落地带价格的计费、Console 校准与输出 v2，3.0.0 把技能简化为一个入口与一份参考，3.0.1 强制候选菜单与按来源的链长。"
+          "text": "20 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，3 个发布。2.0.0 落地计价核算、Console 校准与输出 v2；3.0.0 收敛为单一入口与单一参考文档，模型需读文本减少约 92%；3.0.1 强制候选菜单、按来源决定链长并加入比对校验。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
-          "text": "19 次本人提交，0 次自动提交，无版本发布。开始把 OpenChamber 功能移植为 DSH 插件，加入隐藏文件开关、init 与 zh-doc-sync 技能，并补中文 README、移植规则与待办清单。"
+          "text": "19 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，0 个发布。把 OpenChamber 功能移植为 DSH 插件，新增隐藏文件开关、init 项目指令技能与 zh-doc-sync 技能，并补中文 README、移植规则与打包重装流程。"
         },
         {
           "repo": "sogeisetsu/sogeisetsu",
-          "text": "15 次本人提交，另有 578 次自动提交。日报 workflow 增加生成物校验门禁，release notes 全量喂入 AI 且页面默认收起，摘要规则收紧到拒收裸 issue 计数。"
+          "text": "15 次本人提交，另有 578 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，0 个发布。收紧 AGENTS.md，接入小红书 Dots 作为日报兜底，日报 workflow 增加生成物校验门禁，并把完整 release notes 喂入 AI 摘要、页面默认收起可展开。"
         },
         {
           "repo": "sogeisetsu/dsh-ecosystem-report",
-          "text": "11 次本人提交，0 次自动提交，无版本发布。修复 375 与 414 视口的移动端布局，主题切换改为单按钮弹出菜单，并加入 GitHub 仓库按钮、LICENSE 与三个新收录插件。"
+          "text": "11 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，0 个发布。修复 375 与 414 视口的移动端布局，主题切换改为单按钮加弹出菜单，并精修视觉样式；资料库并入 3 个插件，右上角加了 GitHub 仓库按钮。"
         },
         {
           "repo": "openchamber/openchamber",
-          "text": "0 次本人提交，0 次自动提交，2 次 issue 互动（新开、关闭或评论）。新开一个 issue 指出设置页 MCP 缺少 OpenCode 运行时添加的 Console MCP 服务器，并跟进了一个临时文件清理相关的 issue。"
+          "text": "0 次本人提交，0 次自动提交，0 个拉取请求，2 次 issue 互动，0 次评审，0 个发布。新开一个 issue，指出设置中的 MCP 页缺少 OpenCode 运行时添加的 Console MCP 服务器；并就查看与清理任务临时文件的存储管理 issue 做了评论。"
         },
         {
           "repo": "sogeisetsu/sopen-translate",
-          "text": "2 次本人提交，0 次自动提交，无版本发布。设置卡片补充了 Google 2 密钥的获取方式，并更正了 G2 状态的文档说明。"
+          "text": "2 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，0 个发布。更正 G2 状态，并在设置卡片中说明如何获取 Google 2 密钥。"
         },
         {
           "repo": "microsoft/PowerToys",
-          "text": "0 次本人提交，0 次自动提交，1 次 issue 互动（新开、关闭或评论）。提交 issue 反映 Shortcut Guide 的 Hold-Win 激活在无法检查 runner 进程时抛出空引用异常且不显示任何内容。"
+          "text": "0 次本人提交，0 次自动提交，0 个拉取请求，1 次 issue 互动，0 次评审，0 个发布。提交 issue，反映 Shortcut Guide 的 Hold-Win 激活在无法检查 runner 进程时抛出空引用异常且不显示任何内容。"
         },
         {
           "repo": "sogeisetsu/myBlog",
-          "text": "1 次本人提交，0 次自动提交，无版本发布。补充了 DSH 统计页「显示上下文增量」缺陷的截图。"
+          "text": "1 次本人提交，0 次自动提交，0 个拉取请求，0 次 issue 互动，0 次评审，0 个发布。为博客补充了 DSH 统计「显示上下文增量」bug 的截图。"
         }
       ]
     }
