@@ -3,10 +3,10 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T08:51:04.268Z",
+  "generatedAt": "2026-11-29T10:51:08.439Z",
   "empty": false,
   "totals": {
-    "commits": 46,
+    "commits": 55,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,54 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 28,
+      "count": 37,
       "own": true,
       "messages": [
+        {
+          "sha": "396e42c4f44b5eb20ce05e02bc97c5726dd6697a",
+          "message": "docs: point the docs at the archived ui-preview skill",
+          "ts": "2026-11-29T10:45:21Z"
+        },
+        {
+          "sha": "289d9b7957cdaa6c2872d8f1de08f5aee3b0af42",
+          "message": "refactor(archive): move the paused ui-preview skill under archive/",
+          "ts": "2026-11-29T10:45:03Z"
+        },
+        {
+          "sha": "22bb5884be507c7fe7e468aea3b80df54d2d39d4",
+          "message": "docs: add the Chinese skills README",
+          "ts": "2026-11-29T10:25:20Z"
+        },
+        {
+          "sha": "789e0b3c0115777c1d30fab8da52c8b6b8d99d94",
+          "message": "feat(zh-doc-sync): cover skills/README.md as a third doc pair",
+          "ts": "2026-11-29T10:25:13Z"
+        },
+        {
+          "sha": "61f0b48e2982821a5af4cfad28169589029aeddc",
+          "message": "docs: record the skill check and the frontmatter-menu cache pitfall",
+          "ts": "2026-11-29T09:37:34Z"
+        },
+        {
+          "sha": "61217fa57e6d33d0bebdc346e4360288f5a32591",
+          "message": "chore(scripts): add a zero-dependency skill frontmatter check",
+          "ts": "2026-11-29T09:37:22Z"
+        },
+        {
+          "sha": "aa2c698aa5b306d518ed1f2bc495f1d2b278c179",
+          "message": "docs(skills): record the invocation policy",
+          "ts": "2026-11-29T09:28:40Z"
+        },
+        {
+          "sha": "72badc611803dd3011cba6259b360ca7f177b41a",
+          "message": "docs(skills): hide three behaviour-discipline skills from the slash menu",
+          "ts": "2026-11-29T09:28:23Z"
+        },
+        {
+          "sha": "887592db5f0027be96e2a0d4fcafa6b6b7cf3d19",
+          "message": "docs(skills): make handoff-review user-invoked only",
+          "ts": "2026-11-29T09:28:06Z"
+        },
         {
           "sha": "68b65329bca5d87387d424b24dcb50ad8fcb757c",
           "message": "fix(skills): repair deepwork's invalid frontmatter",
@@ -227,7 +272,7 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 22,
+      "automated": 24,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -272,7 +317,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 22,
+  "automatedCommits": 24,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -420,24 +465,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "46 commits across 3 repositories and one v1.4.0 release",
-      "summary": "**46 commits** were recorded across three repositories, with 22 additional automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 28 own commits repaired `deepwork` frontmatter, documented third-party provenance and attribution, indexed templates, added lane and gate prompts, and tightened skill descriptions and triggers. In `sogeisetsu/sogeisetsu`, 12 own commits made summary repository rows code-driven, rejected missing repositories, added file-based subprocess output fallback, documented `lib/child-output.mjs`, and discovered new repositories through Create/Public events. In `sogeisetsu/subagent-preset-select`, 6 own commits tightened documentation, added a release-assets helper, and prepared `v1.4.0`. The `v1.4.0` release added distinct icons for the `lead`, `worker`, and `reader` presets and restructured the bilingual README without changing runtime behavior. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "55 commits across 3 repos, plus 24 automated commits",
+      "summary": "**55 commits** were recorded across three repositories, with 24 additional automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 37 own commits archived the paused `ui-preview` skill, added a Chinese skills README, extended Chinese documentation sync to a third doc pair, and added a zero-dependency frontmatter check. The same repository also documented invocation policy, hid three behaviour-discipline skills from the slash menu, made `handoff-review` user-invoked only, and repaired invalid frontmatter in `deepwork`. In `sogeisetsu/sogeisetsu`, 12 own commits tightened summary validation, made per-repository rows and figures code-driven, added a fallback from named pipes to file redirection for subprocess output capture, and discovered new repositories through Create/Public events. Documentation there covered `.ghcache/` and `.acl-recovery/` ignores, two-layer fact sources, and `lib/child-output.mjs`. In `sogeisetsu/subagent-preset-select`, 6 own commits tightened branch and environment rules, added Chinese terminology and a documentation checklist, introduced a release-assets helper, and published `v1.4.0`. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "Each preset now has its own icon: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book. The icons are exported as `./<id>/icon`, and the package now contains 22 files, including three new preset icons. The English and Chinese READMEs were restructured to cover features, `lead` versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, personas, and locale text remain unchanged."
+          "summary": "Each preset now ships a distinct icon exported as `./<id>/icon`: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book. The bilingual README was restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declaration, bundle overrides, installation, usage, and rollback. Runtime behaviour was unchanged: preset declarations, toolsets, persona, and locale text stayed the same, while the package grew from 19 to 22 files with the three preset icons added."
         }
       ]
     },
     "zh": {
-      "headline": "3 个仓库共 46 次提交，并发布 v1.4.0",
-      "summary": "当天在三个仓库记录了 **46 次提交**，另有 22 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 28 次本人提交中，修复了 `deepwork` 的无效 frontmatter，补充第三方来源与署名说明，索引模板并加入 lane 与 gate 提示词，同时精简技能描述和触发条件。在 `sogeisetsu/sogeisetsu` 的 12 次本人提交中，将按仓库汇总行与数字改由代码决定，拒绝漏写仓库的输入，为子进程输出增加文件重定向回退，记录 `lib/child-output.mjs` 职责，并通过 Create/Public 事件发现新仓库。在 `sogeisetsu/subagent-preset-select` 的 6 次本人提交中，收紧了文档规则，新增发布资源辅助脚本并完成 `v1.4.0` 准备。`v1.4.0` 为 `lead`、`worker` 和 `reader` 预设分别加入图标，并重构中英双语 README，未改变运行时行为。当天没有记录拉取请求、issue、评审或讨论。",
+      "headline": "3 个仓库共 55 次提交，另有 24 次自动提交",
+      "summary": "当天在三个仓库记录了 **55 次提交**，另有 24 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 的 37 次本人提交归档了暂停使用的 `ui-preview` skill，新增中文 skills README，将中文文档同步扩展到第三组文档，并加入零依赖的 frontmatter 检查。该仓库还记录了调用策略，将三个行为规范类 skill 从斜杠菜单隐藏，把 `handoff-review` 改为仅限用户调用，并修复 `deepwork` 的无效 frontmatter。`sogeisetsu/sogeisetsu` 的 12 次本人提交收紧了摘要校验，让按仓库的行与数字由代码决定，在禁止命名管道的沙箱中为子进程输出捕获加入文件重定向回退，并通过 Create/Public 事件发现新仓库；相关文档补充了 `.ghcache/`、`.acl-recovery/` 忽略规则、两层事实来源和 `lib/child-output.mjs` 职责。`sogeisetsu/subagent-preset-select` 的 6 次本人提交收紧分支与环境规则，补充中文术语和文档清单，新增 release-assets 辅助脚本，并发布 `v1.4.0`。当天没有记录拉取请求、issue、评审或讨论。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "三个预设现在各有独立图标：`lead` 为父节点分支到两个子节点，`worker` 为蓝色铅笔配琥珀色笔尖，`reader` 为打开的书。图标通过 `./<id>/icon` 导出，安装包现有 22 个文件，其中新增了 3 个预设图标。英文与中文 README 重构为标准用户文档，涵盖特性、`lead` 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用和回滚。运行时行为、预设声明、工具集、人设和 locale 文案均未改动。"
+          "summary": "三个 preset 现在各自提供独立图标，并通过 `./<id>/icon` 导出：`lead` 为父节点分支到两个子节点，`worker` 为蓝色铅笔配琥珀色笔尖，`reader` 为打开的书。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为没有变化，preset 声明、工具集、人设和 locale 文案均保持不变；包内文件由 19 个增至 22 个，新增三个 preset 图标。"
         }
       ]
     }
@@ -445,5 +490,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "461709ab2f7f862f63c2671f843312b5550c3b2b30dee820debea8885e4be9db"
+  "dataHash": "8ad09bcaf6562d4fca6c1291090cf403bf3c5c7a79dd0a4e619cae07194240f1"
 }
