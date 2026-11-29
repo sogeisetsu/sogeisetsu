@@ -286,6 +286,9 @@ async function main() {
     backfilled: collected.backfilled,
     backfillLimits: collected.backfillLimits,
     dataHash: collected.dataHash,
+    // 每仓库确定数字（代码统计，非 AI）：页面「按仓库」段的行与数字都由它决定，
+    // AI 只提供叙述文本。AI 漏写某个仓库时，这一节仍然完整。
+    repos: collected.aiPayload.repos,
     ai,
     aiProvider,
     aiModel,

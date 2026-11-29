@@ -852,6 +852,58 @@ await check("validate: byRepo 长尾窗口（>24 个仓库）允许截断到硬�
     ["capped24", Boolean(res.ok && res.value.en.byRepo.length === 24)],
   ];
 });
+await check("render: 「按仓库」的行由代码 repos 决定（AI 漏写也不丢仓库）", () => {
+  // 2026-11 事故回归：模型没写某个仓库时，这一节仍然要把它列出来，并给出代码统计的数字。
+  const s = {
+    windowStart: "2026-10-30",
+    windowEnd: "2026-11-28",
+    days: 30,
+    username: "tester",
+    generatedAt: "2026-11-29T03:08:09.446Z",
+    totals: { commits: 151, prs: 1, issues: 0, reviews: 0 },
+    automatedCommits: 0,
+    repos: [
+      // dropped 这个仓库在 AI 文本里完全没有
+      { repo: "sogeisetsu/subagent-preset-select", commits: 64, automated: 0, prs: 0, issues: 0, reviews: 0, releases: 4 },
+      { repo: "sogeisetsu/opencode-agent-sandbox", commits: 87, automated: 0, prs: 1, issues: 0, reviews: 0, releases: 0 },
+    ],
+    ai: {
+      en: { headline: "h", teaser: "t", overview: "o", highlights: [], byRepo: [{ repo: "sogeisetsu/opencode-agent-sandbox", text: "Sandbox work." }] },
+      zh: { headline: "h", teaser: "t", overview: "o", highlights: [], byRepo: [{ repo: "sogeisetsu/opencode-agent-sandbox", text: "沙箱工作。" }] },
+    },
+  };
+  const html = renderSummaryPage({ summary: s });
+  return [
+    ["droppedStillListed", html.includes("sogeisetsu/subagent-preset-select")],
+    ["droppedEnNumbers", html.includes("64 own commits") && html.includes("4 releases")],
+    ["droppedZhNumbers", html.includes("本人提交 64 次") && html.includes("版本发布 4 个")],
+    ["aiTextAttached", html.includes("Sandbox work.") && html.includes("沙箱工作。")],
+    ["pillUsesCodeCount", /<span class="pill">2<\/span>/.test(html)],
+    ["noAiOnlyRepo", !html.includes("sogeisetsu/not-in-data")],
+  ];
+});
+
+await check("render: repos 缺失时退回「只渲染 AI 列表」的旧行为", () => {
+  const s = {
+    windowStart: "2026-10-30",
+    windowEnd: "2026-11-28",
+    days: 30,
+    username: "tester",
+    generatedAt: "2026-11-29T03:08:09.446Z",
+    totals: { commits: 1, prs: 0, issues: 0, reviews: 0 },
+    ai: {
+      en: { headline: "h", teaser: "t", overview: "o", highlights: [], byRepo: [{ repo: "owner/legacy", text: "Legacy row." }] },
+      zh: { headline: "h", teaser: "t", overview: "o", highlights: [], byRepo: [{ repo: "owner/legacy", text: "旧数据。" }] },
+    },
+  };
+  const html = renderSummaryPage({ summary: s });
+  return [
+    ["legacyListed", html.includes("owner/legacy")],
+    ["legacyText", html.includes("Legacy row.")],
+    ["noNumsRow", !html.includes('<div class="byrepo-nums')],
+  ];
+});
+
 await check("prompt: summaryFeedback 按原因给章节式纠正提示（3-6 段 / 4200 / markdown）", () => {
   const seg = summaryFeedback("en.overview 段数不足（当前 1 段）", 0);
   const sent = summaryFeedback("en.overview 句数不足（4 < 6）", 0);

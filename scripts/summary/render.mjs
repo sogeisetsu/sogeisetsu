@@ -325,22 +325,108 @@ function highlightsBody(ai) {
 
 // ---------------------------------------------------------------- by repository
 
-/** byRepo 列表体：`.repo` 标题 + 双语正文（同样按 index 配对）。 */
-function byRepoBody(ai) {
+/**
+ * 「按仓库」每一行的确定数字（代码生成，双语）—— 与 AI 叙述并列，不互相替代。
+ *
+ * 为什么要它：这一节原先只渲染 `ai.*.byRepo`，哪些仓库出现、有几个仓库全由模型决定，
+ * 所以模型漏写一个仓库，页面上就整节消失（2026-11 事故：sogeisetsu/subagent-preset-select
+ * 在输入里排第 2、64 次提交 + 4 个 release，线上「按仓库」段完全没有它）。
+ * 现在仓库清单与数字来自 summary.repos（collect.mjs 统计），AI 只提供描述文本。
+ *
+ * 口径与页面其他数字一致：本人提交与自动提交是**相加**关系，不写「其中」；
+ * issue 是动作数（新开 / 关闭 / 评论），不写成「新建 N 个 issue」。
+ */
+function repoNumbers(row) {
+  const r = O(row);
+  const commits = num(r.commits);
+  const automated = num(r.automated);
+  const prs = num(r.prs);
+  const issues = num(r.issues);
+  const reviews = num(r.reviews);
+  const releases = num(r.releases);
+
+  const en = [];
+  if (commits > 0) en.push(`${commits} own ${commits === 1 ? 'commit' : 'commits'}`);
+  if (automated > 0) en.push(`${commits > 0 ? 'plus ' : ''}${automated} automated ${automated === 1 ? 'commit' : 'commits'}`);
+  if (prs > 0) en.push(`${prs} ${prs === 1 ? 'pull request' : 'pull requests'}`);
+  if (issues > 0) en.push(`${issues} issue ${issues === 1 ? 'action' : 'actions'}`);
+  if (reviews > 0) en.push(`${reviews} ${reviews === 1 ? 'review' : 'reviews'}`);
+  if (releases > 0) en.push(`${releases} ${releases === 1 ? 'release' : 'releases'}`);
+
+  const zh = [];
+  if (commits > 0) zh.push(`本人提交 ${commits} 次`);
+  if (automated > 0) zh.push(`${commits > 0 ? '另有 ' : ''}${automated} 次自动提交`);
+  if (prs > 0) zh.push(`拉取请求 ${prs} 个`);
+  if (issues > 0) zh.push(`issue 互动 ${issues} 次`);
+  if (reviews > 0) zh.push(`评审 ${reviews} 次`);
+  if (releases > 0) zh.push(`版本发布 ${releases} 个`);
+
+  if (en.length === 0) en.push('no recorded activity');
+  if (zh.length === 0) zh.push('无可统计活动');
+  return { en: en.join(', '), zh: zh.join('，') };
+}
+
+/** 把 AI 的 byRepo 按仓库名索引（同一仓库每种语言各留第一条非空文本）。 */
+function byRepoTextIndex(list) {
+  const map = new Map();
+  for (const raw of A(list)) {
+    const e = O(raw);
+    const repo = S(e.repo).trim();
+    const text = S(e.text).trim();
+    if (!repo || !text || map.has(repo)) continue;
+    map.set(repo, text);
+  }
+  return map;
+}
+
+/**
+ * byRepo 列表体：**行由 summary.repos（代码统计）决定**，AI 文本按仓库名挂上去。
+ * `.repo` 标题 + 代码数字行 + （有的话）双语 AI 叙述。
+ *
+ * 兼容：summary.repos 缺失（旧 summary.json / --rerender 旧产物）时退回
+ * 「只渲染 AI 列表」的老行为，避免旧文件渲染成空段。
+ * AI 写了但 repos 里没有的仓库仍会渲染（防御性：宁可多一条，也不丢 AI 已写的正文）。
+ */
+function byRepoBody(ai, repos) {
   const listEn = A(O(ai.en).byRepo);
   const listZh = A(O(ai.zh).byRepo);
-  const count = Math.max(listEn.length, listZh.length);
+  const enText = byRepoTextIndex(listEn);
+  const zhText = byRepoTextIndex(listZh);
+  const codeRows = A(repos).filter((r) => S(O(r).repo).trim());
+
   const rows = [];
+  const seen = new Set();
+
+  if (codeRows.length > 0) {
+    for (const row of codeRows) {
+      const r = O(row);
+      const repo = S(r.repo).trim();
+      if (!repo || seen.has(repo)) continue;
+      seen.add(repo);
+      const nums = repoNumbers(r);
+      const text = bilingualBlock(enText.get(repo) ?? '', zhText.get(repo) ?? '', 'zh', 'ai-summary');
+      rows.push(
+        `<li><div class="repo byrepo-title">${esc(repo)}</div>` +
+          `<div class="byrepo-nums i18n" data-lang="en">${esc(nums.en)}</div>` +
+          `<div class="byrepo-nums i18n" data-lang="zh">${esc(nums.zh)}</div>` +
+          `${text}</li>`
+      );
+    }
+  }
+
+  // AI 里出现、但代码 repos 没有的仓库（旧产物 / 防御）：照旧渲染，别丢正文
+  const count = Math.max(listEn.length, listZh.length);
   for (let i = 0; i < count; i += 1) {
     const a = O(listEn[i]);
     const b = O(listZh[i]);
     const repo = S(a.repo || b.repo).trim();
+    if (repo && seen.has(repo)) continue;
     const text = bilingualBlock(a.text ?? b.text, b.text ?? a.text, 'zh', 'ai-summary');
     if (!repo && !text) continue;
-    rows.push(
-      `<li>${repo ? `<div class="repo byrepo-title">${esc(repo)}</div>` : ''}${text}</li>`
-    );
+    if (repo) seen.add(repo);
+    rows.push(`<li>${repo ? `<div class="repo byrepo-title">${esc(repo)}</div>` : ''}${text}</li>`);
   }
+
   return rows.length ? `<ul class="list">${rows.join('')}</ul>` : '';
 }
 
@@ -609,15 +695,16 @@ export function renderSummaryPage({ summary, username } = {}) {
   if (hl) parts.push(section('spark', 'Highlights', '要点', pill(A(O(ai).highlights).length || A(O(ai).zh.highlights).length, 0), hl));
 
   // By repository
-  // 与 Highlights 一致：标题右侧给出条数（每个有活动的仓库一条），别让两条板块一个有一个没有
-  const br = byRepoBody(ai || {});
+  // 条数与行都由代码的 summary.repos 决定（AI 只提供叙述），别让两条板块一个有一个没有
+  const codeRepos = A(s.repos).filter((r) => S(O(r).repo).trim());
+  const br = byRepoBody(ai || {}, codeRepos);
   if (br) {
     parts.push(
       section(
         'commit',
         'By repository',
         '按仓库',
-        pill(A(O(ai).byRepo).length || A(O(ai).zh.byRepo).length, 0),
+        pill(codeRepos.length || A(O(ai).byRepo).length || A(O(ai).zh.byRepo).length, 0),
         br
       )
     );
@@ -683,4 +770,6 @@ html[data-lang="zh"] .ai-h3{font-size:1rem;letter-spacing:.01em}
 .card > .trunc-notice:first-child{margin-top:0}
 .list .ai-summary{margin:9px 0 0}
 .byrepo-title{font-size:.92rem;font-weight:750;color:var(--on-surface)}
+/* 「按仓库」每行由代码统计的数字行：与 AI 叙述并列，等宽小字、比标题浅一档 */
+.byrepo-nums{font-family:var(--mono);font-size:.78rem;color:var(--on-surface-variant);margin:3px 0 0}
 `;
