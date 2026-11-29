@@ -17,3 +17,9 @@ daily-pipeline.excalidraw
 # 只入库 .vscode/extensions.json（推荐扩展清单）；settings.json 等本地编辑配置不入库
 .vscode/*
 !.vscode/extensions.json
+
+# 本地工作缓存（gh 输出 / 提交信息草稿等 run 级临时状态），不提交
+.ghcache/
+
+# 沙箱 ACL 修复的备份与一键还原脚本，属本机状态，不提交
+.acl-recovery/
