@@ -3,15 +3,66 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T03:04:30.691Z",
+  "generatedAt": "2026-11-29T03:07:05.645Z",
   "empty": false,
   "totals": {
-    "commits": 10,
+    "commits": 14,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 8,
+      "own": true,
+      "messages": [
+        {
+          "sha": "f592160e32ec7c7fe107e785241ff313cc162714",
+          "message": "chore(gitignore): 忽略 .ghcache/ 与 .acl-recovery/",
+          "ts": "2026-11-29T03:06:35Z"
+        },
+        {
+          "sha": "6db5294237ed35634711ce0ce8df02e4b9af915a",
+          "message": "fix(summary): byRepo 必须覆盖输入里的每个仓库，漏写即拒收",
+          "ts": "2026-11-29T03:06:35Z"
+        },
+        {
+          "sha": "11eccb4f416a37d818c895aeb0d04e35dc0053be",
+          "message": "docs(codemap): 记录 lib/child-output.mjs 的职责",
+          "ts": "2026-11-29T03:06:35Z"
+        },
+        {
+          "sha": "3e9e84d3faf25ca45ccdcc595a8fad2b18b571e5",
+          "message": "fix: 子进程输出捕获在禁止命名管道的沙箱下退回文件重定向",
+          "ts": "2026-11-29T03:06:35Z"
+        },
+        {
+          "sha": "2f9cd6e1d30eaeec72af5b0e44ba7504cfb7140e",
+          "message": "docs: 同步 AGENTS.md 至已上线行为，消除文档与实现偏差",
+          "ts": "2026-11-29T01:36:32Z"
+        },
+        {
+          "sha": "f0811d8eda38a002b24f515a7caacceabfa11879",
+          "message": "fix: 用 Create/Public 事件发现新仓，消除首轮提交漏采",
+          "ts": "2026-11-28T16:37:05Z"
+        },
+        {
+          "sha": "2f9c60df7312c8a385a655fc8772eb861b897a70",
+          "message": "chore(providers): 同步下线商汤的 workflow 接线与文档",
+          "ts": "2026-11-28T16:22:45Z"
+        },
+        {
+          "sha": "327b14336b5442e66c0bc478c9cb6188c1bd53c6",
+          "message": "chore(providers): 下线商汤 provider 的配置、代码与回归",
+          "ts": "2026-11-28T16:22:45Z"
+        }
+      ],
+      "automated": 13,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "count": 6,
@@ -50,40 +101,9 @@
       ],
       "automated": 0,
       "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/sogeisetsu",
-      "count": 4,
-      "own": true,
-      "messages": [
-        {
-          "sha": "2f9cd6e1d30eaeec72af5b0e44ba7504cfb7140e",
-          "message": "docs: 同步 AGENTS.md 至已上线行为，消除文档与实现偏差",
-          "ts": "2026-11-29T01:36:32Z"
-        },
-        {
-          "sha": "f0811d8eda38a002b24f515a7caacceabfa11879",
-          "message": "fix: 用 Create/Public 事件发现新仓，消除首轮提交漏采",
-          "ts": "2026-11-28T16:37:05Z"
-        },
-        {
-          "sha": "2f9c60df7312c8a385a655fc8772eb861b897a70",
-          "message": "chore(providers): 同步下线商汤的 workflow 接线与文档",
-          "ts": "2026-11-28T16:22:45Z"
-        },
-        {
-          "sha": "327b14336b5442e66c0bc478c9cb6188c1bd53c6",
-          "message": "chore(providers): 下线商汤 provider 的配置、代码与回归",
-          "ts": "2026-11-28T16:22:45Z"
-        }
-      ],
-      "automated": 12,
-      "automatedBots": [
-        "github-actions[bot]"
-      ]
     }
   ],
-  "automatedCommits": 12,
+  "automatedCommits": 13,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -231,24 +251,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "10 own commits plus 12 automated commits; subagent-preset-select v1.4.0",
-      "summary": "**10 own commits** were made across two repositories, plus 12 automated commits by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, six commits tightened branch and environment rules, added Chinese terminology and a documentation checklist, introduced a release-assets helper, documented bundle override behavior, and prepared `v1.4.0`. In `sogeisetsu/sogeisetsu`, four commits synchronized `AGENTS.md` with deployed behavior, changed new-repository discovery to use `Create`/`Public` events to avoid missing first commits, and removed the SenseTime provider's workflow wiring, configuration, code, and regression coverage. The `v1.4.0` release of `sogeisetsu/subagent-preset-select` gave `lead`, `worker`, and `reader` separate icons exported through `./<id>/icon`, and restructured the bilingual README into user documentation covering features, preset assignment, custom presets, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package now contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` or later within the `<0.3.0` range. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "14 own commits plus 13 automated commits across two repositories",
+      "summary": "**14 own commits** were recorded across `sogeisetsu/sogeisetsu` and `sogeisetsu/subagent-preset-select`, alongside 13 automated commits by `github-actions[bot]`. In `sogeisetsu/sogeisetsu`, work tightened summary validation so `byRepo` must cover every input repository, added a file-redirection fallback for subprocess output capture in sandboxes without named pipes, and switched new-repository discovery to Create/Public events to avoid missing first-round commits. The same repository also documented `lib/child-output.mjs`, synchronized `AGENTS.md` with deployed behavior, and removed the SenseTime provider's workflow wiring, configuration, code, and regression coverage. In `sogeisetsu/subagent-preset-select`, documentation rules were tightened, a release-assets helper was added, and bundle override behavior was explained. The `v1.4.0` release gave the `lead`, `worker`, and `reader` presets separate icons, restructured the bilingual README, and kept runtime behavior unchanged. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "The `lead`, `worker`, and `reader` presets now have distinct icons exported as `./<id>/icon`, so the Plugins page no longer shows one shared image for all three component rows. The English and Chinese READMEs were restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior was unchanged: preset declarations, toolsets, persona, and locale text were untouched. The package grew from 19 to 22 files with the three preset icons, and custom preset pools copied from `lead/preset.patch.yml` must copy the new declaration again before reapplying allowlist changes."
+          "summary": "The `lead`, `worker`, and `reader` presets now ship distinct icons exported through `./<id>/icon`, so the Plugins page no longer shows one shared image for all three component rows. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior was unchanged: preset declarations, toolsets, persona, and locale text stayed the same, while the package grew from 19 to 22 files with the three preset icons added."
         }
       ]
     },
     "zh": {
-      "headline": "10 次本人提交，另有 12 次自动提交；subagent-preset-select v1.4.0",
-      "summary": "当天在两个仓库完成 **10 次本人提交**，另有 12 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/subagent-preset-select` 的六次提交中，收紧了分支与环境规则，补充中文术语和文档检查清单，新增 release-assets 辅助脚本，记录 bundle 覆盖行为，并完成 `v1.4.0` 发布准备。在 `sogeisetsu/sogeisetsu` 的四次提交中，将 `AGENTS.md` 与已上线行为同步，改用 `Create`/`Public` 事件发现新仓以避免漏采首轮提交，并下线商汤 provider 的 workflow 接线、配置、代码与回归测试。`sogeisetsu/subagent-preset-select` 的 `v1.4.0` 为 `lead`、`worker` 和 `reader` 分别提供图标，并通过 `./<id>/icon` 导出，同时将中英双语 README 重构为涵盖特性、预设指派、自定义预设、安装、使用和回滚的用户文档。运行时行为、preset 声明、工具集、人设与 locale 文案均未改变；安装包文件数由 19 个增至 22 个，新增三个 preset 图标，并要求 DSH `0.2.2-rc.5` 及以上且低于 `0.3.0`。当天没有 pull request、issue、review 或讨论记录。",
+      "headline": "14 次本人提交，另有 13 次自动提交，涉及两个仓库",
+      "summary": "当天在 `sogeisetsu/sogeisetsu` 和 `sogeisetsu/subagent-preset-select` 共记录 **14 次本人提交**，另有 13 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/sogeisetsu`，工作收紧了汇总校验，要求 `byRepo` 必须覆盖输入中的每个仓库，并为禁止命名管道的沙箱增加子进程输出捕获的文件重定向回退方案，还改用 Create/Public 事件发现新仓库以避免漏采首轮提交。该仓库同时记录了 `lib/child-output.mjs` 的职责，将 `AGENTS.md` 同步到已上线行为，并下线商汤 provider 的 workflow 接线、配置、代码与回归测试。在 `sogeisetsu/subagent-preset-select`，提交收紧了分支与环境规则文档，新增发布资源辅助脚本，并解释了 bundle 覆盖规则。`v1.4.0` 为 `lead`、`worker`、`reader` 三个 preset 分别加入图标，重构了中英双语 README，运行时行为保持不变。当天没有 pull request、issue、review 或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "`lead`、`worker` 和 `reader` 三个 preset 现各用独立图标，并通过 `./<id>/icon` 导出，Plugins 页不再让三行组件共用同一图像。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 的对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为没有变化，preset 声明、工具集、人设和 locale 文案均未改动。安装包由 19 个文件增至 22 个，新增三个 preset 图标；从 `lead/preset.patch.yml` 复制过自定义预设池的用户，升级后需重新复制新版声明再修改白名单。"
+          "summary": "`lead`、`worker`、`reader` 三个 preset 现在各自随包提供独立图标，并通过 `./<id>/icon` 导出，Plugins 页的组件行不再共用同一张图片。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为没有变化，preset 声明、工具集、人设和 locale 文案均保持原样；包内文件从 19 个增加到 22 个，新增了三个 preset 图标。"
         }
       ]
     }
@@ -256,5 +276,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "7b2faebb0895d70186bf2f06d4cb37afb91324d8e33d4e937766c240dd5fb206"
+  "dataHash": "78e59fce4efd67c13c44baedbd2d26e7ca46e30bc143bf96b8c3ef4a007bada8"
 }
