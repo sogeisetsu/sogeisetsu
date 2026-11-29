@@ -3,20 +3,64 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T00:51:00.821Z",
+  "generatedAt": "2026-11-29T02:51:02.259Z",
   "empty": false,
   "totals": {
-    "commits": 3,
+    "commits": 10,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
-      "repo": "sogeisetsu/sogeisetsu",
-      "count": 3,
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 6,
       "own": true,
       "messages": [
+        {
+          "sha": "f9ac6c7069eb560760266dbb91c1e9ea0994ed90",
+          "message": "docs: tighten branch and environment rules",
+          "ts": "2026-11-29T02:42:18Z"
+        },
+        {
+          "sha": "f57de9e5eb2da8ce57eebb213ec69a07bf46833c",
+          "message": "docs: add Chinese terminology and documentation checklist",
+          "ts": "2026-11-29T02:42:17Z"
+        },
+        {
+          "sha": "15cb3a6f20c6577bae627a674b09dc2d707bb2d7",
+          "message": "feat(scripts): add release-assets helper",
+          "ts": "2026-11-29T02:42:17Z"
+        },
+        {
+          "sha": "0cedcf0bc5db521044aa1250d2fd60415d7c7cd0",
+          "message": "release: v1.4.0",
+          "ts": "2026-11-29T01:37:49Z"
+        },
+        {
+          "sha": "4f62bc6fc314e9069a0af842574094c6d3d9a1a4",
+          "message": "docs: note that the base bundle stays installed",
+          "ts": "2026-11-29T01:34:07Z"
+        },
+        {
+          "sha": "3d9e90ee791bb40ac419c15991c9277679c7c5ae",
+          "message": "docs: explain the bundle override rule instead of a one-line hack",
+          "ts": "2026-11-29T01:33:29Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "2f9cd6e1d30eaeec72af5b0e44ba7504cfb7140e",
+          "message": "docs: 同步 AGENTS.md 至已上线行为，消除文档与实现偏差",
+          "ts": "2026-11-29T01:36:32Z"
+        },
         {
           "sha": "f0811d8eda38a002b24f515a7caacceabfa11879",
           "message": "fix: 用 Create/Public 事件发现新仓，消除首轮提交漏采",
@@ -33,17 +77,26 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 9,
+      "automated": 10,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 9,
+  "automatedCommits": 10,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.4.0",
+      "name": "v1.4.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.4.0",
+      "publishedAt": "2026-11-29T01:38:31Z",
+      "notes": "# v1.4.0\n\n## 中文\n\n### 这个版本在做什么\n\n- 三个 preset 现在**各自有图标**，Plugins 页的组件行不再共用同一个图标：\n - `lead`：父节点分支到两个不同子节点（委派 / 指定预设）\n - `worker`：蓝铅笔 + 琥珀色笔尖（可写）\n - `reader`：开卷书（只读）\n 图标通过 `./<id>/icon` 导出，随包提供。\n- README（中英）重构为标准用户文档：特性、Lead 与 `standard` 对比、可指派预设池、自定义预设的声明与 bundle 覆盖方式、安装（界面 / 命令行）、使用与回滚。\n- 无运行时行为变化：preset 声明、工具集、人设与 locale 文案均未改动。\n\n### 安装包内容\n\n从实际构建的 `.tgz` 生成，深度 1–2：\n\n```text\ndsh-subagent-preset-select-1.4.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports（含每个行的 ./<id>/icon）、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # bundle 图标（分支/委派）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体 preset，暴露 agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets\n│ ├── icon.svg # lead 组件行图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友 preset（图标：铅笔）\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── reader/ # reader 单元：只读队友 preset（图标：开卷书）\n └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n```\n\n共 22 个文件（上一版 19 个，新增 3 个 preset 图标）。\n\n### 升级注意\n\n- 直接升级即可，无需额外操作；重载后在 **Plugins** 页可以看到三个组件行各自的图标。\n- 若你之前复制过 `lead/preset.patch.yml` 做自定义预设池，升级后需要把新版声明重新复制一份再改白名单。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**，再点 **添加插件**。\n2. 粘贴 npm 包名 `dsh-subagent-preset-select@latest`（或固定版本 `@1.4.0`）、GitHub 地址，或本地目录路径。\n3. 等 bundle 行出现并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**；新会话生效。\n\n命令行：`dsh plugin --profile desktop add dsh-subagent-preset-select@latest`（`--profile` 必填，Desktop 用 `desktop`）。\n\n### 要求\n\n- DSH `0.2.2-rc.5` Desktop（`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`）。\n\n### 回滚\n\n- **设置 → Agent 预设** 把新会话默认切回 `Standard`，**然后**在 **插件** 页禁用或卸载。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`；用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- Every preset now has **its own icon**, so the three component rows in Plugins no longer share one image:\n - `lead`: a parent node branching to two different children (delegation / preset choice)\n - `worker`: a blue pencil with an amber tip (writable)\n - `reader`: an open book (read-only)\n The icons are exported as `./<id>/icon` and ship in the package.\n- README (both languages) restructured into standard user documentation: features, Lead vs `standard`, assignable preset pool, declaring and shipping a custom preset, installation (UI / command line), usage, and rollback.\n- No runtime behavior change: preset declarations, toolsets, persona, and locale text are untouched.\n\n### Bundled files\n\nGenerated from the built `.tgz`, depth 1–2:\n\n```text\ndsh-subagent-preset-select-1.4.0.tgz\n├── package.json # manifest: bundle patch list, files, exports (incl. per-row ./<id>/icon), peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (branch motif)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + allowedAgentPresets\n│ ├── icon.svg # lead component-row icon\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset (pencil icon)\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── reader/ # the reader unit: read-only teammate preset (open-book icon)\n └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n```\n\n22 files (the previous release had 19; the three preset icons are new).\n\n### Upgrade notes\n\n- Upgrade in place; after a reload, the Plugins page shows a distinct icon per component row.\n- If you copied `lead/preset.patch.yml` for a custom preset pool, copy the new declaration again and re-apply your allowlist change.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins**, click **Add plugin**.\n2. Paste the npm package name `dsh-subagent-preset-select@latest` (or a pinned `@1.4.0`), the GitHub address, or a local directory path.\n3. Wait until the bundle row appears and is enabled.\n4. Open **Settings → Agent preset** and choose **Lead**; new conversations then use it.\n\nCommand line: `dsh plugin --profile desktop add dsh-subagent-preset-select@latest` (`--profile` is required; Desktop uses `desktop`).\n\n### Requirements\n\n- DSH `0.2.2-rc.5` Desktop (`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`).\n\n### Rollback\n\n- Set the new-conversation default back to `Standard` in **Settings → Agent preset**, **then** disable or remove the bundle in **Plugins**.\n\n### Verification\n\n- `SHA256SUMS.txt` is attached; verify with `sha256sum -c SHA256SUMS.txt` (or `Get-FileHash`).\n\n## Assets\n\n| Asset | Purpose |\n| --- | --- |\n| `dsh-subagent-preset-select-1.4.0.tgz` | installable runtime package |\n| `dsh-subagent-preset-select-1.4.0.zip` | the same files, for browsing |\n| `SHA256SUMS.txt` | checksums for both archives |\n\n**Full Changelog**: <https://github.com/sogeisetsu/subagent-preset-select/compare/v1.3.0...v1.4.0>"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -178,18 +231,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "3 own commits plus 9 automated commits in sogeisetsu/sogeisetsu",
-      "summary": "**3 own commits** were made in `sogeisetsu/sogeisetsu`, plus 9 automated commits by `github-actions[bot]`. The own work changed new-repository discovery to use Create/Public events, addressing missed first-round commits. It also removed SenseTime workflow wiring and documentation, then removed the SenseTime provider configuration, code, and regression coverage. No pull requests, issues, reviews, or releases were recorded for the day.",
-      "releaseNotes": []
+      "headline": "10 own commits plus 10 automated commits across two repositories",
+      "summary": "**10 own commits** were recorded across `sogeisetsu/subagent-preset-select` and `sogeisetsu/sogeisetsu`, alongside 10 automated commits by `github-actions[bot]`. In `sogeisetsu/subagent-preset-select`, documentation was tightened around branch and environment rules, Chinese terminology, checklists, bundle overrides, and the base bundle remaining installed, while a release-assets helper script was added. The repository also published `v1.4.0`. In `sogeisetsu/sogeisetsu`, `AGENTS.md` was synchronized with deployed behavior, new-repository discovery was changed to use Create/Public events to avoid missing first-round commits, and the SenseTime provider was retired from workflow wiring, configuration, code, and regression coverage. No pull requests, issues, or reviews were recorded.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.4.0",
+          "summary": "Each preset now ships a distinct icon exported as `./<id>/icon`: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book. The bilingual README files were restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, persona, and locale text were unchanged; the package contains 22 files, including three new preset icons, and requires DSH `0.2.2-rc.5` Desktop."
+        }
+      ]
     },
     "zh": {
-      "headline": "sogeisetsu/sogeisetsu 完成 3 次本人提交，另有 9 次自动提交",
-      "summary": "在 `sogeisetsu/sogeisetsu` 完成 **3 次本人提交**，另有 9 次由 `github-actions[bot]` 自动提交。本人提交将新仓库发现方式改为使用 Create/Public 事件，解决首轮提交漏采问题。随后下线商汤的 workflow 接线与文档，并移除商汤 provider 的配置、代码及回归测试。当天没有记录到 pull request、issue、review 或发布。",
-      "releaseNotes": []
+      "headline": "两个仓库共 10 次本人提交，另有 10 次自动提交",
+      "summary": "当天在 `sogeisetsu/subagent-preset-select` 和 `sogeisetsu/sogeisetsu` 共完成 **10 次本人提交**，另有 10 次由 `github-actions[bot]` 自动提交。`sogeisetsu/subagent-preset-select` 收紧了分支与环境规则、中文术语、文档检查清单、bundle 覆盖方式及基础 bundle 保持安装的说明，并新增 release-assets 辅助脚本，随后发布 `v1.4.0`。`sogeisetsu/sogeisetsu` 将 `AGENTS.md` 与已上线行为同步，改用 Create/Public 事件发现新仓以消除首轮提交漏采，并下线商汤 provider 的 workflow 接线、配置、代码与回归覆盖。当天没有 pull request、issue 或 review 记录。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.4.0",
+          "summary": "三个 preset 现在各自提供图标，并通过 `./<id>/icon` 导出：`lead` 为父节点分支到两个子节点，`worker` 为蓝铅笔配琥珀色笔尖，`reader` 为开卷书。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖、安装、使用与回滚。运行时行为、preset 声明、工具集、人设和 locale 文案均未改变；安装包共 22 个文件，新增 3 个 preset 图标，并要求 DSH `0.2.2-rc.5` Desktop。"
+        }
+      ]
     }
   },
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "264d37ab0d05c8d0d13981ca15b9647c4e78de6389bbee764238a624bb87826c"
+  "dataHash": "0fad2a2f38bbec60e1ddc6d1265ddd749c31736f9646e431525f93e40b25ece9"
 }
