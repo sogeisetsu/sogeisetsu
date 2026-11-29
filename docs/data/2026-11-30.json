@@ -3,7 +3,7 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T16:51:37.076Z",
+  "generatedAt": "2026-11-29T18:51:05.200Z",
   "empty": true,
   "totals": {
     "commits": 0,
@@ -11,8 +11,19 @@
     "issues": 0,
     "reviews": 0
   },
-  "commits": [],
-  "automatedCommits": 0,
+  "commits": [
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 0,
+      "own": true,
+      "messages": [],
+      "automated": 2,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
+    }
+  ],
+  "automatedCommits": 2,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -153,5 +164,5 @@
   "aiProvider": null,
   "aiModel": null,
   "aiFailure": null,
-  "dataHash": "2ac05664307d4ae8446bf19d562fb2a75933361d4c5fea38bee4dad538e04e13"
+  "dataHash": "880036ad50a7744808f8bfa342084d0526ac306af8b327be9cc355ba2871daa1"
 }
