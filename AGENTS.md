@@ -8,11 +8,11 @@
 
 | 产物 | 入口 | 触发 |
 | --- | --- | --- |
-| 日报 → `docs/data/`、`docs/report/`、`docs/index.html` | `scripts/daily/index.mjs` | `update-daily-report.yml`：cron `17 */2 * * *`，另有 push 触发（白名单 `scripts/daily/**`、`scripts/notify-ai-failure.mjs`、`config/**`、它自己） |
+| 日报 → `docs/data/`、`docs/report/`、`docs/index.html` | `scripts/daily/index.mjs` | `update-daily-report.yml`：cron `17 */2 * * *`，另有 push 触发（白名单 `scripts/daily/**`、`scripts/notify-ai-failure.mjs`、`config/**`、它自己）；生成后先跑 `scripts/summary/index.mjs --sync` 对齐逐日数字，再过 `verify.mjs` 门禁才提交 |
 | 近 30 天总结 → `docs/summary.{json,html}` + 首页卡片 | `scripts/summary/index.mjs` | `update-summary.yml`：cron `17 22 * * *`（UTC）—— **没有 push 触发，改完必须手动 dispatch** |
 | 近 30 天活动卡片 → `assets/30-day-activity.svg` + `README.md` | `scripts/generate-activity.mjs` | `update-activity.yml`：cron `30 */2 * * *`（无 AI） |
 
-`check.yml`（push + PR）只跑 `node scripts/daily/check.mjs`：零 secret、只读、不碰 `docs/`。
+`check.yml`（push + PR + 手动 `workflow_dispatch`）只跑 `node scripts/daily/check.mjs`：零 secret、只读、不碰 `docs/`。bot 用 `GITHUB_TOKEN` 推的生成物不会触发它，要单独验当前 HEAD 就手动 dispatch。
 
 ## 命令
 
@@ -135,7 +135,7 @@ git push
 - 提交归属＝`login` 或 `commit.author.name` 命中 `sogeisetsu` 或别名（`COMMIT_AUTHOR_ALIASES`，见 `scripts/daily/lib/github.mjs`，如 `suyue`），大小写不敏感；GitHub 按提交邮箱关联账号，未关联的署名（如本地邮箱 `suyue@localhost`）须列别名才计入本人。
 - **`data/attribution.json` 是归属修正数据（两段独立，代码只读它、不内置规则）**：`commits` 只按**完整 40 位 sha** 认（作者字符串可伪造，sha 全局唯一）；`identities` 按 **name + email 精确配对**认，`ownReposOnly` 与 `requireUnlinkedAuthor` **默认都是 true**，要放宽必须显式写 false。两段都只把「其他人类提交（原本静默丢弃）」改判为本人，`messages` 项带 `by: "attribution-sha"` / `"attribution-identity"`；**合并提交 / 机器人 / 窗口过滤 / sha 去重不受影响**。别用它做"占位身份"的长期归一 —— 正解是把仓库 / 全局 `user.name`、`user.email` 配好。
 - **事件动作时间一律取 payload 里的业务时间**（`issue/PR.created_at` / `closed_at` / `merged_at`、`comment.created_at`、`review.submitted_at`），不是事件的 `created_at`：GitHub 会重放旧 `IssuesEvent`（实证 #5489 创建 / 关闭后事件流又投一条 `opened`），用事件时间会把昨天已关闭的 issue 算进今天。同一 (仓库, 编号, 动作) 只留最早一条；评论与评审按各自 id 去重。
-- **提交扫描只认公开仓库**：`fetchOwnRepos` 用响应里的 `private` / `visibility` 过滤，`selectScanRepos` 再挡一次，`buildCommits` 另对每个待扫仓库走 `isPublicRepo`（fail-closed）。原因：`/users/:u/repos` 对带 `repo` 权限的 token 会连私有仓一起返回，本地跑会把私有仓名 + 提交标题写进 `docs/`；CI 的 `secrets.GITHUB_TOKEN` 只看得到本仓，所以线上一直没暴露。
+- **提交扫描只认公开仓库**：`fetchOwnRepos` 用响应里的 `private` / `visibility` 过滤，`selectScanRepos` 再挡一次，`buildCommits` 另对每个待扫仓库走 `isPublicRepo`（fail-closed）。扫描集 = 窗口内 **Push/Create/Public 事件**发现的仓库 ∪ `pushed_at ≥ 窗口起点` 的自有仓（≤30）：新仓转公开的 `PublicEvent` 可能早于 `/users/:u/repos` 列出它，别把发现事件缩回只有 PushEvent（`subagent-preset-select` 2026-11-27 实证）。原因：`/users/:u/repos` 对带 `repo` 权限的 token 会连私有仓一起返回，本地跑会把私有仓名 + 提交标题写进 `docs/`；CI 的 `secrets.GITHUB_TOKEN` 只看得到本仓，所以线上一直没暴露。
 - `totals` 只由展示数据求和；页面数字与 AI 摘要数字都以此为准。
 - Discussions：我发起 / 我评论 + 他人回复并入 replies（`kind=discussion_comment`）；仅公开仓库；不进 `totals` / `empty`（与 releases / stars 一致）。
 - Issue/PR 行的评论数（REST 取，含机器人与本人，仅展示，不进 `totals`；仓库非公开或读取失败则不显示）：**Issue＝会话评论**，**PR＝会话评论＋行内评审评论**（与 Replies 段口径对齐）；**窗口已关闭的定稿日冻结已存 JSON 里的快照**，重采集不取实时值（「今天」滚动报仍取实时值；`--force` 会一并重取，是口径变更后的逃生口）。重跑已关闭日期时 `replies` / `stateChanges` 可能比原产物多（历史漏采被补录，属修复而非漂移），被冻结的只有评论数。
@@ -155,6 +155,7 @@ git push
 
 - 活动卡片线的事件翻页**只认 `Link` 头**（`decideEventPage()`），别用「满页即有下一页」推断 —— 最后一页恰好满页时会请求不存在的页并拿到 `HTTP 422 pagination is limited for this resource`（历史坑，已修）。第 2 页起的 422 / 4xx / 5xx 重试耗尽属「分页到底」：告警 + 停 + 保留已取部分并置 `stoppedByLimit`。**只有第 1 页取不到才 fail**。看到 `stoppedByLimit` 告警是预期行为。
 - `update-activity.yml` 没有 push 触发 —— 看到它被 `workflow_dispatch` 触发，是 Cloudflare watchdog 在补 GitHub 丢掉的 schedule，不是有人手动跑。
+- 日报连续多轮卡在「校验生成物」并报 `summary: totals = 逐日 Σ: commits N≠ΣM`：定稿日补录了新提交、summary 没跟上（2026-11-28 实证）。现在日报 workflow 在门禁前跑 `summary --sync` 自动对齐；若仍红先确认这一步还在，别手改 `docs/summary.json`。
 - `.openchamber/`、`.opencode/`、`.slim/`、`.history/`、`data/ai-failure.json`、`data/ai-diagnosis.md`、`scripts/preview-*.svg`、`assets/_preview.html`、`daily-pipeline.excalidraw` 都在 `.gitignore` 里 —— 不用管，也别提交。
 
 ## Repository Map
