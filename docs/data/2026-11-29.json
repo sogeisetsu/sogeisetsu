@@ -3,10 +3,10 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T10:51:08.439Z",
+  "generatedAt": "2026-11-29T12:51:05.318Z",
   "empty": false,
   "totals": {
-    "commits": 55,
+    "commits": 60,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -272,16 +272,41 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 24,
+      "automated": 26,
       "automatedBots": [
         "github-actions[bot]"
       ]
     },
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "count": 6,
+      "count": 11,
       "own": true,
       "messages": [
+        {
+          "sha": "346744ae35dd043a9852cb88bdad24631542fc6a",
+          "message": "docs: pin the install example to the current release",
+          "ts": "2026-11-29T12:08:41Z"
+        },
+        {
+          "sha": "05717f227acfb733dc3c1d21dc4479eb79719edc",
+          "message": "docs(skill): add terminology and version-example checks",
+          "ts": "2026-11-29T12:06:23Z"
+        },
+        {
+          "sha": "507fbb4ca6928684a21f6471faf518c99a371fbe",
+          "message": "docs: move post-release changelog entries and pin the writing rule",
+          "ts": "2026-11-29T12:06:23Z"
+        },
+        {
+          "sha": "b8bad43a98f39da3e330c1f1a1c9fa300d985b63",
+          "message": "docs(agents): record delete-pending ghost entries",
+          "ts": "2026-11-29T11:59:28Z"
+        },
+        {
+          "sha": "0ef52c5b6282d4855a20f68a47c58bf31f5a7899",
+          "message": "feat(scripts): add Windows lock-triage tools",
+          "ts": "2026-11-29T11:58:53Z"
+        },
         {
           "sha": "f9ac6c7069eb560760266dbb91c1e9ea0994ed90",
           "message": "docs: tighten branch and environment rules",
@@ -317,7 +342,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 24,
+  "automatedCommits": 26,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -465,24 +490,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "55 commits across 3 repos, plus 24 automated commits",
-      "summary": "**55 commits** were recorded across three repositories, with 24 additional automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 37 own commits archived the paused `ui-preview` skill, added a Chinese skills README, extended Chinese documentation sync to a third doc pair, and added a zero-dependency frontmatter check. The same repository also documented invocation policy, hid three behaviour-discipline skills from the slash menu, made `handoff-review` user-invoked only, and repaired invalid frontmatter in `deepwork`. In `sogeisetsu/sogeisetsu`, 12 own commits tightened summary validation, made per-repository rows and figures code-driven, added a fallback from named pipes to file redirection for subprocess output capture, and discovered new repositories through Create/Public events. Documentation there covered `.ghcache/` and `.acl-recovery/` ignores, two-layer fact sources, and `lib/child-output.mjs`. In `sogeisetsu/subagent-preset-select`, 6 own commits tightened branch and environment rules, added Chinese terminology and a documentation checklist, introduced a release-assets helper, and published `v1.4.0`. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "60 commits across three repositories, plus 26 automated commits",
+      "summary": "**60 commits** were recorded across three repositories, with 26 additional automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 37 own commits archived the paused `ui-preview` skill, added a Chinese skills README and a third doc pair for `skills/README.md`, introduced a zero-dependency frontmatter check, and adjusted slash-menu visibility and invocation rules. In `sogeisetsu/sogeisetsu`, 12 own commits tightened summary validation so `byRepo` must cover every input repository, made repository rows and numbers code-derived, added a file-redirection fallback for subprocess output capture, and switched new-repository discovery to Create/Public events. In `sogeisetsu/subagent-preset-select`, 11 own commits added Windows lock-triage tools, a release-assets helper, terminology and version-example checks, and documentation rules for branches, environments, and post-release changelogs. The `v1.4.0` release of `sogeisetsu/subagent-preset-select` gave `lead`, `worker`, and `reader` separate icons and restructured the bilingual README, without changing runtime behavior. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "Each preset now ships a distinct icon exported as `./<id>/icon`: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book. The bilingual README was restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declaration, bundle overrides, installation, usage, and rollback. Runtime behaviour was unchanged: preset declarations, toolsets, persona, and locale text stayed the same, while the package grew from 19 to 22 files with the three preset icons added."
+          "summary": "Each preset now ships its own icon: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book, exported as `./<id>/icon`. The bilingual README was restructured into standard user documentation covering features, Lead versus `standard`, assignable preset pools, custom preset declaration and bundle overrides, installation, usage, and rollback. The package contains 22 files, three more than the previous release because of the new preset icons, and preset declarations, toolsets, persona, and locale text remain unchanged at runtime."
         }
       ]
     },
     "zh": {
-      "headline": "3 个仓库共 55 次提交，另有 24 次自动提交",
-      "summary": "当天在三个仓库记录了 **55 次提交**，另有 24 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 的 37 次本人提交归档了暂停使用的 `ui-preview` skill，新增中文 skills README，将中文文档同步扩展到第三组文档，并加入零依赖的 frontmatter 检查。该仓库还记录了调用策略，将三个行为规范类 skill 从斜杠菜单隐藏，把 `handoff-review` 改为仅限用户调用，并修复 `deepwork` 的无效 frontmatter。`sogeisetsu/sogeisetsu` 的 12 次本人提交收紧了摘要校验，让按仓库的行与数字由代码决定，在禁止命名管道的沙箱中为子进程输出捕获加入文件重定向回退，并通过 Create/Public 事件发现新仓库；相关文档补充了 `.ghcache/`、`.acl-recovery/` 忽略规则、两层事实来源和 `lib/child-output.mjs` 职责。`sogeisetsu/subagent-preset-select` 的 6 次本人提交收紧分支与环境规则，补充中文术语和文档清单，新增 release-assets 辅助脚本，并发布 `v1.4.0`。当天没有记录拉取请求、issue、评审或讨论。",
+      "headline": "三个仓库共 60 次提交，另有 26 次自动提交",
+      "summary": "三个仓库共记录 **60 次提交**，另有 26 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，37 次本人提交归档了暂停使用的 `ui-preview` 技能，新增中文技能 README 和覆盖 `skills/README.md` 的第三组文档配对，加入零依赖的 frontmatter 检查，并调整斜杠菜单可见性与调用规则。在 `sogeisetsu/sogeisetsu` 中，12 次本人提交收紧了摘要校验，要求 `byRepo` 覆盖输入中的每个仓库，改为由代码决定仓库行与数字，为子进程输出捕获增加文件重定向回退方案，并改用 Create/Public 事件发现新仓库。在 `sogeisetsu/subagent-preset-select` 中，11 次本人提交新增 Windows 锁排查工具、发布资源辅助脚本、术语与版本示例检查，以及分支、环境和发布后变更日志的文档规则。`sogeisetsu/subagent-preset-select` 的 `v1.4.0` 版本为 `lead`、`worker` 和 `reader` 分别加入图标并重构双语 README，运行时行为未变。当天没有记录拉取请求、issue 或评审。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "三个 preset 现在各自提供独立图标，并通过 `./<id>/icon` 导出：`lead` 为父节点分支到两个子节点，`worker` 为蓝色铅笔配琥珀色笔尖，`reader` 为打开的书。中英双语 README 被重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行时行为没有变化，preset 声明、工具集、人设和 locale 文案均保持不变；包内文件由 19 个增至 22 个，新增三个 preset 图标。"
+          "summary": "每个 preset 现在都提供独立图标：`lead` 为父节点分支到两个子节点，`worker` 为蓝色铅笔配琥珀色笔尖，`reader` 为打开的书，均通过 `./<id>/icon` 导出。双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明与 bundle 覆盖方式、安装、使用和回滚。安装包共 22 个文件，比上一版多 3 个 preset 图标文件，preset 声明、工具集、人设和 locale 文案在运行时均未改变。"
         }
       ]
     }
@@ -490,5 +515,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "8ad09bcaf6562d4fca6c1291090cf403bf3c5c7a79dd0a4e619cae07194240f1"
+  "dataHash": "553c53c047b1c9139da68f69d884ab0c16920ff2f61e332778c41ebe6e54c6b3"
 }
