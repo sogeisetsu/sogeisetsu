@@ -3,20 +3,174 @@
   "windowStart": "2026-11-29T00:00:00+08:00",
   "windowEnd": "2026-11-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-29T06:51:10.200Z",
+  "generatedAt": "2026-11-29T08:51:04.268Z",
   "empty": false,
   "totals": {
-    "commits": 21,
+    "commits": 46,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
-      "repo": "sogeisetsu/sogeisetsu",
-      "count": 11,
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 28,
       "own": true,
       "messages": [
+        {
+          "sha": "68b65329bca5d87387d424b24dcb50ad8fcb757c",
+          "message": "fix(skills): repair deepwork's invalid frontmatter",
+          "ts": "2026-11-29T08:48:24Z"
+        },
+        {
+          "sha": "9b3ac73915797dcecb364f2346a68c6927d64952",
+          "message": "docs: collect third-party provenance and fix install-review's license",
+          "ts": "2026-11-29T08:16:15Z"
+        },
+        {
+          "sha": "d24ebbd711b6619f1d04daec367198d1ed4188b4",
+          "message": "docs: correct external-submission attribution and surface the paused skill",
+          "ts": "2026-11-29T07:59:25Z"
+        },
+        {
+          "sha": "f2ac9f83be9faf28a19f03885f086c174493cf10",
+          "message": "docs(skills): index deepwork's templates",
+          "ts": "2026-11-29T07:42:15Z"
+        },
+        {
+          "sha": "7dcd1b31f23d57d67dbcf3a6c26e270c93bfbf69",
+          "message": "docs(skills): add lane and gate prompt templates to deepwork",
+          "ts": "2026-11-29T07:42:14Z"
+        },
+        {
+          "sha": "6a43ec92f62ea32aea0a7961136e3ea19ecce45b",
+          "message": "docs(todo): record the second audit pass",
+          "ts": "2026-11-29T07:39:12Z"
+        },
+        {
+          "sha": "c39cbb991de2b2180f664f7667093069ba7719dd",
+          "message": "docs(skills): trim four over-long skill descriptions",
+          "ts": "2026-11-29T07:38:34Z"
+        },
+        {
+          "sha": "9a66fa7ad38441a96b4f930d875b8917544f9fe9",
+          "message": "docs(skills): stop ai-estimates from over-promising",
+          "ts": "2026-11-29T07:37:48Z"
+        },
+        {
+          "sha": "305e7498747291aeac65d00581503db6e4b6bde3",
+          "message": "docs(skills): make deanchor's triggers and self-check usable",
+          "ts": "2026-11-29T07:37:47Z"
+        },
+        {
+          "sha": "bb06062c47c0b348ea7f184ba23e1f7bb610a331",
+          "message": "docs(skills): remove the duplicated affordance paragraph in verification-planning",
+          "ts": "2026-11-29T07:37:27Z"
+        },
+        {
+          "sha": "7662227e0b381caf381d0669decc8638db5bf89b",
+          "message": "docs(todo): record the simplify formatter fix",
+          "ts": "2026-11-29T07:34:16Z"
+        },
+        {
+          "sha": "55d4ba899c2201c3ba2d2fb0f55e16881f068126",
+          "message": "docs(skills): require check-only formatters in simplify",
+          "ts": "2026-11-29T07:34:03Z"
+        },
+        {
+          "sha": "335246a0bdfa8d820dd0c9c908fcae7f76841908",
+          "message": "docs(agents): state that a skill may not assume a sibling skill or plugin",
+          "ts": "2026-11-29T07:32:01Z"
+        },
+        {
+          "sha": "04c355915c10259bf9fc6258511e68824613edde",
+          "message": "docs(skills): make deepwork's verification reference conditional",
+          "ts": "2026-11-29T07:31:33Z"
+        },
+        {
+          "sha": "78c8a80d154e51397079120d597ffd19a165db8f",
+          "message": "docs(skills): stop catch-up naming a sibling skill it cannot assume",
+          "ts": "2026-11-29T07:23:50Z"
+        },
+        {
+          "sha": "2afc4f637cc50eee161c79e2d6e499910c830380",
+          "message": "docs(skills): drop the /summary parenthetical from catch-up",
+          "ts": "2026-11-29T07:20:06Z"
+        },
+        {
+          "sha": "6a538db2a6c7a597b14b37f333588d4b81442561",
+          "message": "docs(todo): record the skills audit and its six fixes",
+          "ts": "2026-11-29T06:38:29Z"
+        },
+        {
+          "sha": "14dc29cceae1a74c8823d3e10cce2eaac808ddc6",
+          "message": "docs(skills): make deepwork's lane and gate rules enforceable",
+          "ts": "2026-11-29T06:37:08Z"
+        },
+        {
+          "sha": "da9f39ec9410dfb7aa70c67dcd03f6bed4b44efd",
+          "message": "docs(skills): fix catch-up's git collection and trust boundaries",
+          "ts": "2026-11-29T06:36:09Z"
+        },
+        {
+          "sha": "6415fd180d3b2412012dfd3b866f1b8e921f17d0",
+          "message": "docs(skills): stop guessing the DSH surface from profile names and install paths",
+          "ts": "2026-11-29T06:35:43Z"
+        },
+        {
+          "sha": "cf417977d7a496f39082751331460baee1472c4a",
+          "message": "docs(skills): stop simplify from self-triggering an unwanted refactor",
+          "ts": "2026-11-29T06:35:14Z"
+        },
+        {
+          "sha": "8d7619dc4fe5cecfbdefca1c6a547cd7203ef1c2",
+          "message": "docs(skills): forbid destructive resets in verification planning",
+          "ts": "2026-11-29T06:34:34Z"
+        },
+        {
+          "sha": "9dc2dfa6ed80800cded0fb2c7678b1a403aae01d",
+          "message": "docs(skills): gate external submissions on redaction and approval",
+          "ts": "2026-11-29T06:34:17Z"
+        },
+        {
+          "sha": "e8cbdbb5d6fc326038b9571d2ceaae465d85aabc",
+          "message": "docs(skills): harden and pause dsh-plugin-ui-preview",
+          "ts": "2026-11-29T06:12:57Z"
+        },
+        {
+          "sha": "cd5b46cc8d41a89bfb5ad6e6cf9fb19e4bab273b",
+          "message": "docs: mark ai-rename and model-favorites as delivered; update todo",
+          "ts": "2026-11-29T03:41:47Z"
+        },
+        {
+          "sha": "e8965d343244f35bd273230df646178e5a367315",
+          "message": "feat(dsh-model-favorites): OpenChamber-style model picker with favorites",
+          "ts": "2026-11-29T03:41:35Z"
+        },
+        {
+          "sha": "35d30a951fbcf165147d7b12e2af231fafd75ead",
+          "message": "feat(dsh-ai-rename): AI rename for the sidebar session menu",
+          "ts": "2026-11-29T03:41:30Z"
+        },
+        {
+          "sha": "de4fef6c7d2697cea6513495e8e004c6e914aba0",
+          "message": "feat(skills): add handoff-review skill",
+          "ts": "2026-11-29T03:41:23Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 12,
+      "own": true,
+      "messages": [
+        {
+          "sha": "91272015fc55d583488ae7c866a4727ff7ee8e68",
+          "message": "fix(summary): 按 handoff review 补齐纠正分支、prompt 口径与接线断言",
+          "ts": "2026-11-29T07:16:29Z"
+        },
         {
           "sha": "2e87ab21f3694a0c50577235bb3e9d7d2837baef",
           "message": "docs(AGENTS): 补上 .ghcache/ 与 .acl-recovery/ 的忽略说明",
@@ -73,7 +227,7 @@
           "ts": "2026-11-28T16:22:45Z"
         }
       ],
-      "automated": 18,
+      "automated": 22,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -116,38 +270,9 @@
       ],
       "automated": 0,
       "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 4,
-      "own": true,
-      "messages": [
-        {
-          "sha": "cd5b46cc8d41a89bfb5ad6e6cf9fb19e4bab273b",
-          "message": "docs: mark ai-rename and model-favorites as delivered; update todo",
-          "ts": "2026-11-29T03:41:47Z"
-        },
-        {
-          "sha": "e8965d343244f35bd273230df646178e5a367315",
-          "message": "feat(dsh-model-favorites): OpenChamber-style model picker with favorites",
-          "ts": "2026-11-29T03:41:35Z"
-        },
-        {
-          "sha": "35d30a951fbcf165147d7b12e2af231fafd75ead",
-          "message": "feat(dsh-ai-rename): AI rename for the sidebar session menu",
-          "ts": "2026-11-29T03:41:30Z"
-        },
-        {
-          "sha": "de4fef6c7d2697cea6513495e8e004c6e914aba0",
-          "message": "feat(skills): add handoff-review skill",
-          "ts": "2026-11-29T03:41:23Z"
-        }
-      ],
-      "automated": 0,
-      "automatedBots": []
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 22,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -295,24 +420,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "21 own commits plus 18 automated commits across three repositories",
-      "summary": "**21 own commits** were recorded across three repositories, plus 18 automated commits by `github-actions[bot]`. In `sogeisetsu/sogeisetsu`, 11 own commits updated `AGENTS.md`, ignored `.ghcache/` and `.acl-recovery/`, made `byRepo` reject missing repositories, added file-based fallback for subprocess output capture, and switched new-repository discovery to Create/Public events. Six commits in `sogeisetsu/subagent-preset-select` tightened documentation, added a release-assets helper, and prepared `v1.4.0`. Four commits in `sogeisetsu/dsh-openchamber-plugins` added an OpenChamber-style model picker with favorites, AI renaming for the sidebar session menu, and a handoff-review skill. The `v1.4.0` release of `sogeisetsu/subagent-preset-select` gave the `lead`, `worker`, and `reader` presets separate icons and restructured the bilingual README without changing runtime behavior. No pull requests, issues, or reviews were recorded.",
+      "headline": "46 commits across 3 repositories and one v1.4.0 release",
+      "summary": "**46 commits** were recorded across three repositories, with 22 additional automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 28 own commits repaired `deepwork` frontmatter, documented third-party provenance and attribution, indexed templates, added lane and gate prompts, and tightened skill descriptions and triggers. In `sogeisetsu/sogeisetsu`, 12 own commits made summary repository rows code-driven, rejected missing repositories, added file-based subprocess output fallback, documented `lib/child-output.mjs`, and discovered new repositories through Create/Public events. In `sogeisetsu/subagent-preset-select`, 6 own commits tightened documentation, added a release-assets helper, and prepared `v1.4.0`. The `v1.4.0` release added distinct icons for the `lead`, `worker`, and `reader` presets and restructured the bilingual README without changing runtime behavior. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "The `lead`, `worker`, and `reader` presets now each export a distinct icon through `./<id>/icon`, so the Plugins page no longer shows one shared image for all three component rows. The bilingual README was restructured to cover features, Lead versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior was unchanged: preset declarations, toolsets, persona, and locale text stayed the same, and the package now contains 22 files, including three new preset icons."
+          "summary": "Each preset now has its own icon: `lead` shows a parent node branching to two children, `worker` a blue pencil with an amber tip, and `reader` an open book. The icons are exported as `./<id>/icon`, and the package now contains 22 files, including three new preset icons. The English and Chinese READMEs were restructured to cover features, `lead` versus `standard`, assignable preset pools, custom preset declarations, bundle overrides, installation, usage, and rollback. Runtime behavior, preset declarations, toolsets, personas, and locale text remain unchanged."
         }
       ]
     },
     "zh": {
-      "headline": "21 次本人提交，另有 18 次自动提交，覆盖三个仓库",
-      "summary": "当天在三个仓库完成 **21 次本人提交**，另有 18 次由 `github-actions[bot]` 自动提交。`sogeisetsu/sogeisetsu` 的 11 次本人提交更新了 `AGENTS.md`，将 `.ghcache/` 与 `.acl-recovery/` 加入忽略，令 `byRepo` 拒绝缺失仓库，在禁止命名管道时改用文件重定向捕获子进程输出，并以 Create/Public 事件发现新仓库。`sogeisetsu/subagent-preset-select` 的 6 次提交收紧文档规则、添加发布资源辅助脚本并准备 `v1.4.0`。`sogeisetsu/dsh-openchamber-plugins` 的 4 次提交新增带收藏功能的 OpenChamber 风格模型选择器、侧边栏会话菜单 AI 重命名和 handoff-review 技能。`sogeisetsu/subagent-preset-select` 发布 `v1.4.0`，为 `lead`、`worker`、`reader` 三个预设分别提供图标，并重构中英双语 README，运行行为未变。当天没有 pull request、issue 或 review 记录。",
+      "headline": "3 个仓库共 46 次提交，并发布 v1.4.0",
+      "summary": "当天在三个仓库记录了 **46 次提交**，另有 22 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 28 次本人提交中，修复了 `deepwork` 的无效 frontmatter，补充第三方来源与署名说明，索引模板并加入 lane 与 gate 提示词，同时精简技能描述和触发条件。在 `sogeisetsu/sogeisetsu` 的 12 次本人提交中，将按仓库汇总行与数字改由代码决定，拒绝漏写仓库的输入，为子进程输出增加文件重定向回退，记录 `lib/child-output.mjs` 职责，并通过 Create/Public 事件发现新仓库。在 `sogeisetsu/subagent-preset-select` 的 6 次本人提交中，收紧了文档规则，新增发布资源辅助脚本并完成 `v1.4.0` 准备。`v1.4.0` 为 `lead`、`worker` 和 `reader` 预设分别加入图标，并重构中英双语 README，未改变运行时行为。当天没有记录拉取请求、issue、评审或讨论。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.4.0",
-          "summary": "`lead`、`worker`、`reader` 三个预设现在分别通过 `./<id>/icon` 导出独立图标，Plugins 页的三行组件不再共用同一张图片。中英双语 README 重构为标准用户文档，涵盖特性、Lead 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用与回滚。运行行为没有变化，预设声明、工具集、人设和 locale 文案均保持不变；安装包现有 22 个文件，其中新增 3 个预设图标。"
+          "summary": "三个预设现在各有独立图标：`lead` 为父节点分支到两个子节点，`worker` 为蓝色铅笔配琥珀色笔尖，`reader` 为打开的书。图标通过 `./<id>/icon` 导出，安装包现有 22 个文件，其中新增了 3 个预设图标。英文与中文 README 重构为标准用户文档，涵盖特性、`lead` 与 `standard` 对比、可指派预设池、自定义预设声明、bundle 覆盖方式、安装、使用和回滚。运行时行为、预设声明、工具集、人设和 locale 文案均未改动。"
         }
       ]
     }
@@ -320,5 +445,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "6beca474a5b60251990deb5e3bd733f16d02308641509d569a6d43f538b4db47"
+  "dataHash": "461709ab2f7f862f63c2671f843312b5550c3b2b30dee820debea8885e4be9db"
 }
