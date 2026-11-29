@@ -24,13 +24,13 @@
  * 输出：每个用例一行 PASS/FAIL，结尾 N/M；有失败时退出码 1。
  */
 
-import { spawnSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
 import http from "node:http";
 import os from "node:os";
 import path from "node:path";
 
 import { ROOT, SCRIPTS_DIR } from "./lib/paths.mjs";
+import { runCaptured } from "./lib/child-output.mjs";
 
 const CONFIG_FILE = path.join(ROOT, "config", "providers.json");
 const CLI = path.join(SCRIPTS_DIR, "providers.mjs");
@@ -260,16 +260,14 @@ try {
     // CLI：--dry-run 不落盘，--yes 才落盘（同一份临时副本）
     const cliFile = writeTmpConfig(realConfig());
     const cliBefore = readFileSync(cliFile, "utf8");
-    const dry = spawnSync(
+    const dry = runCaptured(
       process.execPath,
-      [CLI, "set", "nvidia-minimax-flash", "params.reasoningEffort=none", "--dry-run", `--config=${cliFile}`],
-      { encoding: "utf8" }
+      [CLI, "set", "nvidia-minimax-flash", "params.reasoningEffort=none", "--dry-run", `--config=${cliFile}`]
     );
     const afterDry = readFileSync(cliFile, "utf8");
-    const wrote = spawnSync(
+    const wrote = runCaptured(
       process.execPath,
-      [CLI, "set", "nvidia-minimax-flash", "params.reasoningEffort=none", "--yes", `--config=${cliFile}`],
-      { encoding: "utf8" }
+      [CLI, "set", "nvidia-minimax-flash", "params.reasoningEffort=none", "--yes", `--config=${cliFile}`]
     );
     const afterYes = readFileSync(cliFile, "utf8");
     const cliEffort = providers.loadConfig(cliFile).config.models["nvidia-minimax-flash"].params.reasoningEffort;
@@ -277,7 +275,7 @@ try {
     // 干跑（不带 --yes）也必须不落盘
     const cliFile2 = writeTmpConfig(realConfig());
     const cliBefore2 = readFileSync(cliFile2, "utf8");
-    spawnSync(process.execPath, [CLI, "disable", "opencode-go-deepseek", `--config=${cliFile2}`], { encoding: "utf8" });
+    runCaptured(process.execPath, [CLI, "disable", "opencode-go-deepseek", `--config=${cliFile2}`]);
     const afterNoYes = readFileSync(cliFile2, "utf8");
 
     check("write-roundtrip", [
@@ -533,8 +531,7 @@ try {
     const cliText = readFileSync(CLI, "utf8");
     const secretValue = "nvapi-SUPERSECRETVALUE0123456789";
 
-    const listed = spawnSync(process.execPath, [CLI, "list", "--json"], {
-      encoding: "utf8",
+    const listed = runCaptured(process.execPath, [CLI, "list", "--json"], {
       env: { ...process.env, NVIDIA_API_KEY: secretValue, OPENCODE_API_KEY: "oc-secret-value" },
     });
     const statusRows = providers.statusReport({
@@ -558,7 +555,7 @@ try {
 
   // ------------------------------------------------------------ 10 内置帮助
   {
-    const runCli = (args) => spawnSync(process.execPath, [CLI, ...args], { encoding: "utf8" });
+    const runCli = (args) => runCaptured(process.execPath, [CLI, ...args]);
     const global = runCli(["--help"]);
     const short = runCli(["-h"]);
     const noArgs = runCli([]);

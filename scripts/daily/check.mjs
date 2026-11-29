@@ -21,16 +21,16 @@
  * 建议在提交前手动运行；也可在 CI 里作为独立 job 复用（不触网、不需要 secret）。
  */
 
-import { spawnSync } from "node:child_process";
 import { readdirSync } from "node:fs";
 import path from "node:path";
 
+import { runCaptured } from "../lib/child-output.mjs";
 import { ROOT, SCRIPTS_DIR } from "../lib/paths.mjs";
 
 const QUIET = process.argv.includes("--quiet");
 
 function run(label, args) {
-  const res = spawnSync(process.execPath, args, { cwd: ROOT, encoding: "utf8" });
+  const res = runCaptured(process.execPath, args, { cwd: ROOT });
   const ok = res.status === 0;
   const tail = (res.stdout || "").trim().split("\n").filter(Boolean).slice(-1)[0] || "";
   if (ok) {
