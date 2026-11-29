@@ -806,6 +806,52 @@ await check("validate: byRepo 按真实仓库数放宽（不再固定 8 条砍�
   ];
 });
 
+await check("validate: byRepo 必须覆盖 repoOrder 里的每个仓库（漏一个就拒收）", () => {
+  // 2026-11 事故回归：输入里排第 2 的仓库被模型漏写，页面「按仓库」静默少一节。
+  const order = ["sogeisetsu/big-repo", "sogeisetsu/dropped-repo", "sogeisetsu/small-repo"];
+  const mk = (repo) => ({ repo, text: `Concrete work landed in ${repo} during the window.` });
+  const full = baseRaw();
+
+  // 正例：三个仓库齐全 → 通过
+  full.en.byRepo = order.map(mk);
+  full.zh.byRepo = order.map(mk);
+  const ok = validateSummary(full, { ...ctx, repos: new Set([...ctx.repos, ...order]), repoOrder: order });
+
+  // 反例：漏掉中间那个（正是事故的形状）→ 拒收，且原因点名该仓库
+  const partial = baseRaw();
+  const kept = [order[0], order[2]];
+  partial.en.byRepo = kept.map(mk);
+  partial.zh.byRepo = kept.map(mk);
+  const missEn = validateSummary(partial, { ...ctx, repos: new Set([...ctx.repos, ...order]), repoOrder: order });
+
+  // 反例：重复写同一个仓库 → 拒收
+  const dup = baseRaw();
+  dup.en.byRepo = [order[0], order[0], order[1], order[2]].map(mk);
+  dup.zh.byRepo = order.map(mk);
+  const dupRes = validateSummary(dup, { ...ctx, repos: new Set([...ctx.repos, ...order]), repoOrder: order });
+
+  return [
+    ["fullOk", ok.ok === true],
+    ["fullCount", Boolean(ok.ok && ok.value.en.byRepo.length === 3)],
+    ["missingRejected", missEn.ok === false],
+    ["missingNamed", Boolean(missEn.ok === false && missEn.reason.includes("dropped-repo"))],
+    ["duplicateRejected", Boolean(dupRes.ok === false && dupRes.reason.includes("重复仓库"))],
+  ];
+});
+
+await check("validate: byRepo 长尾窗口（>24 个仓库）允许截断到硬顶", () => {
+  const order = Array.from({ length: 30 }, (_, i) => `owner/long-${String(i).padStart(2, "0")}`);
+  const raw = baseRaw();
+  const mk = (repo) => ({ repo, text: `Concrete work landed in ${repo} during the window.` });
+  // 只写前 24 个，剩下的按硬顶被允许丢弃
+  raw.en.byRepo = order.slice(0, 24).map(mk);
+  raw.zh.byRepo = order.slice(0, 24).map(mk);
+  const res = validateSummary(raw, { ...ctx, repos: new Set([...ctx.repos, ...order]), repoOrder: order });
+  return [
+    ["ok", res.ok === true],
+    ["capped24", Boolean(res.ok && res.value.en.byRepo.length === 24)],
+  ];
+});
 await check("prompt: summaryFeedback 按原因给章节式纠正提示（3-6 段 / 4200 / markdown）", () => {
   const seg = summaryFeedback("en.overview 段数不足（当前 1 段）", 0);
   const sent = summaryFeedback("en.overview 句数不足（4 < 6）", 0);

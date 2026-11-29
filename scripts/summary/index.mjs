@@ -235,7 +235,13 @@ async function main() {
     const res = await generateStructured({
       system,
       user,
-      validate: (raw) => validateSummary(raw, { ...index, missing: collected.missing }),
+      validate: (raw) =>
+        validateSummary(raw, {
+          ...index,
+          missing: collected.missing,
+          // byRepo 的覆盖率按「模型看到的那张带确定数字的仓库表」核，顺序即 aiPayload.repos
+          repoOrder: collected.aiPayload.repos.map((r) => r.repo),
+        }),
       // 总结线读自己那条 lane（config/providers.json 的 lanes.summary）：顺序就是那份配置，
       // 不再在调用点重排。历史上 longcat-2.5-preview-free 做不了 30 天总结（连接约 306s 后被掐断），
       // 所以 summary lane 把 deepseek 放在第一位 —— 那条历史现在只体现在配置里。

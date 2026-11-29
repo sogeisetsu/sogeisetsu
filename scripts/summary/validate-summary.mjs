@@ -352,8 +352,15 @@ export function validateSummary(raw, ctx) {
     // --- byRepo：数组 → 逐条集合校验 → 截断
     // 条数上限随输入里真实出现过的仓库数放大：提示词要求「每个有活动的仓库都要有一条」，
     // 8 条固定上限会把真实仓库悄悄砍掉（2026-09 窗口实测 16 个仓库只剩 8 条）。
-    // 仍保留 8 条保底与 24 条硬顶防长尾；缺仓库不拒收（按约定不加硬约束）。
-    const byRepoCap = Math.min(BY_REPO_CEIL, Math.max(BY_REPO_MAX, repos.size));
+    // 仍保留 8 条保底与 24 条硬顶防长尾。
+    //
+    // 完整性是硬约束（2026-11 事故）：模型漏掉一个真实仓库时，「按仓库」段会静默少一节 ——
+    // sogeisetsu/subagent-preset-select 在输入里排第 2（64 次本人提交 + 4 个 release），
+    // 却没出现在线上总结页，而校验照过。覆盖率按 aiPayload.repos（模型看到的那张带确定
+    // 数字的仓库表）核，不按 ctx.repos —— 后者还含只在 discussion / reply 段出现的仓库，
+    // 那些没有确定数字可引用，要求它们出条目会变成无解的重试。
+    const repoOrder = Array.isArray(ctx?.repoOrder) ? ctx.repoOrder : [...repos];
+    const byRepoCap = Math.min(BY_REPO_CEIL, Math.max(BY_REPO_MAX, repoOrder.length));
     const byRepoRaw = sec.byRepo;
     if (!Array.isArray(byRepoRaw)) {
       return { ok: false, reason: `${lang}.byRepo 不是数组` };
@@ -390,8 +397,25 @@ export function validateSummary(raw, ctx) {
       byRepo.push({ repo, text: textRaw.slice(0, BY_REPO_TEXT_MAX) });
       if (byRepo.length >= byRepoCap) break;
     }
-    if (byRepo.length === 0 && repos.size > 0) {
+    if (byRepo.length === 0 && repoOrder.length > 0) {
       return { ok: false, reason: `${lang}.byRepo 为空（有活动时至少 1 条）` };
+    }
+    const seenRepos = new Set();
+    for (const entry of byRepo) {
+      if (seenRepos.has(entry.repo)) {
+        return { ok: false, reason: `${lang}.byRepo 重复仓库: ${entry.repo}（每个仓库只写一条）` };
+      }
+      seenRepos.add(entry.repo);
+    }
+    // 长尾窗口（仓库数超过硬顶 24）才允许截断；否则每个仓库都必须有一条。
+    if (repoOrder.length <= byRepoCap) {
+      const missingRepos = repoOrder.filter((repo) => !seenRepos.has(repo));
+      if (missingRepos.length > 0) {
+        return {
+          ok: false,
+          reason: `${lang}.byRepo 漏掉输入里的仓库: ${missingRepos.join("、")}（每个有活动的仓库都要一条，按输入顺序）`,
+        };
+      }
     }
 
     value[lang] = { headline, teaser, overview, highlights, byRepo };
