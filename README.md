@@ -7,13 +7,13 @@ _Updated automatically: 2026-11-29_
 
 <details><summary>🔨 Owned repos</summary>
 
-- 📝 Pushed 103 commits to `sogeisetsu/subagent-preset-select`
+- 📝 Pushed 113 commits to `sogeisetsu/subagent-preset-select`
 - 📝 Pushed 98 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 54 commits to `sogeisetsu/pixel-logo-toolkit`
 - 📝 Pushed 43 commits to `sogeisetsu/opencode-skill-management`
 - 📝 Pushed 30 commits to `sogeisetsu/dsh-openchamber-plugins`
 - 📝 Pushed 19 commits to `sogeisetsu/opencode-go-model-picker`
-- 📝 Pushed 16 commits to `sogeisetsu/sogeisetsu`
+- 📝 Pushed 17 commits to `sogeisetsu/sogeisetsu`
 - 📝 Pushed 11 commits to `sogeisetsu/dsh-ecosystem-report`
 - 📝 Pushed 3 commits to `sogeisetsu/sopen-translate`
 - 📝 Pushed 1 commit to `sogeisetsu/myBlog`
