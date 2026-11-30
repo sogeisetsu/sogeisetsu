@@ -3,20 +3,20 @@
 ![GitHub activity over the last 30 days](./assets/30-day-activity.svg)
 
 <!--START:activity-->
-_Updated automatically: 2026-11-30_
+_Updated automatically: 2026-12-01_
 
 <details><summary>🔨 Owned repos</summary>
 
 - 📝 Pushed 142 commits to `sogeisetsu/subagent-preset-select`
-- 📝 Pushed 101 commits to `sogeisetsu/opencode-agent-sandbox`
+- 📝 Pushed 99 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 79 commits to `sogeisetsu/dsh-openchamber-plugins`
 - 📝 Pushed 54 commits to `sogeisetsu/pixel-logo-toolkit`
-- 📝 Pushed 43 commits to `sogeisetsu/opencode-skill-management`
-- 📝 Pushed 25 commits to `sogeisetsu/sogeisetsu`
-- 📝 Pushed 19 commits to `sogeisetsu/opencode-go-model-picker`
+- 📝 Pushed 25 commits to `sogeisetsu/opencode-skill-management`
+- 📝 Pushed 24 commits to `sogeisetsu/sogeisetsu`
 - 📝 Pushed 11 commits to `sogeisetsu/dsh-ecosystem-report`
-- 📝 Pushed 3 commits to `sogeisetsu/sopen-translate`
+- 📝 Pushed 11 commits to `sogeisetsu/opencode-go-model-picker`
 - 📝 Pushed 1 commit to `sogeisetsu/myBlog`
+- 🚀 [docs\(agents\): 补 .opencode/skills 与本地忽略目录、统一 push 规则](https://github.com/sogeisetsu/opencode-agent-sandbox/pull/1) · merged
 
 </details>
 
