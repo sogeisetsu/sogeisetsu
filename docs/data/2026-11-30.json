@@ -3,10 +3,10 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T03:31:48.341Z",
+  "generatedAt": "2026-11-30T04:51:06.804Z",
   "empty": false,
   "totals": {
-    "commits": 1,
+    "commits": 2,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,14 @@
   "commits": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "count": 1,
+      "count": 2,
       "own": true,
       "messages": [
+        {
+          "sha": "c72d2395fd55e20a7f716dd19e9c6d79d85a4f43",
+          "message": "docs(readme): drop angle-bracket placeholders the npm page strips",
+          "ts": "2026-11-30T03:38:01Z"
+        },
         {
           "sha": "69e4ee646c69ce83735119d06ab6b17cbfe6f333",
           "message": "docs(verification): close the 1.5.0 acceptance run",
@@ -31,13 +36,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 10,
+      "automated": 11,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 10,
+  "automatedCommits": 11,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -185,24 +190,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "1 own commit plus 10 automated commits and release v1.5.0",
-      "summary": "**1 own commit** was made in `sogeisetsu/subagent-preset-select`, closing the `1.5.0` acceptance run in the verification documentation. There were also 10 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`; no pull requests, issues, or reviews were recorded. The `sogeisetsu/subagent-preset-select` release `v1.5.0` added profile-based assignable preset pools through `<profile>/lead-presets.json`, replacing the default `worker`, `reader`, and `cordis` pool when valid IDs are provided. It also added preset IDs to the subagent catalog popup, while the session header preset label remains unchanged. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and its browser assets require fully restarting DeepSeek Harness before the popup list appears.",
+      "headline": "2 own commits plus 11 automated commits and release v1.5.0",
+      "summary": "**2 own commits** were made in `sogeisetsu/subagent-preset-select`, updating the README to remove angle-bracket placeholders that the npm page strips and closing the `1.5.0` acceptance run in the verification documentation. There were also **11 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The `sogeisetsu/subagent-preset-select` release `v1.5.0` was published, adding profile-based assignable preset pools through `<profile>/lead-presets.json` and preset names in the subagent catalog popup. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and its browser assets load only after DeepSeek Harness is fully restarted and a new conversation is started. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "The `lead` preset's `subagent` tool can now use a string array in `<profile>/lead-presets.json` to replace the default `worker`, `reader`, and `cordis` pool. IDs are filtered against `^[a-z0-9-]+$`, de-duplicated, and preserved in order; missing, invalid, or unusable configuration falls back to the three defaults. The subagent catalog popup now lists each direct child's preset ID from `agentPreset`, while the session header label remains unchanged. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and users must fully restart DeepSeek Harness and open a new conversation for the browser-side popup list to load."
+          "summary": "The `lead` preset's `subagent` tool can now use a string array in `<profile>/lead-presets.json` to replace the default `worker`, `reader`, and `cordis` pool; invalid ids are filtered, duplicates removed, and invalid or missing configuration falls back to the defaults. The subagent catalog popup now lists each direct child's session name and preset id from `agentPreset`, while the header preset label remains unchanged. The package requires DSH `>=0.2.2-rc.5 <0.3.0`, and the browser bundle must be reloaded by fully restarting DeepSeek Harness before the popup list appears in new conversations."
         }
       ]
     },
     "zh": {
-      "headline": "1 次本人提交，另有 10 次自动提交，并发布 v1.5.0",
-      "summary": "**1 次本人提交**发生在 `sogeisetsu/subagent-preset-select`，在验证文档中关闭了 `1.5.0` 验收运行。`sogeisetsu/sogeisetsu` 另有 10 次由 `github-actions[bot]` 自动提交；未记录拉取请求、issue 或评审。`sogeisetsu/subagent-preset-select` 的 `v1.5.0` 版本新增了通过 `<profile>/lead-presets.json` 配置可指派预设池的功能，提供有效 ID 时会替换默认的 `worker`、`reader` 和 `cordis`。该版本还在子智能体目录弹窗中显示各子智能体的预设 ID，会话头部的预设名称保持不变。此版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，且需完全重启 DeepSeek Harness 后弹窗列表才会加载。",
+      "headline": "2 次本人提交，另有 11 次自动提交，并发布 v1.5.0",
+      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **2 次本人提交**，更新 README 以移除 npm 页面会过滤掉的尖括号占位符，并在校验文档中结束 `1.5.0` 验收运行。`sogeisetsu/sogeisetsu` 另有 **11 次由 `github-actions[bot]` 自动提交**。`sogeisetsu/subagent-preset-select` 发布 `v1.5.0`，新增通过 `<profile>/lead-presets.json` 配置可指派预设池，并在子智能体目录弹窗中显示各子智能体的预设。该版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，浏览器产物需完全重启 DeepSeek Harness 并新建会话后才会加载。当天没有拉取请求、issue、评审或讨论。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "`lead` 预设的 `subagent` 工具现在可读取 `<profile>/lead-presets.json` 中的字符串数组，以替换默认的 `worker`、`reader` 和 `cordis` 预设池。ID 会按 `^[a-z0-9-]+$` 过滤、去重并保持顺序；文件缺失、配置无效或没有可用 ID 时回退到默认三项。子智能体目录弹窗现在会依据 `agentPreset` 列出每个直接子智能体的预设 ID，会话头部的预设标签保持不变。此版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，用户需完全重启 DeepSeek Harness 并新建会话，浏览器端的弹窗列表才会加载。"
+          "summary": "`lead` 预设的 `subagent` 工具现可读取 `<profile>/lead-presets.json` 中的字符串数组，整份替换默认的 `worker`、`reader` 和 `cordis` 预设池；非法 id 会被过滤并去重，文件缺失或配置无效时静默回退默认三项。子智能体目录弹窗底部会依据 `agentPreset` 列出每个直接子智能体的会话名与预设 id，会话头显示的预设名保持不变。该版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，需完全重启 DeepSeek Harness 以重新加载浏览器产物，并在新会话中显示弹窗列表。"
         }
       ]
     }
@@ -210,5 +215,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "1b68b3dd2cc33fc273e24fd749bdd3b36bd446bf0aacadcb09046b3f83d2bd6d"
+  "dataHash": "5a0b1cb156936c29e1f11a7c6733e45207cdce99313165640813725967fe4f0d"
 }
