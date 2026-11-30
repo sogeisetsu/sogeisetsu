@@ -3,27 +3,91 @@
   "windowStart": "2026-12-01T00:00:00+08:00",
   "windowEnd": "2026-12-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T18:51:09.130Z",
-  "empty": true,
+  "generatedAt": "2026-11-30T20:51:14.349Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 11,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 11,
+      "own": true,
+      "messages": [
+        {
+          "sha": "9388167ab53932b3e0a369047e994b5400baa08e",
+          "message": "docs(knowledge): 收录 DSH 子代理与团队模式的两层关系与开关判据",
+          "ts": "2026-11-30T20:21:11Z"
+        },
+        {
+          "sha": "5c479786fff5a3f29078d49ccded047d6615334d",
+          "message": "docs(knowledge): 补齐 browser-skill/eval-comparison 时效标注，opencode-v2 源码级证据档归位",
+          "ts": "2026-11-30T20:04:56Z"
+        },
+        {
+          "sha": "18e8a354ff8a3827698b4c71429ad04974643b5e",
+          "message": "docs(knowledge): 补时效标注、修评测判据与证据档，去重排查表",
+          "ts": "2026-11-30T20:03:43Z"
+        },
+        {
+          "sha": "35c4fab139977dc9dcb88cd1fa58e792ab0b6914",
+          "message": "docs(knowledge): ASCII 框图改 Mermaid、证据等级纠偏与评测判据澄清",
+          "ts": "2026-11-30T19:58:12Z"
+        },
+        {
+          "sha": "a00ec53ab1064cc8c81ec907b730ca2c171bf415",
+          "message": "docs(knowledge): 建 opencode-v2/eval-comparison/omo 类内索引，修 vscode 与 CI 类事实错误",
+          "ts": "2026-11-30T19:56:41Z"
+        },
+        {
+          "sha": "9f114ec18dd4180fbf403bbc9333eda4c82c9c61",
+          "message": "docs(knowledge): 修正 DSH 篇的版本时效、包名 404 风险与前后矛盾",
+          "ts": "2026-11-30T19:54:25Z"
+        },
+        {
+          "sha": "c5597fdf13ad982180f9961384d29b74ff3fe8f7",
+          "message": "docs(knowledge): 修正跨篇矛盾与事实错误（git/gh 凭据、worktree、console 标签、model-eval 口径）",
+          "ts": "2026-11-30T19:53:11Z"
+        },
+        {
+          "sha": "c8e9b9404344bdf551657ea84d17cc216af35698",
+          "message": "docs(knowledge): 收录模型档位判断、编排执行分层与 Go 订阅额度换算",
+          "ts": "2026-11-30T19:44:04Z"
+        },
+        {
+          "sha": "a12bb00fff18771c4894a855532d670cd70a5f4b",
+          "message": "docs(knowledge): deepseek-harness 类内索引改为可跳转的链接",
+          "ts": "2026-11-30T19:21:13Z"
+        },
+        {
+          "sha": "cf8003bddf4439cae95b77a32a3ea85c41629792",
+          "message": "docs(knowledge): 建立类内索引约定并补 deepseek-harness 的 README",
+          "ts": "2026-11-30T19:18:02Z"
+        },
+        {
+          "sha": "3dcc7223b45caf9862dc56f1cd939d0b29a491fe",
+          "message": "docs(knowledge): 收录胶片冲洗链条与正负片体系",
+          "ts": "2026-11-30T19:13:40Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 2,
+      "automated": 4,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 2,
+  "automatedCommits": 4,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -160,9 +224,20 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "11 own commits plus 4 automated commits",
+      "summary": "**11 own commits** were recorded in `sogeisetsu/opencode-agent-sandbox`, alongside 4 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work focused on knowledge documentation: it documented the two-layer relationship and switch criteria for DSH subagents and team modes, and added model-tier judgment, orchestration execution layering, and Go subscription quota conversion. The commits also added time-validity labels, corrected evaluation criteria and evidence tiers, and replaced ASCII diagrams with Mermaid. Cross-document contradictions and factual errors were fixed, including Git/GitHub credentials, worktrees, console labels, and model-evaluation terminology. Indexes were created for `opencode-v2`, `eval-comparison`, `omo`, and `deepseek-harness`, with the latter gaining a README and navigable links. No pull requests, issues, reviews, releases, or discussions were recorded.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "11 次本人提交，另有 4 次自动提交",
+      "summary": "在 `sogeisetsu/opencode-agent-sandbox` 完成 **11 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 4 次。提交集中于知识文档：收录 DSH 子代理与团队模式的两层关系及开关判据，并补充模型档位判断、编排执行分层与 Go 订阅额度换算。文档新增时效标注，修正评测判据与证据等级，并将 ASCII 框图改为 Mermaid。跨篇矛盾与事实错误得到纠正，涉及 Git/GitHub 凭据、worktree、console 标签和 model-eval 口径。内容还为 `opencode-v2`、`eval-comparison`、`omo` 建立类内索引，并为 `deepseek-harness` 补充 README 与可跳转链接。当天没有 pull request、issue、review、release 或讨论记录。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "a0b8783e39ec90a6b3ee1a51250738442dbfb4467c6caf2d50028ee1a7d305f9"
+  "dataHash": "f2becaace2c0d1b5182dc78649bc01000edfdd8f87989e5f23f8960ecde5ee7a"
 }
