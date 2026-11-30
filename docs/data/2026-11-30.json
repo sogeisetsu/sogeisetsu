@@ -3,7 +3,7 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T04:51:06.804Z",
+  "generatedAt": "2026-11-30T06:51:07.123Z",
   "empty": false,
   "totals": {
     "commits": 2,
@@ -36,13 +36,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 11,
+      "automated": 13,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 11,
+  "automatedCommits": 13,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -190,24 +190,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "2 own commits plus 11 automated commits and release v1.5.0",
-      "summary": "**2 own commits** were made in `sogeisetsu/subagent-preset-select`, updating the README to remove angle-bracket placeholders that the npm page strips and closing the `1.5.0` acceptance run in the verification documentation. There were also **11 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The `sogeisetsu/subagent-preset-select` release `v1.5.0` was published, adding profile-based assignable preset pools through `<profile>/lead-presets.json` and preset names in the subagent catalog popup. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and its browser assets load only after DeepSeek Harness is fully restarted and a new conversation is started. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "2 own commits plus 13 automated commits; subagent-preset-select v1.5.0",
+      "summary": "**2 own commits** were made in `sogeisetsu/subagent-preset-select`, plus **13 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The own commits removed angle-bracket placeholders from the README because the npm page strips them, and closed the `1.5.0` acceptance run in the verification documentation. The `v1.5.0` release of `sogeisetsu/subagent-preset-select` was published, adding profile-level `lead-presets.json` support so the `lead` subagent tool can use a custom assignable preset pool instead of only `worker`, `reader`, and `cordis`. It also added preset identifiers to the subagent catalog popup, listing each direct child's `agentPreset` beneath the session name. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and its browser assets require fully restarting DeepSeek Harness before the popup list appears. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "The `lead` preset's `subagent` tool can now use a string array in `<profile>/lead-presets.json` to replace the default `worker`, `reader`, and `cordis` pool; invalid ids are filtered, duplicates removed, and invalid or missing configuration falls back to the defaults. The subagent catalog popup now lists each direct child's session name and preset id from `agentPreset`, while the header preset label remains unchanged. The package requires DSH `>=0.2.2-rc.5 <0.3.0`, and the browser bundle must be reloaded by fully restarting DeepSeek Harness before the popup list appears in new conversations."
+          "summary": "The `lead` subagent tool can now read a string array from `<profile>/lead-presets.json` (Desktop: `~/.dsh/profiles/desktop/lead-presets.json`), replacing the default `worker`, `reader`, and `cordis` pool. Ids are filtered against `^[a-z0-9-]+$`, de-duplicated, and kept in order, while missing or invalid files silently fall back to the three defaults. The subagent catalog popup now lists each direct child's preset id from `agentPreset` beneath the session name, and the package requires DSH `>=0.2.2-rc.5 <0.3.0`."
         }
       ]
     },
     "zh": {
-      "headline": "2 次本人提交，另有 11 次自动提交，并发布 v1.5.0",
-      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **2 次本人提交**，更新 README 以移除 npm 页面会过滤掉的尖括号占位符，并在校验文档中结束 `1.5.0` 验收运行。`sogeisetsu/sogeisetsu` 另有 **11 次由 `github-actions[bot]` 自动提交**。`sogeisetsu/subagent-preset-select` 发布 `v1.5.0`，新增通过 `<profile>/lead-presets.json` 配置可指派预设池，并在子智能体目录弹窗中显示各子智能体的预设。该版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，浏览器产物需完全重启 DeepSeek Harness 并新建会话后才会加载。当天没有拉取请求、issue、评审或讨论。",
+      "headline": "2 次本人提交，另有 13 次自动提交；subagent-preset-select v1.5.0",
+      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **2 次本人提交**，另有 `sogeisetsu/sogeisetsu` 中由 `github-actions[bot]` 产生的 **13 次自动提交**。本人提交移除了 README 中会被 npm 页面剥离的尖括号占位符，并在校验文档中关闭了 `1.5.0` 验收运行。`sogeisetsu/subagent-preset-select` 发布了 `v1.5.0`，新增 profile 级 `lead-presets.json` 支持，使 `lead` 的 subagent 工具可使用自定义可指派预设池，不再局限于 `worker`、`reader` 和 `cordis`。该版本还在子智能体目录弹窗中为每个直接子智能体列出其 `agentPreset` 预设 id。此版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，且需完全重启 DeepSeek Harness 后弹窗预设列表才会出现。当天没有 pull request、issue 或 review 记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "`lead` 预设的 `subagent` 工具现可读取 `<profile>/lead-presets.json` 中的字符串数组，整份替换默认的 `worker`、`reader` 和 `cordis` 预设池；非法 id 会被过滤并去重，文件缺失或配置无效时静默回退默认三项。子智能体目录弹窗底部会依据 `agentPreset` 列出每个直接子智能体的会话名与预设 id，会话头显示的预设名保持不变。该版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，需完全重启 DeepSeek Harness 以重新加载浏览器产物，并在新会话中显示弹窗列表。"
+          "summary": "`lead` 的 subagent 工具现在可读取 `<profile>/lead-presets.json`（Desktop 为 `~/.dsh/profiles/desktop/lead-presets.json`）中的字符串数组，用以替换默认的 `worker`、`reader` 和 `cordis` 预设池。预设 id 会按 `^[a-z0-9-]+$` 过滤、去重并保持顺序，文件缺失或无效时静默回退到默认三项。子智能体目录弹窗现在会在会话名下为每个直接子智能体列出取自 `agentPreset` 的预设 id，包要求 DSH `>=0.2.2-rc.5 <0.3.0`。"
         }
       ]
     }
@@ -215,5 +215,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "5a0b1cb156936c29e1f11a7c6733e45207cdce99313165640813725967fe4f0d"
+  "dataHash": "9a01cb4f936c0432b804ef439e6db3215e93beacd57f83c4386ffe5aa16fab64"
 }
