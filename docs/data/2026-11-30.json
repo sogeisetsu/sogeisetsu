@@ -3,15 +3,34 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T10:51:07.531Z",
+  "generatedAt": "2026-11-30T12:51:13.940Z",
   "empty": false,
   "totals": {
-    "commits": 3,
+    "commits": 4,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6c4386b3af092583d15ee7b4a4dbc26c663f935d",
+          "message": "docs(knowledge): 网络复核未核实项并收录首部有声片之争",
+          "ts": "2026-11-30T11:00:24Z"
+        },
+        {
+          "sha": "cd7f4119c2b088475c90ff625a380542fbd68eba",
+          "message": "docs(knowledge): 收录早期米老鼠的放映、色彩与赛璐珞工艺",
+          "ts": "2026-11-30T10:46:09Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "count": 2,
@@ -32,31 +51,17 @@
       "automatedBots": []
     },
     {
-      "repo": "sogeisetsu/opencode-agent-sandbox",
-      "count": 1,
-      "own": true,
-      "messages": [
-        {
-          "sha": "cd7f4119c2b088475c90ff625a380542fbd68eba",
-          "message": "docs(knowledge): 收录早期米老鼠的放映、色彩与赛璐珞工艺",
-          "ts": "2026-11-30T10:46:09Z"
-        }
-      ],
-      "automated": 0,
-      "automatedBots": []
-    },
-    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 17,
+      "automated": 20,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 17,
+  "automatedCommits": 20,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -204,24 +209,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "3 own commits plus 17 automated commits; subagent-preset-select v1.5.0",
-      "summary": "**3 own commits** were made, plus 17 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/subagent-preset-select`, the README was updated to remove angle-bracket placeholders that the npm page strips, and the `1.5.0` acceptance run was closed. In `sogeisetsu/opencode-agent-sandbox`, a knowledge entry was added covering early Mickey Mouse projection, color, and cel animation techniques. The `sogeisetsu/subagent-preset-select` release `v1.5.0` was published, adding profile-based assignable preset pools and preset names in the subagent catalog popup. No pull requests, issues, or reviews were recorded.",
+      "headline": "4 own commits plus 20 automated commits; subagent-preset-select v1.5.0",
+      "summary": "**4 own commits** were made across two repositories, plus **20 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/opencode-agent-sandbox`, two documentation commits added knowledge on an early dispute over the first sound film and on early Mickey Mouse projection, color, and celluloid production. In `sogeisetsu/subagent-preset-select`, two commits removed angle-bracket placeholders that the npm page strips from the README and closed the `v1.5.0` acceptance run. The `v1.5.0` release added profile-based assignable preset pools through `<profile>/lead-presets.json` and showed each direct subagent's preset in the catalog popup. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "The `lead` preset's `subagent` tool can now read a string array from `<profile>/lead-presets.json` (Desktop: `~/.dsh/profiles/desktop/lead-presets.json`) to replace the default `worker`, `reader`, and `cordis` pool. Invalid ids are filtered, duplicates removed, and missing or unusable configuration silently falls back to the defaults. The subagent catalog popup now lists each direct child's preset id from `agentPreset`, while the session header label remains unchanged and the `engines` range stays `>=0.2.2-rc.5 <0.3.0`."
+          "summary": "The `lead` preset's `subagent` tool can now use a string array in `<profile>/lead-presets.json` to replace the default `worker`, `reader`, and `cordis` pool; invalid ids are filtered, duplicates removed, and invalid or missing configuration falls back to the defaults. The subagent catalog popup now lists each direct child's session name and preset id from `agentPreset`, while the header preset label remains unchanged. The package also includes bilingual documentation, locale files, icons, patch files, and a `SHA256SUMS.txt` checksum file, and requires DSH `>=0.2.2-rc.5 <0.3.0`."
         }
       ]
     },
     "zh": {
-      "headline": "3 次本人提交，另有 17 次自动提交；subagent-preset-select v1.5.0",
-      "summary": "当天完成 **3 次本人提交**，另有 17 次由 `github-actions[bot]` 自动提交，均位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/subagent-preset-select` 中，README 删除了会被 npm 页面过滤的尖括号占位符，并关闭了 `1.5.0` 验收运行。在 `sogeisetsu/opencode-agent-sandbox` 中，新增了早期米老鼠放映、色彩与赛璐珞工艺的知识条目。`sogeisetsu/subagent-preset-select` 发布 `v1.5.0`，新增基于 profile 的可指派预设池，并在子智能体目录弹窗中显示各子智能体的预设。当天没有拉取请求、issue 或评审记录。",
+      "headline": "4 次本人提交，另有 20 次自动提交；subagent-preset-select v1.5.0",
+      "summary": "当天在两个仓库完成 **4 次本人提交**，另有 **20 次由 `github-actions[bot]` 自动提交**的记录位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/opencode-agent-sandbox` 中，两次文档提交分别收录了首部有声片之争的网络复核未核实项，以及早期米老鼠的放映、色彩与赛璐珞工艺。在 `sogeisetsu/subagent-preset-select` 中，两次提交移除了 npm 页面会过滤掉的 README 尖括号占位符，并完成了 `v1.5.0` 验收。`v1.5.0` 版本通过 `<profile>/lead-presets.json` 支持在 profile 中配置可指派预设池，并在子智能体目录弹窗中显示每个直接子智能体的预设。当天没有 pull request、issue 或 review 记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "`lead` 预设的 `subagent` 工具现可读取 `<profile>/lead-presets.json`（桌面端为 `~/.dsh/profiles/desktop/lead-presets.json`）中的字符串数组，以替换默认的 `worker`、`reader` 和 `cordis` 预设池。非法 id 会被过滤，重复项会被去除，文件缺失或配置不可用时静默回退默认三项。子智能体目录弹窗现在会依据 `agentPreset` 列出每个直接子智能体的预设 id，会话头标签保持不变，`engines` 范围仍为 `>=0.2.2-rc.5 <0.3.0`。"
+          "summary": "`lead` 预设的 `subagent` 工具现可读取 `<profile>/lead-presets.json` 中的字符串数组，整份替换默认的 `worker`、`reader` 和 `cordis` 预设池；非法 id 会被过滤并去重，文件缺失或内容无效时静默回退默认三项。子智能体目录弹窗底部会依据 `agentPreset` 列出每个直接子智能体的会话名与预设 id，会话头显示的预设名保持不变。安装包还包含双语文档、语言文件、图标、补丁文件及 `SHA256SUMS.txt` 校验文件，要求 DSH `>=0.2.2-rc.5 <0.3.0`。"
         }
       ]
     }
@@ -229,5 +234,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "666838e3c72a9872fd7cf3ea895b586130bc1f95544c4564d4d6734f65bcc5d5"
+  "dataHash": "cdba89844424de5cf32b9d00c16249c47849a926e57a9626881f873d6055de18"
 }
