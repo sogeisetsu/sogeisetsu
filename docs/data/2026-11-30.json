@@ -3,31 +3,54 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T02:51:07.010Z",
-  "empty": true,
+  "generatedAt": "2026-11-30T03:31:48.341Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 1,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "69e4ee646c69ce83735119d06ab6b17cbfe6f333",
+          "message": "docs(verification): close the 1.5.0 acceptance run",
+          "ts": "2026-11-30T02:59:00Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 8,
+      "automated": 10,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 8,
+  "automatedCommits": 10,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.5.0",
+      "name": "v1.5.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.5.0",
+      "publishedAt": "2026-11-30T03:10:24Z",
+      "notes": "# 1.5.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **可指派的预设池可以写在 profile 里了。** `lead` 的 `subagent` 工具不再只认写死的三个预设：`<profile>/lead-presets.json`（Desktop 是 `~/.dsh/profiles/desktop/lead-presets.json`）放一个字符串数组，就会**整份替换**默认池（`worker`、`reader`、`cordis`）。文件按 `^[a-z0-9-]+$` 过滤非法 id、去重并保序；文件缺失、JSON 损坏、内容不是数组、空数组或没有任何合法 id 时，静默回退默认三项，DSH 照常启动。文件属于 profile 状态，升级插件不会重置它；读取发生在 bundle 的行挂载时，所以改完要在插件页把 bundle 关一次再打开（或重启 DSH），再新开会话。\n- **子智能体目录弹窗里能看到每个子智能体用的预设。** 父会话头部那个子智能体目录（`子智能体 1、子智能体 2`）的弹窗底部，现在为每个直接子智能体列出一行 `子会话名 · 预设 id`，数据取自会话记录里的 `agentPreset`。弹窗的行本身不显示预设——那些行是 DSH 官方包里写死的标记，没有按行的扩展点；行内显示需要 upstream 改动（已准备草稿）。\n- 会话头本身显示的预设名保持不变（由 DSH 官方 `AgentPresetLabel` 渲染）。\n- 没有 `engines` 变化：仍然是 DSH `>=0.2.2-rc.5 <0.3.0`。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.5.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、dsh.client、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # bundle 图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── preset-label/ # 客户端单元：浏览器产物 + 包根宿主行\n│ ├── index.js # 由包根行挂载的宿主半边\n│ ├── client.js # 浏览器产物：子智能体目录弹窗底部的 preset 列表\n│ └── cordis.patch.yml # 包根行（id 为 preset-label，名字等于包名）\n├── lead/ # lead 单元：暴露 agent_preset 的根智能体预设\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + lead-presets.json 表达式\n│ ├── icon.svg # 该行在 Plugins 页的图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── reader/ # reader 单元：只读队友预设\n └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 直接升级即可。默认行为不变：没有 `lead-presets.json` 时可指派池仍是 `worker, reader, cordis`。\n- 如果你曾按旧文档复制 `lead/preset.patch.yml` 做「整份覆盖 `preset-lead`」的 bundle，那个副本不会自动获得新能力；想用 profile 文件就重新复制一份，或继续用你写的字面量白名单（字面量不会读 `<profile>/lead-presets.json`）。\n- 浏览器产物只在 DSH 页面加载时进入模块图：装完这个版本后**完全退出并重开 DeepSeek Harness**，弹窗底部的预设列表才会出现。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`（不写版本即安装最新版）。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**；\n5. **完全退出并重开 DeepSeek Harness**（浏览器产物要重新加载），然后新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select`（需要固定版本时加 `@1.5.0`；CLI 只把包装进 profile，装完到插件页启用或确认该 bundle 行）\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.5.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select`（需要固定 tag 时加 `#v1.5.0`）\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` Desktop（`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`）。\n\n### 回滚\n\n- **Settings → Agent preset** 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载。\n- 删掉 `<profile>/lead-presets.json` 并把 bundle 关一次再打开，可指派池就回到默认三项。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **The assignable preset pool can live in the profile.** The `lead` preset's\n `subagent` tool no longer accepts only the hard-coded three presets: a string\n array in `<profile>/lead-presets.json` (Desktop:\n `~/.dsh/profiles/desktop/lead-presets.json`) **replaces** the default pool\n (`worker`, `reader`, `cordis`). Ids are filtered to `^[a-z0-9-]+$`,\n de-duplicated, and kept in order; a missing file, broken JSON, a non-array, an\n empty array, or no usable id silently falls back to the default three and DSH\n still starts. The file is profile state, so upgrading does not reset it; it is\n read when the bundle's row mounts, so toggle the bundle off/on in Plugins (or\n restart DSH) and start a new conversation afterwards.\n- **The subagent catalog popup names each child's preset.** The popup behind the\n header's subagent catalog (the \"subagent 1, subagent 2\" list) now ends with one\n `child label · preset id` line per direct child, read from each Session's\n recorded `agentPreset`. The catalog's own rows cannot show it — those rows are\n hard-coded markup in a DSH package with no per-row extension point; a row-level\n display needs an upstream change (draft prepared).\n- The session header keeps showing the preset name via DSH's shipped\n `AgentPresetLabel`.\n- No `engines` change: still DSH `>=0.2.2-rc.5 <0.3.0`.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.5.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, dsh.client, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── preset-label/ # client unit: browser artifact + package-root host row\n│ ├── index.js # host half mounted by the package-root row\n│ ├── client.js # browser artifact: preset lines in the catalog popup footer\n│ └── cordis.patch.yml # the package-root row (id preset-label, name = package name)\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + the lead-presets.json expression\n│ ├── icon.svg # Plugins row glyph\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── reader/ # the reader unit: read-only teammate preset\n └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n```\n\n### Upgrade notes\n\n- Upgrade in place. Defaults are unchanged: without `lead-presets.json` the pool\n is still `worker`, `reader`, `cordis`.\n- If you copied `lead/preset.patch.yml` into your own bundle to override\n `preset-lead` (the old documented workaround), that copy does not gain the new\n behavior; re-copy it to use the profile file, or keep your literal allowlist…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -160,9 +183,32 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "1 own commit plus 10 automated commits and release v1.5.0",
+      "summary": "**1 own commit** was made in `sogeisetsu/subagent-preset-select`, closing the `1.5.0` acceptance run in the verification documentation. There were also 10 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`; no pull requests, issues, or reviews were recorded. The `sogeisetsu/subagent-preset-select` release `v1.5.0` added profile-based assignable preset pools through `<profile>/lead-presets.json`, replacing the default `worker`, `reader`, and `cordis` pool when valid IDs are provided. It also added preset IDs to the subagent catalog popup, while the session header preset label remains unchanged. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and its browser assets require fully restarting DeepSeek Harness before the popup list appears.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.0",
+          "summary": "The `lead` preset's `subagent` tool can now use a string array in `<profile>/lead-presets.json` to replace the default `worker`, `reader`, and `cordis` pool. IDs are filtered against `^[a-z0-9-]+$`, de-duplicated, and preserved in order; missing, invalid, or unusable configuration falls back to the three defaults. The subagent catalog popup now lists each direct child's preset ID from `agentPreset`, while the session header label remains unchanged. The release requires DSH `>=0.2.2-rc.5 <0.3.0`, and users must fully restart DeepSeek Harness and open a new conversation for the browser-side popup list to load."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "1 次本人提交，另有 10 次自动提交，并发布 v1.5.0",
+      "summary": "**1 次本人提交**发生在 `sogeisetsu/subagent-preset-select`，在验证文档中关闭了 `1.5.0` 验收运行。`sogeisetsu/sogeisetsu` 另有 10 次由 `github-actions[bot]` 自动提交；未记录拉取请求、issue 或评审。`sogeisetsu/subagent-preset-select` 的 `v1.5.0` 版本新增了通过 `<profile>/lead-presets.json` 配置可指派预设池的功能，提供有效 ID 时会替换默认的 `worker`、`reader` 和 `cordis`。该版本还在子智能体目录弹窗中显示各子智能体的预设 ID，会话头部的预设名称保持不变。此版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，且需完全重启 DeepSeek Harness 后弹窗列表才会加载。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.0",
+          "summary": "`lead` 预设的 `subagent` 工具现在可读取 `<profile>/lead-presets.json` 中的字符串数组，以替换默认的 `worker`、`reader` 和 `cordis` 预设池。ID 会按 `^[a-z0-9-]+$` 过滤、去重并保持顺序；文件缺失、配置无效或没有可用 ID 时回退到默认三项。子智能体目录弹窗现在会依据 `agentPreset` 列出每个直接子智能体的预设 ID，会话头部的预设标签保持不变。此版本要求 DSH `>=0.2.2-rc.5 <0.3.0`，用户需完全重启 DeepSeek Harness 并新建会话，浏览器端的弹窗列表才会加载。"
+        }
+      ]
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "95a77332fd2c128a6463cfeb8091ce77b0ead6fd7e73b675d8384a45db7d2596"
+  "dataHash": "1b68b3dd2cc33fc273e24fd749bdd3b36bd446bf0aacadcb09046b3f83d2bd6d"
 }
