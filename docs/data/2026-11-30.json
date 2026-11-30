@@ -3,7 +3,7 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T15:36:49.106Z",
+  "generatedAt": "2026-11-30T16:51:02.149Z",
   "empty": false,
   "totals": {
     "commits": 4,
@@ -55,13 +55,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 23,
+      "automated": 24,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 23,
+  "automatedCommits": 24,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -209,30 +209,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "4 own commits plus 23 automated by github-actions[bot]",
-      "summary": "The day produced **4** own commits across two repositories and 23 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/opencode-agent-sandbox`, two documentation commits added notes on unverified network items and early Mickey Mouse screenings, color, and cel techniques. In `sogeisetsu/subagent-preset-select`, two docs commits removed angle-bracket placeholders stripped by the npm page and closed the v1.5.0 acceptance run. The `sogeisetsu/subagent-preset-select` v1.5.0 release was published, letting the assignable preset pool live in a profile via `<profile>/lead-presets.json` (falling back silently to the default three presets), and adding each child agent's preset id to the subagent catalog popup. The release bundles `lead`, `worker`, `reader`, and `preset-label` units with locale files and requires DSH `>=0.2.2-rc.5 <0.3.0`.",
+      "headline": "4 own commits plus 24 automated commits across three repositories",
+      "summary": "**4 own commits** were made, plus 24 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/opencode-agent-sandbox`, two documentation commits added knowledge on the first spoken film dispute and early Mickey Mouse projection, color, and celluloid production. In `sogeisetsu/subagent-preset-select`, two commits removed angle-bracket placeholders that the npm page strips from the README and closed the `v1.5.0` acceptance run. The `v1.5.0` release added profile-based assignable preset pools through `<profile>/lead-presets.json`, with validation, deduplication, ordered IDs, and silent fallback to `worker`, `reader`, and `cordis`. It also added preset IDs to the subagent catalog popup, while the session header preset label remains unchanged and the DSH engine requirement stays `>=0.2.2-rc.5 <0.3.0`. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "The assignable preset pool can now be defined in a profile file `<profile>/lead-presets.json`, replacing the hard-coded defaults (`worker`, `reader`, `cordis`) with filtering, de-duplication, and silent fallback. The subagent catalog popup now shows each child agent's preset id at the bottom. The release packages `lead`, `worker`, `reader`, and `preset-label` units with locale files and icons, and requires DSH `>=0.2.2-rc.5 <0.3.0`. Upgrading is direct; browser assets need a full DSH restart to appear."
+          "summary": "The `lead` preset's `subagent` tool can now read a string array from `<profile>/lead-presets.json` to replace the default assignable pool of `worker`, `reader`, and `cordis`. IDs are filtered against `^[a-z0-9-]+$`, deduplicated, and kept in order, while missing or invalid files silently fall back to the three defaults. The subagent catalog popup now lists each direct child's preset ID from `agentPreset`, though the session header label remains unchanged and inline preset display still requires an upstream change. The package includes the `preset-label`, `lead`, `worker`, and `reader` units, requires DSH `>=0.2.2-rc.5 <0.3.0`, and ships `SHA256SUMS.txt` for checksum verification."
         }
       ]
     },
     "zh": {
-      "headline": "4 次本人提交，另有 23 次由 github-actions[bot] 自动提交",
-      "summary": "当天在两个仓库产出 **4** 次本人提交，并在 `sogeisetsu/sogeisetsu` 中由 `github-actions[bot]` 产生 23 次自动提交。`sogeisetsu/opencode-agent-sandbox` 两次文档提交分别记录网络复核未核实项与早期米老鼠放映、色彩与赛璐珞工艺。`sogeisetsu/subagent-preset-select` 两次文档提交移除 npm 页面会剥离的尖括号占位符，并关闭 v1.5.0 验收运行。发布了 `sogeisetsu/subagent-preset-select` v1.5.0：可指派预设池现可写入 `<profile>/lead-presets.json`（按 `^[a-z0-9-]+$` 过滤、去重、保序，异常静默回退默认三项），子智能体目录弹窗底部新增每个直接子智能体的 `预设 id`。打包 `lead`、`worker`、`reader`、`preset-label` 四个单元及多语言文件，要求 DSH `>=0.2.2-rc.5 <0.3.0`，升级后需完全重启 DSH 以加载浏览器产物。",
+      "headline": "4 次本人提交，另有 24 次自动提交，分布在三个仓库",
+      "summary": "当天完成 **4 次本人提交**，另有 24 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/opencode-agent-sandbox`，两次文档提交分别收录了首部有声片之争，以及早期米老鼠的放映、色彩与赛璐珞工艺。在 `sogeisetsu/subagent-preset-select`，两次提交移除了 npm 页面会过滤掉的 README 尖括号占位符，并完成了 `v1.5.0` 验收。`v1.5.0` 版本通过 `<profile>/lead-presets.json` 支持在 profile 中配置可指派预设池，并加入 ID 校验、去重、保序以及回退到 `worker`、`reader` 和 `cordis` 的机制。该版本还在子智能体目录弹窗中显示各子智能体的预设 ID，会话头预设名保持不变，DSH 引擎要求仍为 `>=0.2.2-rc.5 <0.3.0`。当天没有拉取请求、issue、评审或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "可指派预设池现可写入 `<profile>/lead-presets.json`，替换硬编码的默认三项（`worker`、`reader`、`cordis`），按 `^[a-z0-9-]+$` 过滤、去重、保序，文件缺失或格式错误时静默回退。子智能体目录弹窗底部新增每个直接子智能体的 `预设 id`。发布包含 `lead`、`worker`、`reader`、`preset-label` 四个单元及多语言文件，要求 DSH `>=0.2.2-rc.5 <0.3.0`，升级后需完全重启 DSH 以加载浏览器产物。"
+          "summary": "`lead` 预设的 `subagent` 工具现在可读取 `<profile>/lead-presets.json` 中的字符串数组，以替换默认的 `worker`、`reader` 和 `cordis` 可指派池。ID 会按 `^[a-z0-9-]+$` 过滤、去重并保序，文件缺失或无效时静默回退到默认三项。子智能体目录弹窗现在会依据 `agentPreset` 列出每个直接子智能体的预设 ID，但会话头标签保持不变，行内显示预设仍需上游改动。安装包包含 `preset-label`、`lead`、`worker` 和 `reader` 单元，要求 DSH `>=0.2.2-rc.5 <0.3.0`，并附带 `SHA256SUMS.txt` 供校验。"
         }
       ]
     }
   },
-  "aiProvider": "nvidia-nemotron-ultra",
-  "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "182ad94c33e1c77fcb4978852be308e356c5f11c55f03d6b972a3d950984714e"
+  "dataHash": "ba0b524d208e371220d6894ed646e495236bb4bff623849794b4756d3bedd1c6"
 }
