@@ -3,10 +3,10 @@
   "windowStart": "2026-12-01T00:00:00+08:00",
   "windowEnd": "2026-12-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T20:51:14.349Z",
+  "generatedAt": "2026-11-30T22:51:06.370Z",
   "empty": false,
   "totals": {
-    "commits": 11,
+    "commits": 14,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -77,21 +77,54 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6ad808d0efae57abed485d34572a71b92c5c0fa5",
+          "message": "chore(release): v1.5.1",
+          "ts": "2026-11-30T22:37:30Z"
+        },
+        {
+          "sha": "5ec1803aa990867978822d60118a1f3e871a6410",
+          "message": "feat(preset-label): group the catalog footer by preset",
+          "ts": "2026-11-30T22:22:09Z"
+        },
+        {
+          "sha": "f94e50c19058b4a0a23cb755935fe7357db87313",
+          "message": "fix(locale): keep component titles English, localize only descriptions",
+          "ts": "2026-11-30T22:11:44Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 4,
+      "automated": 6,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 4,
+  "automatedCommits": 6,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.5.1",
+      "name": "v1.5.1",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.5.1",
+      "publishedAt": "2026-11-30T22:38:01Z",
+      "notes": "# v1.5.1\n\n## 中文\n\n### 这个版本在做什么\n\n- **插件页的四个组件标题固定为英文**（`Lead preset`、`Worker preset`、`Reader preset`、`Subagent preset select`）：中文界面下也显示英文名，不再出现「Lead 预设声明」这类中英混搭标题；简介仍按界面语言显示中文或英文。\n- **重写四个组件的简介**：第四个组件（`Subagent preset select`）原本误用了 Lead 预设的介绍，现在说明它自己负责的事——在子智能体目录弹窗底部按预设列出子智能体；Lead 的简介补上了「可指派池来自 profile 目录的 `lead-presets.json`（默认 `worker`、`reader`、`cordis`）」，这一行为从 1.5.0 起就有，此前没有写进简介。\n- **子智能体目录弹窗底部改为按预设分组**：每组一行，先写 `预设 id ×子智能体数`，再列出该组子智能体的名字，用顿号隔开；一行放不下时组内换行。比 1.5.0 的「每个子智能体各占一行」更短，也更容易看出哪些子智能体用了不同预设。\n- **npm 页面简介同步**（`package.json` 的 `description`），改为「三个预设 + 目录预设标签」的说法。\n- **README 里被 npm 剥掉的占位符换成具体路径**：1.5.0 的 npm 页面把 `<profile>` 当 HTML 标签剥掉了，导致路径显示成 `/lead-presets.json`；这次发布后 npm 页面会正常显示。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.5.1.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets\n│ ├── icon.svg # 该行在 Plugins 页的图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # 子智能体目录底部的预设标签（浏览器产物）\n ├── index.js # 包根行的宿主半边\n ├── client.js # 浏览器产物：按预设分组的底部列表\n └── cordis.patch.yml # 包根行声明（名字等于包名）\n```\n\n### 升级注意\n\n- 直接升级即可：补丁、预设声明、`lead-presets.json` 的格式都没有变化，正在运行的会话也不受影响。\n- 弹窗底部那几行来自浏览器产物，它在页面加载时进入模块图，**升级后要完全退出 DeepSeek Harness 再打开**才能看到新样式；插件页的英文标题与重写后的简介同样要等这次重启。\n- 预设仍然在会话启动时绑定，已打开的会话保持原预设。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`（不写版本即安装最新版）。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**；\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select`（需要固定版本时加 `@<version>`；CLI 只把包装进 profile，装完到插件页启用或确认该 bundle 行）\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.5.1.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select`（需要固定 tag 时加 `#v1.5.1`）\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` Desktop（`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`）。\n\n### 回滚\n\n- **Settings → Agent preset** 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **The four component titles on the Plugins page are now English in every UI language** (`Lead preset`, `Worker preset`, `Reader preset`, `Subagent preset select`); the descriptions stay localized.\n- **Rewritten descriptions**: the fourth component (`Subagent preset select`) used to describe the Lead preset by mistake — it now describes what it does (grouping direct children by preset at the bottom of the subagent catalog popup); the Lead description now states that the assignable pool comes from `lead-presets.json` in the profile directory (default `worker`, `reader`, `cordis`), a 1.5.0 behavior that was missing from the text.\n- **The subagent catalog footer is grouped by preset**: one line per preset (`<preset id> ×<count>`) followed by that group's child labels separated by `、`; a long group wraps instead of truncating. Shorter than one line per child in 1.5.0, and it shows at a glance which children use a different preset.\n- **npm page description** (`package.json` `description`) updated to the \"three presets + catalog labels\" wording.\n- **README placeholders replaced with concrete paths**: the 1.5.0 npm page stripped `<profile>` as an HTML tag, leaving a broken path; this release fixes the rendered text.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.5.1.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + allowedAgentPresets\n│ ├── icon.svg # row icon on the Plugins page\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # preset labels under the subagent catalog (browser artifact)\n ├── index.js # host half of the package-root row\n ├── client.js # browser artifact: footer grouped by preset\n └── cordis.patch.yml # package-root row declaration (name equals package name)\n```\n\n### Upgrade notes\n\n- Upgrade in place: no patch, preset declaration, or `lead-presets.json` format change, and running sessions are unaffected.\n- The footer comes from a browser artifact that enters the page's module graph at load, so **quit DeepSeek Harness completely and reopen it** after upgrading; the English titles and rewritten descriptions on the Plugins page apply after that restart too.\n- Presets still bind when a session starts; an open session keeps its preset.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins** in the sidebar.…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -226,18 +259,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "11 own commits plus 4 automated commits",
-      "summary": "**11 own commits** were recorded in `sogeisetsu/opencode-agent-sandbox`, alongside 4 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work focused on knowledge documentation: it documented the two-layer relationship and switch criteria for DSH subagents and team modes, and added model-tier judgment, orchestration execution layering, and Go subscription quota conversion. The commits also added time-validity labels, corrected evaluation criteria and evidence tiers, and replaced ASCII diagrams with Mermaid. Cross-document contradictions and factual errors were fixed, including Git/GitHub credentials, worktrees, console labels, and model-evaluation terminology. Indexes were created for `opencode-v2`, `eval-comparison`, `omo`, and `deepseek-harness`, with the latter gaining a README and navigable links. No pull requests, issues, reviews, releases, or discussions were recorded.",
-      "releaseNotes": []
+      "headline": "14 own commits plus 6 automated commits",
+      "summary": "**14 own commits** were recorded across `sogeisetsu/opencode-agent-sandbox` and `sogeisetsu/subagent-preset-select`, plus **6 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/opencode-agent-sandbox`, 11 documentation commits added DSH subagent and team-mode guidance, model-tier and orchestration notes, class indexes, Mermaid diagrams, and corrections for version currency, package-name 404 risks, credentials, worktrees, console labels, and evaluation criteria. In `sogeisetsu/subagent-preset-select`, 3 commits prepared `v1.5.1`, grouped the catalog footer by preset, and kept component titles in English while localizing only descriptions. The `v1.5.1` release fixed the four Plugins-page component titles, rewrote the descriptions, and changed the subagent catalog footer to one wrapped line per preset showing preset ID and child count. It also updated the npm `package.json` description and replaced the stripped `<profile>` placeholder in the README with a concrete path. The release requires DSH `0.2.2-rc.5` Desktop or later within `>=0.2.2-rc.5 <0.3.0`, and a full DeepSeek Harness restart is needed for the new browser bundle to load. No pull requests, issues, reviews, or discussions were recorded.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.1",
+          "summary": "The four Plugins-page component titles are now always English (`Lead preset`, `Worker preset`, `Reader preset`, `Subagent preset select`), while descriptions remain localized. The subagent catalog footer now groups children by preset, showing each preset ID and child count on one line with wrapped labels, and the npm `package.json` description was updated to reflect three presets plus catalog labels. The README also replaces the npm-stripped `<profile>` placeholder with a concrete path, and the browser bundle requires a full DeepSeek Harness restart after upgrading."
+        }
+      ]
     },
     "zh": {
-      "headline": "11 次本人提交，另有 4 次自动提交",
-      "summary": "在 `sogeisetsu/opencode-agent-sandbox` 完成 **11 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 4 次。提交集中于知识文档：收录 DSH 子代理与团队模式的两层关系及开关判据，并补充模型档位判断、编排执行分层与 Go 订阅额度换算。文档新增时效标注，修正评测判据与证据等级，并将 ASCII 框图改为 Mermaid。跨篇矛盾与事实错误得到纠正，涉及 Git/GitHub 凭据、worktree、console 标签和 model-eval 口径。内容还为 `opencode-v2`、`eval-comparison`、`omo` 建立类内索引，并为 `deepseek-harness` 补充 README 与可跳转链接。当天没有 pull request、issue、review、release 或讨论记录。",
-      "releaseNotes": []
+      "headline": "14 次本人提交，另有 6 次自动提交",
+      "summary": "当天在 `sogeisetsu/opencode-agent-sandbox` 和 `sogeisetsu/subagent-preset-select` 共完成 **14 次本人提交**，另有 **6 次由 `github-actions[bot]` 自动提交** 出现在 `sogeisetsu/sogeisetsu`。`sogeisetsu/opencode-agent-sandbox` 的 11 次文档提交补充了 DSH 子代理与团队模式、模型档位与编排执行分层说明，建立类内索引并改用 Mermaid 图，同时修正版本时效、包名 404 风险、凭据、worktree、console 标签和评测判据。`sogeisetsu/subagent-preset-select` 的 3 次提交完成 `v1.5.1` 发布准备，将目录底部按预设分组，并保持组件标题为英文、仅本地化简介。`v1.5.1` 统一了插件页四个组件的英文标题，重写简介，并把子智能体目录底部改为每个预设一行，显示预设 ID 与子智能体数量，长组自动换行。该版本还更新了 npm `package.json` 简介，并把 README 中被 npm 剥掉的 `<profile>` 占位符换成具体路径。发布要求 DSH `0.2.2-rc.5` Desktop，版本范围为 `>=0.2.2-rc.5 <0.3.0`，升级后需完全重启 DeepSeek Harness 才能加载新的浏览器产物。当天没有 pull request、issue、review 或讨论记录。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.1",
+          "summary": "插件页四个组件标题现在固定为英文（`Lead preset`、`Worker preset`、`Reader preset`、`Subagent preset select`），简介仍按界面语言本地化。子智能体目录底部改为按预设分组，每个预设显示 ID 与子智能体数量，组内名称过长时自动换行；npm `package.json` 简介也更新为三个预设加目录标签的表述。README 将被 npm 剥掉的 `<profile>` 占位符替换为具体路径，升级后需完全重启 DeepSeek Harness 才能加载新的浏览器产物。"
+        }
+      ]
     }
   },
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "f2becaace2c0d1b5182dc78649bc01000edfdd8f87989e5f23f8960ecde5ee7a"
+  "dataHash": "9de0620dc69aec04e8c2af36000f1b04b2ad5bd404ba00fff3407c224e437888"
 }
