@@ -3,7 +3,7 @@
   "windowStart": "2026-12-01T00:00:00+08:00",
   "windowEnd": "2026-12-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-01T12:51:12.010Z",
+  "generatedAt": "2026-12-01T14:51:21.329Z",
   "empty": false,
   "totals": {
     "commits": 43,
@@ -259,13 +259,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 20,
+      "automated": 22,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 20,
+  "automatedCommits": 22,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -437,54 +437,54 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "43 own commits plus 20 automated; four releases published",
-      "summary": "**43 own commits** landed across three repositories, plus 20 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 18 commits updated plugin documentation and the `selection-reader` behaviour, splitting AI answers from context notes, normalising output, reporting missing routes, and showing token usage, while simplifying `large-text-paste` internals for the 0.4.3 cleanup. In `sogeisetsu/subagent-preset-select`, 13 commits added `note` support for `lead-presets.json`, shared patch I/O across validators, corrected the handle access mask to `+24`, closed duplicate handles, and refreshed the knowledge base and documentation. In `sogeisetsu/opencode-agent-sandbox`, 12 commits revised the knowledge documentation, adding class indexes, Mermaid diagrams, evidence-level corrections, and fixes for stale versions, package 404 risks, and contradictory facts. Four releases were published: `v0.5.0` for `sogeisetsu/dsh-openchamber-plugins`, and `v1.5.1`, `v1.5.2`, and `v1.5.3` for `sogeisetsu/subagent-preset-select`. No pull requests, issues, or reviews were recorded.",
+      "headline": "43 own commits plus 22 automated commits across four repositories",
+      "summary": "**43 own commits** landed on 2026-12-01, plus 22 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 18 own commits refined `dsh-selection-reader` with separated AI answers, plain-text output, token usage, and missing-route reporting, simplified `dsh-large-text-paste` internals, and refreshed documentation. In `sogeisetsu/subagent-preset-select`, 13 own commits added `note` routing hints for `lead-presets.json`, hardened patch IO and validators, fixed the handle access mask offset to `+24`, and closed duplicated handles. In `sogeisetsu/opencode-agent-sandbox`, 12 own commits revised the knowledge base, correcting contradictions, adding time markers, converting ASCII diagrams to Mermaid, and building class indexes. Four releases were published: `v0.5.0` for `sogeisetsu/dsh-openchamber-plugins` and `v1.5.1`, `v1.5.2`, `v1.5.3` for `sogeisetsu/subagent-preset-select`. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.5.0",
-          "summary": "This 0.x checkpoint packages six independent DSH plugin bundles, thirteen user-level skills, and reference notes on command registration, selected-text actions, and in-conversation model calls. It includes `dsh-large-text-paste` 0.4.3, `dsh-model-favorites` 2.1.2, `dsh-summary-command` 2.0.0, `dsh-selection-reader` 0.2.5, `dsh-ai-rename` 0.2.2, and `dsh-files-show-hidden` 0.1.2, each installed from the attached tarball without inter-bundle dependencies. The release requires DSH `>= 0.2.2-rc.1` and is described as a usable checkpoint rather than a feature-complete product."
+          "summary": "This 0.x checkpoint packages six independent DSH plugin bundles, thirteen user-level skills, and reference notes on DSH internals. `dsh-large-text-paste` 0.4.3 turns pasted text into a `pasted-context-N.txt` attachment, `dsh-model-favorites` 2.1.2 adds a starred model picker, and `dsh-summary-command` 2.0.0 adds a `/summary [topic]` slash-menu row. `dsh-selection-reader` 0.2.5 provides IPA and meaning cards plus chunked translation with optional AI token reporting, `dsh-ai-rename` 0.2.2 generates sidebar session titles, and `dsh-files-show-hidden` 0.1.2 toggles dotfiles in the files page. Installation requires DSH `>= 0.2.2-rc.1`."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.3",
-          "summary": "`lead-presets.json` now accepts objects with an `id` and a `note`, and the Lead persona appends each note as a routing hint in the system prompt without hard-coding preset names. Notes collapse to one line, are truncated to 160 characters, and at most 12 are shown, with parsing failures falling back to the base persona and default pool. The npm publishing gate now parses `!!js` values with the same YAML scalar semantics as the loader, and pool validation covers 15 pool scenarios plus 7 note scenarios."
+          "summary": "`lead-presets.json` now accepts objects with an `id` and a `note`, and the Lead persona appends each note as a routing hint in the system prompt without hardcoding preset names. Notes collapse to one line, truncate at 160 characters, and are limited to 12 entries, with fallback to the base persona and default pool on parse failure. The npm publishing gate now parses `!!js` values with the same YAML scalar semantics as the Loader, and pool validation covers 15 pool scenarios plus 7 note scenarios. The bilingual README preset-pool section was rewritten to explain the object format, truncation, and limits."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.2",
-          "summary": "Catalog footer group names now fall back from the row `label` to the session title and then the child `name`, so raw session IDs are no longer shown, while grouping and separators stay unchanged. Validation scripts share patch I/O through `scripts/lib/patch-io.cjs`, reject malformed `!!js` scalars, and report clear failures for duplicate declarations and missing `config.plugins`. `find-handle-holder.ps1` now reads the access mask at `+24` and closes every duplicated handle, and `prepublishOnly` runs the full `npm run validate`."
+          "summary": "Catalog footer group names now fall back from the row `label` to the session title and then the child `name`, so raw session IDs are no longer shown, and group headings are computed once. Three validation scripts share `scripts/lib/patch-io.cjs`, with explicit errors for `!!js` block scalars and malformed YAML, and the `lead` row assertion tightened to 23. `find-handle-holder.ps1` now reads the access mask at `+24` instead of `PointerCount` and closes every duplicated handle. `prepublishOnly` now runs the full `npm run validate`, and a `docs/Knowledge/` knowledge base with an index was added."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.1",
-          "summary": "The four Plugins page component titles are now always English (`Lead preset`, `Worker preset`, `Reader preset`, `Subagent preset select`), while descriptions remain localised. The catalog footer now groups subagents by preset, showing the preset ID, subagent count, and names separated by `、`, with wrapping inside a group. The npm `description` was updated, and README placeholders stripped by npm were replaced with concrete paths."
+          "summary": "The four Plugins page component titles are now always English: `Lead preset`, `Worker preset`, `Reader preset`, and `Subagent preset select`, while descriptions remain localized. All four descriptions were rewritten, including the Lead description noting that its assignable pool comes from the profile directory's `lead-presets.json` with defaults `worker`, `reader`, and `cordis`. The subagent catalog popup footer now groups entries by preset, showing the preset ID with child count and the child names separated by `、`, wrapping within a group when needed. The npm `description` was updated and README placeholders stripped by npm were replaced with concrete paths."
         }
       ]
     },
     "zh": {
-      "headline": "43 次本人提交，另有 20 次自动提交；发布四个版本",
-      "summary": "**43 次本人提交**分布在三个仓库，另有 20 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 18 次提交中，更新了插件文档与 `selection-reader` 行为，将 AI 答案与上下文注释分离、规范输出格式、报告缺失路由并显示 token 用量，同时为 0.4.3 清理简化了 `large-text-paste` 内部实现。在 `sogeisetsu/subagent-preset-select` 的 13 次提交中，为 `lead-presets.json` 增加 `note` 支持，统一校验脚本的 patch I/O，将句柄访问掩码修正为 `+24`，关闭重复句柄，并更新知识库与文档。在 `sogeisetsu/opencode-agent-sandbox` 的 12 次提交中，修订知识文档，新增类内索引、Mermaid 图示与证据等级修正，并修复版本过时、包名 404 风险和前后矛盾等问题。当天发布 `sogeisetsu/dsh-openchamber-plugins` 的 `v0.5.0`，以及 `sogeisetsu/subagent-preset-select` 的 `v1.5.1`、`v1.5.2` 和 `v1.5.3`。未记录拉取请求、issue 或评审。",
+      "headline": "43 次本人提交，另有 22 次自动提交，分布在四个仓库",
+      "summary": "2026-12-01 共产生 **43 次本人提交**，另有 22 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 18 次本人提交中，`dsh-selection-reader` 拆分 AI 答案与上下文说明、输出纯文本并显示 token 用量、报告缺失路由，`dsh-large-text-paste` 简化内部实现，文档同步更新。在 `sogeisetsu/subagent-preset-select` 的 13 次本人提交中，为 `lead-presets.json` 增加 `note` 路由提示，加固 patch IO 与校验脚本，将句柄访问掩码偏移修正为 `+24` 并关闭重复句柄。在 `sogeisetsu/opencode-agent-sandbox` 的 12 次本人提交中，修订知识库，纠正矛盾、补充时效标注、将 ASCII 框图改为 Mermaid 并建立类内索引。当天发布 4 个版本：`sogeisetsu/dsh-openchamber-plugins` 的 `v0.5.0`，以及 `sogeisetsu/subagent-preset-select` 的 `v1.5.1`、`v1.5.2`、`v1.5.3`。未记录拉取请求、issue 或评审。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.5.0",
-          "summary": "该 0.x 检查点版本打包了六个独立的 DSH 插件包、十三个用户级技能，以及关于命令注册、选中文本操作和会话内模型调用的参考笔记。包含 `dsh-large-text-paste` 0.4.3、`dsh-model-favorites` 2.1.2、`dsh-summary-command` 2.0.0、`dsh-selection-reader` 0.2.5、`dsh-ai-rename` 0.2.2 和 `dsh-files-show-hidden` 0.1.2，均可从附件 tarball 独立安装。该版本要求 DSH `>= 0.2.2-rc.1`，被定位为可用检查点而非功能完备的产品。"
+          "summary": "该 0.x 检查点版本打包了六个独立的 DSH 插件 bundle、十三个用户级技能，以及关于 DSH 内部实现的参考笔记。`dsh-large-text-paste` 0.4.3 将粘贴文本转为 `pasted-context-N.txt` 附件，`dsh-model-favorites` 2.1.2 提供带收藏星的模型选择器，`dsh-summary-command` 2.0.0 增加 `/summary [topic]` 斜杠菜单项。`dsh-selection-reader` 0.2.5 提供音标与词义卡片、分块翻译及可选的 AI token 用量报告，`dsh-ai-rename` 0.2.2 生成侧边栏会话标题，`dsh-files-show-hidden` 0.1.2 在文件页切换隐藏文件显示。安装需要 DSH `>= 0.2.2-rc.1`。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.3",
-          "summary": "`lead-presets.json` 现可接受带 `id` 与 `note` 的对象，Lead persona 会把每条 note 作为路由提示追加到系统提示中，且不写死任何预设名。note 折叠为一行并截断到 160 字符，最多显示 12 条，解析失败时回退到基础 persona 与默认池。npm 发布门改用与 Loader 相同的 YAML 标量语义解析 `!!js` 值，池校验覆盖 15 个池场景与 7 个 note 场景。"
+          "summary": "`lead-presets.json` 现在可接受含 `id` 与 `note` 的对象，Lead persona 会把每条 note 作为路由提示追加到系统提示中，且未写死任何预设名。note 折叠为一行、截断到 160 字符、最多显示 12 条，解析失败时回退到基础 persona 与默认预设池。npm 发布门改用与 Loader 相同的 YAML 标量语义解析 `!!js` 值，池校验扩展到 15 个池场景与 7 个 note 场景。中英双语 README 的预设池章节重写，说明对象格式、截断与限量。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.2",
-          "summary": "目录底部的分组名称改为按行 `label`、会话标题、子智能体 `name` 依次回退，不再显示原始会话 ID，分组与分隔符行为保持不变。校验脚本通过 `scripts/lib/patch-io.cjs` 共用 patch 读取逻辑，对 `!!js` 多行或块标量显式报错，并对重复声明和缺失 `config.plugins` 给出明确失败信息。`find-handle-holder.ps1` 改为在 `+24` 读取访问掩码并关闭每个复制的句柄，`prepublishOnly` 运行完整的 `npm run validate`。"
+          "summary": "目录底部分组名称改为按行 `label`、会话标题、子智能体 `name` 依次回退，不再显示原始会话 ID，分组标题只计算一次。三个校验脚本共用 `scripts/lib/patch-io.cjs`，对 `!!js` 块标量与畸形 YAML 显式报错，`lead` 行数断言收紧到 23。`find-handle-holder.ps1` 将访问掩码读取位置从 `PointerCount` 改为 `+24`，并关闭每个复制的句柄。`prepublishOnly` 改为运行完整的 `npm run validate`，同时新增带索引的 `docs/Knowledge/` 知识库。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.1",
-          "summary": "插件页的四个组件标题统一固定为英文（`Lead preset`、`Worker preset`、`Reader preset`、`Subagent preset select`），简介仍按界面语言本地化。子智能体目录弹窗底部改为按预设分组，显示预设 ID、子智能体数量与以 `、` 分隔的名称，组内可换行。npm 的 `description` 同步更新，README 中被 npm 剥除的占位符也替换为具体路径。"
+          "summary": "插件页四个组件标题统一固定为英文：`Lead preset`、`Worker preset`、`Reader preset`、`Subagent preset select`，简介仍按界面语言显示。四个组件的简介全部重写，其中 Lead 简介补充说明可指派池来自 profile 目录的 `lead-presets.json`，默认值为 `worker`、`reader`、`cordis`。子智能体目录弹窗底部改为按预设分组，显示预设 ID 与子智能体数量，并用顿号列出名称，放不下时组内换行。npm 的 `description` 同步更新，README 中被 npm 剥掉的占位符替换为具体路径。"
         }
       ]
     }
@@ -492,5 +492,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "ecb40383ff15ecc4805fdeb0ae1574f5cee1d73c987bfac0022e0c0acebd9fd2"
+  "dataHash": "a9a0170011e8c01b67a9dedb99f7e320b45859d9b4ebb8951f2954423836f44a"
 }
