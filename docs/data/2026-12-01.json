@@ -3,15 +3,188 @@
   "windowStart": "2026-12-01T00:00:00+08:00",
   "windowEnd": "2026-12-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T22:51:06.370Z",
+  "generatedAt": "2026-12-01T00:51:51.408Z",
   "empty": false,
   "totals": {
-    "commits": 14,
+    "commits": 42,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 18,
+      "own": true,
+      "messages": [
+        {
+          "sha": "d3a7373c9c767395dc6b76676133f1b3e3c6975d",
+          "message": "docs(readme): list every plugin and its install state",
+          "ts": "2026-12-01T00:04:05Z"
+        },
+        {
+          "sha": "6864232495de757d52bd97ece7cce975c8583e67",
+          "message": "docs: refresh layout, check commands and release workflow",
+          "ts": "2026-12-01T00:04:04Z"
+        },
+        {
+          "sha": "16a90b15a8b480d17d8645418738d99964f26c39",
+          "message": "fix(selection-reader): split AI answer from its context note by label",
+          "ts": "2026-11-30T23:40:51Z"
+        },
+        {
+          "sha": "101f1b63d1098980d8b40f5fa8d9a5c6172b9372",
+          "message": "fix(selection-reader): normalise AI output to plain text and one layout",
+          "ts": "2026-11-30T23:35:57Z"
+        },
+        {
+          "sha": "e847ddb4f691bd3fd9e2988b246710db22e2fe8b",
+          "message": "feat(selection-reader): split AI block out and grade context notes",
+          "ts": "2026-11-30T23:31:40Z"
+        },
+        {
+          "sha": "4805561bc280d0ee14522c941a5d4c0b8d581f76",
+          "message": "feat(selection-reader): show AI token usage in the result card",
+          "ts": "2026-11-30T23:23:49Z"
+        },
+        {
+          "sha": "73123c592187cf0c5564895bc1db993d4e93ff8f",
+          "message": "docs(todo): record the 0.4.3 audit cleanup",
+          "ts": "2026-11-30T23:19:44Z"
+        },
+        {
+          "sha": "6a4af8f833d7b8b00c09df6f0feb8974a0ffd408",
+          "message": "refactor(plugin): simplify large-text-paste internals and harden fallbacks (0.4.3)",
+          "ts": "2026-11-30T23:19:44Z"
+        },
+        {
+          "sha": "9b5b7a58e7544a7e559d14c9c8ec6d68cfe0f109",
+          "message": "fix(selection-reader): report missing routes and add context-aware AI for words",
+          "ts": "2026-11-30T23:18:03Z"
+        },
+        {
+          "sha": "d007498708de15943404ece559507e4a51ad1e7c",
+          "message": "docs: record durable DSH knowledge under docs/ and index it",
+          "ts": "2026-11-30T23:11:07Z"
+        },
+        {
+          "sha": "1f07a1b6d979338b51ba16cc90e48ba024aa6027",
+          "message": "feat(selection-reader): add optional AI translation via the conversation model",
+          "ts": "2026-11-30T23:07:54Z"
+        },
+        {
+          "sha": "9d6552f10f00e90bdba5439f191f14ac9cfb6bb6",
+          "message": "docs(todo): record the large-text-paste 0.4.2 hardening",
+          "ts": "2026-11-30T22:57:04Z"
+        },
+        {
+          "sha": "00b7b39c66aeccf56d40677c6f447077a4ccea49",
+          "message": "fix(plugin): make paste offers IME-safe, cancellable, and configurable (0.4.2)",
+          "ts": "2026-11-30T22:57:04Z"
+        },
+        {
+          "sha": "b19834602d9c101061cd1b912d01a763118520e0",
+          "message": "chore(selection-reader): bump version to 0.1.2",
+          "ts": "2026-11-30T22:56:07Z"
+        },
+        {
+          "sha": "5233810b1381b58726ff8b222b7b0c158e6a6375",
+          "message": "refactor(selection-reader): decouple transport, routes and card state",
+          "ts": "2026-11-30T22:48:21Z"
+        },
+        {
+          "sha": "f0020304e24794000bab7087b3d2ea7ac1a81a4d",
+          "message": "chore(selection-reader): bump version to 0.1.1",
+          "ts": "2026-11-30T22:43:19Z"
+        },
+        {
+          "sha": "aa6b0c8155b865f1fe3292bc0769dfa20b395b58",
+          "message": "fix(selection-reader): keep labels in the local dictionary and unblock the speaker",
+          "ts": "2026-11-30T22:37:52Z"
+        },
+        {
+          "sha": "5ffd09a03087c6e76c8694ced02545a6540f3470",
+          "message": "feat(selection-reader): refine card layout, fix locale and audio playback",
+          "ts": "2026-11-30T22:31:44Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 13,
+      "own": true,
+      "messages": [
+        {
+          "sha": "8d105d4d273659bef578a7d777ab4b8d7d861372",
+          "message": "docs(upstream): draft per-preset descriptions in the agent_preset schema",
+          "ts": "2026-11-30T23:47:38Z"
+        },
+        {
+          "sha": "a8efe2c41ed5da3b8cab64527f91b414880dd91d",
+          "message": "chore(release): v1.5.3",
+          "ts": "2026-11-30T23:42:56Z"
+        },
+        {
+          "sha": "f6317518080ca05db13d8546cd3a3270227b5756",
+          "message": "docs(pool): document the { id, note } pool format",
+          "ts": "2026-11-30T23:41:51Z"
+        },
+        {
+          "sha": "bc38c7fa12f059d2ba12427206f9b7a4ac3fa223",
+          "message": "feat(pool): let lead-presets.json notes reach the lead persona",
+          "ts": "2026-11-30T23:41:51Z"
+        },
+        {
+          "sha": "ce373a7464a7180b3169c55108c53d01fd7a1947",
+          "message": "chore(release): v1.5.2",
+          "ts": "2026-11-30T23:14:02Z"
+        },
+        {
+          "sha": "567ea1277dd1f1a5f7e106c86ab053e3bede807e",
+          "message": "docs: add the Knowledge base and fix stale documentation",
+          "ts": "2026-11-30T23:12:57Z"
+        },
+        {
+          "sha": "83d1257cc191959a0dcee883b6fb8306cdce5da3",
+          "message": "refactor(preset-label): hoist footer styles and correct patch comments",
+          "ts": "2026-11-30T23:12:50Z"
+        },
+        {
+          "sha": "ec5414efae30885b05324bf1df40a6537a3eb93d",
+          "message": "fix(scripts): read the handle access mask at +24 and close duplicates",
+          "ts": "2026-11-30T23:12:50Z"
+        },
+        {
+          "sha": "b8b110fcc8b921ddb017c51dec2b7de2bc64f693",
+          "message": "refactor(scripts): share patch IO and harden the validators",
+          "ts": "2026-11-30T23:12:43Z"
+        },
+        {
+          "sha": "47f3504371d1cb27dfcce59c809e4cd01d0d42a8",
+          "message": "docs(agents): add a decoupling rule for capability units",
+          "ts": "2026-11-30T22:51:02Z"
+        },
+        {
+          "sha": "6ad808d0efae57abed485d34572a71b92c5c0fa5",
+          "message": "chore(release): v1.5.1",
+          "ts": "2026-11-30T22:37:30Z"
+        },
+        {
+          "sha": "5ec1803aa990867978822d60118a1f3e871a6410",
+          "message": "feat(preset-label): group the catalog footer by preset",
+          "ts": "2026-11-30T22:22:09Z"
+        },
+        {
+          "sha": "f94e50c19058b4a0a23cb755935fe7357db87313",
+          "message": "fix(locale): keep component titles English, localize only descriptions",
+          "ts": "2026-11-30T22:11:44Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
       "count": 11,
@@ -77,45 +250,45 @@
       "automatedBots": []
     },
     {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "count": 3,
-      "own": true,
-      "messages": [
-        {
-          "sha": "6ad808d0efae57abed485d34572a71b92c5c0fa5",
-          "message": "chore(release): v1.5.1",
-          "ts": "2026-11-30T22:37:30Z"
-        },
-        {
-          "sha": "5ec1803aa990867978822d60118a1f3e871a6410",
-          "message": "feat(preset-label): group the catalog footer by preset",
-          "ts": "2026-11-30T22:22:09Z"
-        },
-        {
-          "sha": "f94e50c19058b4a0a23cb755935fe7357db87313",
-          "message": "fix(locale): keep component titles English, localize only descriptions",
-          "ts": "2026-11-30T22:11:44Z"
-        }
-      ],
-      "automated": 0,
-      "automatedBots": []
-    },
-    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 6,
+      "automated": 8,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 6,
+  "automatedCommits": 8,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
   "releases": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "tag": "v0.5.0",
+      "name": "v0.5.0 — DeepSeek Harness plugin collection",
+      "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0",
+      "publishedAt": "2026-11-30T23:58:02Z",
+      "notes": "# DeepSeek Harness plugin collection — v0.5.0\n\nA snapshot of everything on `main`: six independent DSH plugin bundles, thirteen\nreusable user-level skills, and the notes we collected about DSH internals while\nbuilding them.\n\nThis is a **0.x release on purpose**. The bundle set is not finished — more of\nOpenChamber's surface is still to be ported, and several bundles are still\nhardening their edge cases. Treat this version as a usable checkpoint rather than\na feature-complete product.\n\n## Where the project stands\n\n- **Six plugin bundles** on `main`, each an independent DSH bundle with its own\n version. Every one installs from the packed tarball attached to this release;\n none of them depends on another.\n- **Thirteen user-level skills** under `skills/`, packaged separately below.\n- **Reference notes** under `docs/` covering behaviour that is not obvious from\n the public documentation: how a third-party command joins the `/` menu, how the\n selected-text bar picks the action it renders, and how a plugin can call the\n conversation's own model without starting an Agent turn.\n- Every change goes through the repository's own checks before it lands on\n `main`: JavaScript syntax, bundle manifests, Chinese/English doc sync, and skill\n frontmatter.\n\n## Bundles in this release\n\n| Bundle | Version | What it does |\n|---|---|---|\n| `dsh-large-text-paste` | 0.4.3 | A large pasted plain-text block becomes a `pasted-context-N.txt` attachment instead of filling the composer. Ask / Attach / Inline preference in General settings, click-to-preview for sent pasted text, and unsent pasted files survive conversation switches. |\n| `dsh-model-favorites` | 2.1.2 | An OpenChamber-style model picker for the composer: a star on every model row, a Favorites group on top, collapsible provider groups, search and reasoning effort. The shipped label and options seats keep working. |\n| `dsh-summary-command` | 2.0.0 | A `/summary [topic]` row in the composer's slash menu that looks like a built-in command (localized label, icon, description) and asks the current session for a non-destructive, hand-off-ready summary. |\n| `dsh-selection-reader` | 0.2.5 | Select text in a conversation: one word opens a card with US/UK IPA, meanings grouped by part of speech and pronunciation; a sentence is translated in chunks with progress and retry. Optional AI translation goes through the model this conversation already uses, and reports the tokens it spent. |\n| `dsh-ai-rename` | 0.2.2 | AI rename in the sidebar session menu: a title generated from the last three completed turns plus two older ones, with inline progress and failure feedback beside the session title. |\n| `dsh-files-show-hidden` | 0.1.2 | An eye toggle in the right Sidebar's files page header that shows or hides dotfiles by driving the file browser's own hidden-entry setting, so one owner keeps the preference. |\n\n## Install\n\nRequires **DSH `>= 0.2.2-rc.1`**.\n\nEach bundle is self-contained. Download the `.tgz` for the plugin you want and\ninstall it as a package:\n\n1. **In the app:** Plugins → **Add plugin**, then choose the downloaded `.tgz`.\n2. **Through the agent/tooling:** `plugin_manager` with `install_bundle` and the\n tarball path.\n3. **CLI:** `dsh plugin --profile <profile> add file:<absolute path to .tgz>`.\n\nInstall only the bundles you want; they are independent. Two behaviours worth\nknowing:\n\n- A Client-half change appears after a page/window reload. A Host-half change\n (`index.js`) or a bundle-patch change needs DSH to restart, because the patch is\n composed at start-up — and on Desktop, a newly installed Client half may need a\n full quit and relaunch rather than an enable/disable cycle.\n- A bundle patch is re-composed on every install, remove, enable and disable.\n Deployment-level overrides of another bundle's row belong in the profile's own\n patch layer, never in a plugin patch.\n\n## Skills\n\n`dsh-skills-0.5.0.tar.gz` contains the thirteen user-level skills from `skills/`.\nThey are prompt-level workflows an agent loads on demand, not plugins:\n\n- `refactor and review`: `simplify`, `deepwork`, `verification-planning`, `handoff-review`, `grilling`\n- `working in this ecosystem`: `dsh-surface-check`, `install-review`, `external-submission`\n- `project housekeeping`: `init`, `catch-up`, `reflect`, `deanchor`, `ai-estimates`\n\nInstalling a skill means copying its directory into `<dshHome>/skills/` (default\n`~/.dsh/skills/`). They are discovered independently, so a skill never assumes a\nsibling skill or an optional plugin is present.\n\n## Verification and limits\n\nThe repository's checks pass on this snapshot: `node --check` on every bundle\nfile, manifest and locale JSON parsing, `zh-doc-sync` for the Chinese\ndocumentation, and `check-skills` for skill frontmatter.\n\n**Not covered by automation:** there are no automated UI tests. Plugin behaviour\nwas verified by running it in a real DSH session; the reference notes under\n`docs/` say which claims come from reading the installed sources and which were\nexercised in a running app. If a bundle misbehaves in your profile, the report\nthat helps most names your DSH version, the bundle version from the table above,\nand what you clicked.\n\n---\n\n# DeepSeek Harness 插件合集 — v0.5.0\n\n`main` 分支当前状态的快照：六个互相独立的 DSH 插件 bundle、十三个可复用的用户级技能，\n以及在开发过程中整理下来的 DSH 内部行为笔记。\n\n**这个版本有意停在 0.x。** 插件集合还没有做完——OpenChamber 还有不少界面等着移植，\n也有几个 bundle 仍在打磨边界情况。请把这个版本当作可用的检查点，而不是功能齐全的成品。\n\n## 项目目前做到哪一步\n\n- **六个插件 bundle** 在 `main` 上，每个都是独立的 DSH bundle、各有自己的版本号。\n 每个都能用本次发布附带的打包 tarball 安装，彼此之间没有任何依赖。\n- **十三个用户级技能** 放在 `skills/`，下面单独打包。\n- **参考资料** 放在 `docs/`，记录公开文档里不明显的内部行为：第三方命令怎么进入 `/` 菜单、\n 划词浮条如何决定渲染哪个动作、插件如何在不开启 Agent 轮次的前提下调用当前对话的模型。\n- 每次改动进入 `main` 之前都会过仓库自己的检查：JavaScript 语法、bundle 清单、\n 中英文文档同步、技能 frontmatter。\n\n## 本次发布的插件\n\n| 插件 | 版本 | 作用 |\n|---|---|---|\n| `dsh-large-text-paste` | 0.4.3 | 粘贴大段纯文本时，不再塞满输入框，而是转成 `pasted-context-N.txt` 附件。通用设置里可选「询问／附件／内联」，已发送的粘贴文本可点击预览，未发送的粘贴附件在切换对话后仍保留。 |…"
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.5.3",
+      "name": "v1.5.3",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.5.3",
+      "publishedAt": "2026-11-30T23:43:28Z",
+      "notes": "# v1.5.3\n\n## 中文\n\n### 这个版本在做什么\n\n- **`lead-presets.json` 现在可以给每个预设写一行 `note`**：`note` 是给 Lead 智能体看的路由提示（比如「只读调研，没有 shell」），Lead 的 persona 在挂载时读取同一个文件，为每条 note 在系统提示里追加一行（`- <id>: <note>`）。于是模型知道该挑哪个子预设，而补丁里**没有写死任何预设名**——换池子，提示文字跟着换。纯字符串数组仍然有效（只是不产生提示行）；note 会折叠成一行、截断到 160 字符，最多显示 12 条；任何解析失败都回退到基础 persona 与默认预设池。\n\n```json\n[\n \"cordis\",\n { \"id\": \"worker\", \"note\": \"可写实现类任务\" },\n { \"id\": \"reader\", \"note\": \"只读调研；没有 shell，也不能改文件\" }\n]\n```\n\n- **npm 发布门更稳**（不随包）：`!!js` 值的解析改成与 Loader 相同的 YAML 标量语义，避免校验器把 `\\n`、`\\s` 当成字面反斜杠；池校验扩展为 15 个池场景 + 7 个 note 场景。\n- **文档**：README（中英）的预设池一节重写，说明对象格式与 `note` 的语义、截断与限量。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.5.3.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets + persona\n│ ├── icon.svg # 该行在 Plugins 页的图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # 子智能体目录底部的预设标签（浏览器产物）\n ├── index.js # 包根行的宿主半边\n ├── client.js # 浏览器产物：按预设分组的底部列表\n └── cordis.patch.yml # 包根行声明（name 等于包名）\n```\n\n### 升级注意\n\n- 直接升级即可：已有的纯字符串数组 `lead-presets.json` 继续有效，不需要改写，也不会产生额外的提示行。\n- 想用 `note`：把文件改成对象数组，然后在**插件**页把本 bundle 关一次再打开（或重启 DSH），再**新开**会话——池子与提示文字都在挂载时读取。\n- 本次没有改浏览器产物，界面不需要额外处理。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`（不写版本即安装最新版）。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**；\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select`（需要固定版本时加 `@<version>`）\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.5.3.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select`（需要固定 tag 时加 `#v1.5.3`）\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` Desktop（`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`）。\n\n### 回滚\n\n- **Settings → Agent preset** 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **`lead-presets.json` may now give each preset a `note`**: a routing hint for the Lead agent (for example \"read-only investigation; no shell, no edits\"). The Lead persona reads the same file at mount and appends one line per note (`- <id>: <note>`), so the model knows which child preset to pick while **no preset name is hard-coded** in the patch — change the pool and the text follows. A plain string array still works (it just adds no lines); notes are folded to one line, cut at 160 characters, and at most 12 are shown; every parse failure falls back to the base persona and the default pool.\n\n```json\n[\n \"cordis\",\n { \"id\": \"worker\", \"note\": \"writable implementation work\" },\n { \"id\": \"reader\", \"note\": \"read-only investigation; no shell, no edits\" }\n]\n```\n\n- **Hardened publish gate** (repository-only): `!!js` values are parsed with the same YAML scalar rules the Loader uses, so the validator no longer turns `\\n`/`\\s` into literal backslashes; the pool check grew to 15 pool cases + 7 note cases.\n- **Docs**: the README pool section (both languages) documents the object form, what `note` does, and its limits.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.5.3.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + allowedAgentPresets + persona\n│ ├── icon.svg # row icon on the Plugins page\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # preset labels under the subagent catalog (browser artifact)\n ├── index.js # host half of the package-root row\n ├── client.js # browser artifact: footer grouped by preset\n └── cordis.patch.yml # package-root row declaration (name equals package name)\n```\n\n### Upgrade notes\n\n- Upgrade in place: an existing plain string array `lead-presets.json` stays valid, needs no rewrite, and adds no prompt lines.\n- To use `note`: switch the file to the object form, then toggle this bundle off/on on the **Plugins** page (or restart DSH) and start a **new** session — the pool and the prompt lines are read at mount.\n- The browser artifact is unchanged, so the UI needs nothing extra.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins** in the sidebar.\n2. Click **Add plugin** and paste the npm package name `dsh-subagent-preset-select` or the GitHub repository address `https://github.com/sogeisetsu/subagent-preset-select` (no version means the latest release).\n3. Confirm, and wait until the plugin appears in the list and is enabled.\n4. Open **Settings → Agent preset** (a top-level Settings entry) and choose **Lead**;\n5. Start a **new** conversation — presets bind at session start, so an open one keeps its preset.…"
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.5.2",
+      "name": "v1.5.2",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.5.2",
+      "publishedAt": "2026-11-30T23:15:46Z",
+      "notes": "# v1.5.2\n\n## 中文\n\n### 这个版本在做什么\n\n- **子智能体目录底部的名字回退更稳**：分组行里的名字按「目录行的 `label` → 会话标题 → 子智能体 `name`」取值，不再可能把会话 id 直接显示给用户；分组标题只计算一次。分组、顿号分隔与换行行为不变。\n- **校验与诊断脚本加固**（不随包发布）：三个校验脚本共用同一份 patch 读取逻辑（`scripts/lib/patch-io.cjs`），`!!js` 多行/块标量会显式报错，畸形 YAML 报 FAIL 而不是抛栈；`lead` 行数断言收紧到 23，重复声明、`config.plugins` 缺失等都有明确报错。\n- **`find-handle-holder.ps1` 修两处**：句柄表条目的访问掩码原来读错偏移（读到 `PointerCount`），改为 `+24`；每个复制的句柄现在都会关闭，不再在长扫描里泄漏。\n- **发布门更严**：`prepublishOnly` 现在跑完整的 `npm run validate`（此前只跑 patch 结构检查），`npm run validate` 由三个别名脚本组合。\n- **仓库文档**：新增 `docs/Knowledge/` 知识库与索引，修正 CHANGELOG 链接、CONTRIBUTING 的结构表与过时路径（不随包）。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.5.2.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets\n│ ├── icon.svg # 该行在 Plugins 页的图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # 子智能体目录底部的预设标签（浏览器产物）\n ├── index.js # 包根行的宿主半边\n ├── client.js # 浏览器产物：按预设分组的底部列表\n └── cordis.patch.yml # 包根行声明（name 等于包名）\n```\n\n### 升级注意\n\n- 直接升级即可：补丁、预设声明和 `lead-presets.json` 的格式都没有变化。\n- 弹窗底部的文字来自浏览器产物，**升级后要完全退出 DeepSeek Harness 再打开**才会加载新的 `client.js`；其余变化都在仓库内部，不影响已安装插件的行为。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`（不写版本即安装最新版）。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**；\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select`（需要固定版本时加 `@<version>`）\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.5.2.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select`（需要固定 tag 时加 `#v1.5.2`）\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` Desktop（`engines.dsh`: `>=0.2.2-rc.5 <0.3.0`）。\n\n### 回滚\n\n- **Settings → Agent preset** 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Safer fallback for names in the catalog footer**: a group line takes the catalog row's `label`, then the session title, then the child's `name` — it can no longer show a raw Session id; the group heading is computed once. Grouping, `、` separators, and wrapping are unchanged.\n- **Hardened validators and diagnostics** (repository-only): the three checks share `scripts/lib/patch-io.cjs`; a multi-line `!!js` scalar is reported explicitly and malformed YAML fails instead of throwing; `lead` must still be the 23-row composition, and duplicate declarations or a missing `config.plugins` get clear failures.\n- **`find-handle-holder.ps1` fixes**: the handle-table entry's access mask was read at the wrong offset (it was `PointerCount`); it now reads `+24`, and every duplicated handle is closed, so long scans no longer leak handles.\n- **Stronger publish gate**: `prepublishOnly` now runs the full `npm run validate` (it previously ran only the patch-structure check), and `npm run validate` composes the three alias scripts.\n- **Repository docs**: new `docs/Knowledge/` base with an index, plus CHANGELOG link and CONTRIBUTING fixes (not shipped).\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.5.2.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + allowedAgentPresets\n│ ├── icon.svg # row icon on the Plugins page\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # preset labels under the subagent catalog (browser artifact)\n ├── index.js # host half of the package-root row\n ├── client.js # browser artifact: footer grouped by preset\n └── cordis.patch.yml # package-root row declaration (name equals package name)\n```\n\n### Upgrade notes\n\n- Upgrade in place: no patch, preset declaration, or `lead-presets.json` format change.\n- The footer text comes from a browser artifact, so **quit DeepSeek Harness completely and reopen it** after upgrading to load the new `client.js`; everything else is repository-internal and does not change the installed plugin's behavior.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins** in the sidebar.\n2. Click **Add plugin** and paste the npm package name `dsh-subagent-preset-select` or the GitHub repository address `https://github.com/sogeisetsu/subagent-preset-select` (no version means the latest release).\n3. Confirm, and wait until the plugin appears in the list and is enabled.\n4. Open **Settings → Agent preset** (a top-level Settings entry) and choose **Lead**;\n5. Start a **new** conversation — presets bind at session start, so an open one keeps its preset.\n\nOther paths (all install the same lean package):…"
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "tag": "v1.5.1",
@@ -259,24 +432,54 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "14 own commits plus 6 automated commits",
-      "summary": "**14 own commits** were recorded across `sogeisetsu/opencode-agent-sandbox` and `sogeisetsu/subagent-preset-select`, plus **6 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/opencode-agent-sandbox`, 11 documentation commits added DSH subagent and team-mode guidance, model-tier and orchestration notes, class indexes, Mermaid diagrams, and corrections for version currency, package-name 404 risks, credentials, worktrees, console labels, and evaluation criteria. In `sogeisetsu/subagent-preset-select`, 3 commits prepared `v1.5.1`, grouped the catalog footer by preset, and kept component titles in English while localizing only descriptions. The `v1.5.1` release fixed the four Plugins-page component titles, rewrote the descriptions, and changed the subagent catalog footer to one wrapped line per preset showing preset ID and child count. It also updated the npm `package.json` description and replaced the stripped `<profile>` placeholder in the README with a concrete path. The release requires DSH `0.2.2-rc.5` Desktop or later within `>=0.2.2-rc.5 <0.3.0`, and a full DeepSeek Harness restart is needed for the new browser bundle to load. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "42 own commits plus 8 automated commits across four repositories",
+      "summary": "**42 own commits** landed on 2026-12-01, plus 8 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 18 own commits reworked `dsh-selection-reader` to separate AI answers from context notes, normalize output, report missing routes, and show token usage, while simplifying `dsh-large-text-paste` internals and refreshing documentation. In `sogeisetsu/subagent-preset-select`, 13 own commits added `note` routing hints for `lead-presets.json`, hardened patch IO and validators, fixed the handle access mask offset and duplicate handle leaks, and prepared `v1.5.2` and `v1.5.3`. In `sogeisetsu/opencode-agent-sandbox`, 11 own commits built knowledge indexes, corrected factual errors and version-staleness notes, and converted ASCII diagrams to Mermaid. Four releases were published: `v0.5.0` for `sogeisetsu/dsh-openchamber-plugins`, plus `v1.5.1`, `v1.5.2`, and `v1.5.3` for `sogeisetsu/subagent-preset-select`. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
+        {
+          "repo": "sogeisetsu/dsh-openchamber-plugins",
+          "tag": "v0.5.0",
+          "summary": "This 0.x checkpoint packages six independent DSH plugin bundles, thirteen user-level skills, and reference notes on DSH internals. `dsh-large-text-paste` 0.4.3 turns large pasted text into a `pasted-context-N.txt` attachment with preview and conversation persistence, `dsh-model-favorites` 2.1.2 adds a starred model picker, and `dsh-summary-command` 2.0.0 adds a `/summary [topic]` slash-menu entry. `dsh-selection-reader` 0.2.5 provides dictionary lookup and chunked sentence translation with optional AI translation and token reporting, `dsh-ai-rename` 0.2.2 generates sidebar session titles, and `dsh-files-show-hidden` 0.1.2 toggles dotfile visibility. Installation requires DSH `>= 0.2.2-rc.1`."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.3",
+          "summary": "`lead-presets.json` now accepts objects with an `id` and a `note`, and the Lead persona appends each note as a routing hint in the system prompt without hardcoding preset names. Notes are collapsed to one line, truncated to 160 characters, and limited to 12 entries, with fallback to the base persona and default pool on parse failure. The npm publishing gate now parses `!!js` values with the same YAML scalar semantics as the loader, and pool validation covers 15 pool scenarios plus 7 note scenarios. The bilingual README preset-pool section was rewritten to explain the object format, note semantics, truncation, and limits."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.2",
+          "summary": "Catalog footer group names now fall back from the row `label` to the session title and then the child `name`, so raw session IDs are no longer displayed, and group headings are computed once. Three validation scripts share `scripts/lib/patch-io.cjs`, with explicit errors for `!!js` block scalars and malformed YAML, plus stricter `lead` line-count assertions and clearer duplicate-declaration diagnostics. `find-handle-holder.ps1` now reads the access mask at `+24` instead of `PointerCount` and closes every copied handle to prevent leaks. The `prepublishOnly` gate now runs the full `npm run validate`, and a `docs/Knowledge/` knowledge base with an index was added."
+        },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.1",
-          "summary": "The four Plugins-page component titles are now always English (`Lead preset`, `Worker preset`, `Reader preset`, `Subagent preset select`), while descriptions remain localized. The subagent catalog footer now groups children by preset, showing each preset ID and child count on one line with wrapped labels, and the npm `package.json` description was updated to reflect three presets plus catalog labels. The README also replaces the npm-stripped `<profile>` placeholder with a concrete path, and the browser bundle requires a full DeepSeek Harness restart after upgrading."
+          "summary": "The four Plugins page component titles are now always shown in English as `Lead preset`, `Worker preset`, `Reader preset`, and `Subagent preset select`, while descriptions remain localized. All four descriptions were rewritten, including the Lead description noting that its assignable pool comes from the profile directory's `lead-presets.json` with defaults `worker`, `reader`, and `cordis`. The subagent catalog popup footer now groups entries by preset, showing `preset id ×subagent count` followed by names separated with `、`, wrapping within a group when needed. The npm `description` was updated and README placeholders stripped by npm were replaced with concrete paths."
         }
       ]
     },
     "zh": {
-      "headline": "14 次本人提交，另有 6 次自动提交",
-      "summary": "当天在 `sogeisetsu/opencode-agent-sandbox` 和 `sogeisetsu/subagent-preset-select` 共完成 **14 次本人提交**，另有 **6 次由 `github-actions[bot]` 自动提交** 出现在 `sogeisetsu/sogeisetsu`。`sogeisetsu/opencode-agent-sandbox` 的 11 次文档提交补充了 DSH 子代理与团队模式、模型档位与编排执行分层说明，建立类内索引并改用 Mermaid 图，同时修正版本时效、包名 404 风险、凭据、worktree、console 标签和评测判据。`sogeisetsu/subagent-preset-select` 的 3 次提交完成 `v1.5.1` 发布准备，将目录底部按预设分组，并保持组件标题为英文、仅本地化简介。`v1.5.1` 统一了插件页四个组件的英文标题，重写简介，并把子智能体目录底部改为每个预设一行，显示预设 ID 与子智能体数量，长组自动换行。该版本还更新了 npm `package.json` 简介，并把 README 中被 npm 剥掉的 `<profile>` 占位符换成具体路径。发布要求 DSH `0.2.2-rc.5` Desktop，版本范围为 `>=0.2.2-rc.5 <0.3.0`，升级后需完全重启 DeepSeek Harness 才能加载新的浏览器产物。当天没有 pull request、issue、review 或讨论记录。",
+      "headline": "42 次本人提交，另有 8 次自动提交，覆盖四个仓库",
+      "summary": "2026-12-01 共产生 **42 次本人提交**，另有 8 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 18 次本人提交中，`dsh-selection-reader` 拆分 AI 答案与上下文注释、规范化输出、报告缺失路由并显示 token 用量，同时简化 `dsh-large-text-paste` 内部实现并更新文档。在 `sogeisetsu/subagent-preset-select` 的 13 次本人提交中，为 `lead-presets.json` 增加 `note` 路由提示，加固 patch IO 与校验脚本，修正句柄访问掩码偏移和重复句柄泄漏，并完成 `v1.5.2` 与 `v1.5.3`。在 `sogeisetsu/opencode-agent-sandbox` 的 11 次本人提交中，建立知识索引、纠正事实错误与版本时效说明，并将 ASCII 框图改为 Mermaid。当天发布 4 个版本：`sogeisetsu/dsh-openchamber-plugins` 的 `v0.5.0`，以及 `sogeisetsu/subagent-preset-select` 的 `v1.5.1`、`v1.5.2` 和 `v1.5.3`。未记录拉取请求、issue 或评审。",
       "releaseNotes": [
+        {
+          "repo": "sogeisetsu/dsh-openchamber-plugins",
+          "tag": "v0.5.0",
+          "summary": "该 0.x 检查点版本打包六个独立的 DSH 插件包、十三个用户级技能，以及关于 DSH 内部机制的参考笔记。`dsh-large-text-paste` 0.4.3 将大段粘贴文本转为 `pasted-context-N.txt` 附件，支持预览与跨会话保留；`dsh-model-favorites` 2.1.2 提供带收藏的模型选择器；`dsh-summary-command` 2.0.0 新增 `/summary [topic]` 斜杠菜单项。`dsh-selection-reader` 0.2.5 提供词典查询与分块整句翻译，并支持可选 AI 翻译和 token 用量报告；`dsh-ai-rename` 0.2.2 生成侧边栏会话标题；`dsh-files-show-hidden` 0.1.2 切换隐藏文件显示。安装需要 DSH `>= 0.2.2-rc.1`。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.3",
+          "summary": "`lead-presets.json` 现在可接受含 `id` 与 `note` 的对象，Lead persona 会把每条 note 作为路由提示追加到系统提示中，且不写死任何预设名。note 会折叠为一行、截断到 160 字符，最多显示 12 条，解析失败时回退到基础 persona 与默认预设池。npm 发布门改用与 Loader 相同的 YAML 标量语义解析 `!!js` 值，池校验扩展到 15 个池场景与 7 个 note 场景。中英双语 README 的预设池章节已重写，说明对象格式、note 语义、截断与限量。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.5.2",
+          "summary": "目录底部的分组名称改为按行 `label`、会话标题、子智能体 `name` 依次回退，不再显示原始会话 ID，分组标题只计算一次。三个校验脚本共用 `scripts/lib/patch-io.cjs`，对 `!!js` 块标量和畸形 YAML 显式报错，并收紧 `lead` 行数断言，为重复声明提供明确诊断。`find-handle-holder.ps1` 将访问掩码读取位置从 `PointerCount` 改为 `+24`，并关闭每个复制的句柄以避免泄漏。`prepublishOnly` 现在运行完整的 `npm run validate`，仓库新增 `docs/Knowledge/` 知识库与索引。"
+        },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.1",
-          "summary": "插件页四个组件标题现在固定为英文（`Lead preset`、`Worker preset`、`Reader preset`、`Subagent preset select`），简介仍按界面语言本地化。子智能体目录底部改为按预设分组，每个预设显示 ID 与子智能体数量，组内名称过长时自动换行；npm `package.json` 简介也更新为三个预设加目录标签的表述。README 将被 npm 剥掉的 `<profile>` 占位符替换为具体路径，升级后需完全重启 DeepSeek Harness 才能加载新的浏览器产物。"
+          "summary": "插件页的四个组件标题统一固定为英文 `Lead preset`、`Worker preset`、`Reader preset` 和 `Subagent preset select`，简介仍按界面语言显示。四个组件的简介均已重写，其中 Lead 简介补充说明可指派池来自 profile 目录的 `lead-presets.json`，默认包含 `worker`、`reader` 和 `cordis`。子智能体目录弹窗底部改为按预设分组，显示 `预设 id ×子智能体数` 后列出名称并以 `、` 分隔，放不下时组内换行。npm 的 `description` 已同步更新，README 中被 npm 剥掉的占位符也替换为具体路径。"
         }
       ]
     }
@@ -284,5 +487,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "9de0620dc69aec04e8c2af36000f1b04b2ad5bd404ba00fff3407c224e437888"
+  "dataHash": "49533a768c90af3da6dd56ee40cf139e7dbf339491cabcf0dc0c11449a0f5bd3"
 }

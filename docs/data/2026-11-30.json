@@ -3,15 +3,39 @@
   "windowStart": "2026-11-30T00:00:00+08:00",
   "windowEnd": "2026-12-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-11-30T16:51:02.149Z",
+  "generatedAt": "2026-12-01T00:51:01.864Z",
   "empty": false,
   "totals": {
-    "commits": 4,
+    "commits": 7,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "23418f70844f2230cec63be2824c726b2c0cfed8",
+          "message": "fix(selection-reader): restore native quote action and move card to overlay",
+          "ts": "2026-11-30T10:08:13Z"
+        },
+        {
+          "sha": "4f12bb20d974b0f469ffc9fd1cc9eda365898058",
+          "message": "fix(selection-reader): shadow quote occupant at a distinct priority",
+          "ts": "2026-11-30T03:13:47Z"
+        },
+        {
+          "sha": "7e0e9fe57ace825fb6e1323121ff2b754159aaa7",
+          "message": "fix(selection-reader): show translate beside quote in the selection bar",
+          "ts": "2026-11-30T03:09:27Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
       "count": 2,
@@ -209,24 +233,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "4 own commits plus 24 automated commits across three repositories",
-      "summary": "**4 own commits** were made, plus 24 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/opencode-agent-sandbox`, two documentation commits added knowledge on the first spoken film dispute and early Mickey Mouse projection, color, and celluloid production. In `sogeisetsu/subagent-preset-select`, two commits removed angle-bracket placeholders that the npm page strips from the README and closed the `v1.5.0` acceptance run. The `v1.5.0` release added profile-based assignable preset pools through `<profile>/lead-presets.json`, with validation, deduplication, ordered IDs, and silent fallback to `worker`, `reader`, and `cordis`. It also added preset IDs to the subagent catalog popup, while the session header preset label remains unchanged and the DSH engine requirement stays `>=0.2.2-rc.5 <0.3.0`. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "7 own commits plus 24 automated commits across four repositories",
+      "summary": "**7 own commits** were made across three repositories, plus 24 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, three fixes restored the native quote action, moved the card to an overlay, shadowed the quote occupant at a distinct priority, and placed translate beside quote in the selection bar. In `sogeisetsu/opencode-agent-sandbox`, two documentation commits added knowledge on unverified network-review items and the first sound film dispute, plus early Mickey Mouse projection, color, and cel animation processes. In `sogeisetsu/subagent-preset-select`, two commits removed angle-bracket placeholders that the npm page strips and closed the `1.5.0` acceptance run. The `v1.5.0` release of `sogeisetsu/subagent-preset-select` added profile-based assignable preset pools through `<profile>/lead-presets.json` and preset names in the subagent catalog popup. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "The `lead` preset's `subagent` tool can now read a string array from `<profile>/lead-presets.json` to replace the default assignable pool of `worker`, `reader`, and `cordis`. IDs are filtered against `^[a-z0-9-]+$`, deduplicated, and kept in order, while missing or invalid files silently fall back to the three defaults. The subagent catalog popup now lists each direct child's preset ID from `agentPreset`, though the session header label remains unchanged and inline preset display still requires an upstream change. The package includes the `preset-label`, `lead`, `worker`, and `reader` units, requires DSH `>=0.2.2-rc.5 <0.3.0`, and ships `SHA256SUMS.txt` for checksum verification."
+          "summary": "The `lead` preset's `subagent` tool can now use a string array in `<profile>/lead-presets.json` to replace the default `worker`, `reader`, and `cordis` pool; invalid ids are filtered, duplicates removed, and invalid or missing configuration falls back to the defaults. The subagent catalog popup now lists each direct child's session name and preset id from `agentPreset`, while the session header preset label remains unchanged. The package also includes the `preset-label`, `lead`, `worker`, and `reader` units, bilingual documentation, locale files, icons, and `SHA256SUMS.txt`, and requires DSH `>=0.2.2-rc.5 <0.3.0`."
         }
       ]
     },
     "zh": {
-      "headline": "4 次本人提交，另有 24 次自动提交，分布在三个仓库",
-      "summary": "当天完成 **4 次本人提交**，另有 24 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/opencode-agent-sandbox`，两次文档提交分别收录了首部有声片之争，以及早期米老鼠的放映、色彩与赛璐珞工艺。在 `sogeisetsu/subagent-preset-select`，两次提交移除了 npm 页面会过滤掉的 README 尖括号占位符，并完成了 `v1.5.0` 验收。`v1.5.0` 版本通过 `<profile>/lead-presets.json` 支持在 profile 中配置可指派预设池，并加入 ID 校验、去重、保序以及回退到 `worker`、`reader` 和 `cordis` 的机制。该版本还在子智能体目录弹窗中显示各子智能体的预设 ID，会话头预设名保持不变，DSH 引擎要求仍为 `>=0.2.2-rc.5 <0.3.0`。当天没有拉取请求、issue、评审或讨论记录。",
+      "headline": "7 次本人提交，另有 24 次自动提交，分布在四个仓库",
+      "summary": "当天在三个仓库完成 **7 次本人提交**，另有 24 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins`，三次修复恢复了原生引用操作、将卡片移至浮层、以独立优先级处理引用占位，并在选择栏中把翻译放到引用旁。在 `sogeisetsu/opencode-agent-sandbox`，两次文档提交收录了网络复核未核实项与首部有声片之争，以及早期米老鼠的放映、色彩和赛璐珞工艺。在 `sogeisetsu/subagent-preset-select`，两次提交删除了 npm 页面会过滤的尖括号占位符，并完成了 `1.5.0` 验收。`sogeisetsu/subagent-preset-select` 的 `v1.5.0` 版本新增通过 `<profile>/lead-presets.json` 配置可指派预设池，并在子智能体目录弹窗中显示各子智能体的预设。当天没有拉取请求、issue、评审或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.5.0",
-          "summary": "`lead` 预设的 `subagent` 工具现在可读取 `<profile>/lead-presets.json` 中的字符串数组，以替换默认的 `worker`、`reader` 和 `cordis` 可指派池。ID 会按 `^[a-z0-9-]+$` 过滤、去重并保序，文件缺失或无效时静默回退到默认三项。子智能体目录弹窗现在会依据 `agentPreset` 列出每个直接子智能体的预设 ID，但会话头标签保持不变，行内显示预设仍需上游改动。安装包包含 `preset-label`、`lead`、`worker` 和 `reader` 单元，要求 DSH `>=0.2.2-rc.5 <0.3.0`，并附带 `SHA256SUMS.txt` 供校验。"
+          "summary": "`lead` 预设的 `subagent` 工具现可读取 `<profile>/lead-presets.json` 中的字符串数组，以替换默认的 `worker`、`reader` 和 `cordis` 预设池；非法 id 会被过滤并去重，文件缺失或配置无效时静默回退默认三项。子智能体目录弹窗底部会依据 `agentPreset` 列出每个直接子智能体的会话名与预设 id，会话头部的预设名保持不变。该包包含 `preset-label`、`lead`、`worker` 和 `reader` 单元、双语文档、语言文件、图标及 `SHA256SUMS.txt`，并要求 DSH `>=0.2.2-rc.5 <0.3.0`。"
         }
       ]
     }
@@ -234,5 +258,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "ba0b524d208e371220d6894ed646e495236bb4bff623849794b4756d3bedd1c6"
+  "dataHash": "526fe36b0272a9bb80e206a293410f5fd2038db2a81beb2d3f241040ad84e885"
 }
