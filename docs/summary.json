@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-11-02",
-  "windowEnd": "2026-12-01",
+  "windowStart": "2026-11-03",
+  "windowEnd": "2026-12-02",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-01T16:53:08.872Z",
+  "generatedAt": "2026-12-02T16:51:12.152Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 368,
+    "commits": 367,
     "prs": 1,
     "issues": 1,
     "reviews": 0
   },
-  "automatedCommits": 587,
+  "automatedCommits": 581,
   "sources": {
-    "2026-11-02": "daily",
     "2026-11-03": "daily",
     "2026-11-04": "daily",
     "2026-11-05": "daily",
@@ -45,11 +44,12 @@
     "2026-11-28": "daily",
     "2026-11-29": "daily",
     "2026-11-30": "daily",
-    "2026-12-01": "daily"
+    "2026-12-01": "daily",
+    "2026-12-02": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "f9ad6d226663b161732376705ce86394f07e13126118af0c15c8c760fe826236",
+  "dataHash": "d7105137db96a19a9cbabdc15176fd93fc8e36fb81a0894a7a90e1126e19e1ee",
   "repos": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
@@ -62,7 +62,7 @@
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 99,
+      "commits": 98,
       "automated": 0,
       "prs": 1,
       "issues": 0,
@@ -90,7 +90,7 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 24,
-      "automated": 587,
+      "automated": 581,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
