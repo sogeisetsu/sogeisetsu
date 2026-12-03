@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-11-03",
-  "windowEnd": "2026-12-02",
+  "windowStart": "2026-11-04",
+  "windowEnd": "2026-12-03",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-02T16:51:12.152Z",
+  "generatedAt": "2026-12-03T16:51:11.080Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 367,
+    "commits": 287,
     "prs": 1,
     "issues": 1,
     "reviews": 0
   },
-  "automatedCommits": 581,
+  "automatedCommits": 570,
   "sources": {
-    "2026-11-03": "daily",
     "2026-11-04": "daily",
     "2026-11-05": "daily",
     "2026-11-06": "daily",
@@ -45,11 +44,12 @@
     "2026-11-29": "daily",
     "2026-11-30": "daily",
     "2026-12-01": "daily",
-    "2026-12-02": "daily"
+    "2026-12-02": "daily",
+    "2026-12-03": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "d7105137db96a19a9cbabdc15176fd93fc8e36fb81a0894a7a90e1126e19e1ee",
+  "dataHash": "119891be58420f8dfe2a78451d26e226bad85b7a9cae291fde9646c4922ed2af",
   "repos": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
@@ -61,15 +61,6 @@
       "releases": 9
     },
     {
-      "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 98,
-      "automated": 0,
-      "prs": 1,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
       "commits": 77,
       "automated": 0,
@@ -79,27 +70,18 @@
       "releases": 1
     },
     {
-      "repo": "sogeisetsu/pixel-logo-toolkit",
-      "commits": 29,
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "commits": 77,
       "automated": 0,
-      "prs": 0,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 2
-    },
-    {
-      "repo": "sogeisetsu/sogeisetsu",
-      "commits": 24,
-      "automated": 581,
-      "prs": 0,
+      "prs": 1,
       "issues": 0,
       "reviews": 0,
       "releases": 0
     },
     {
-      "repo": "sogeisetsu/opencode-skill-management",
-      "commits": 16,
-      "automated": 0,
+      "repo": "sogeisetsu/sogeisetsu",
+      "commits": 14,
+      "automated": 570,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
@@ -115,13 +97,13 @@
       "releases": 0
     },
     {
-      "repo": "sogeisetsu/opencode-go-model-picker",
-      "commits": 6,
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "commits": 2,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 1
+      "releases": 0
     },
     {
       "repo": "microsoft/PowerToys",
