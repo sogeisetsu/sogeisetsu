@@ -3,31 +3,69 @@
   "windowStart": "2026-12-05T00:00:00+08:00",
   "windowEnd": "2026-12-06T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-05T10:50:27.469Z",
-  "empty": true,
+  "generatedAt": "2026-12-05T12:51:08.850Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 4,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "adfdba74d7f3aaf7e0548b2870cece7b5cfa5db5",
+          "message": "docs(versioning): define the release number rules",
+          "ts": "2026-12-05T12:35:02Z"
+        },
+        {
+          "sha": "79a7971f0acdc1ec1a281778be88cef8ae195661",
+          "message": "chore(release): v1.6.0",
+          "ts": "2026-12-05T12:19:10Z"
+        },
+        {
+          "sha": "a781e58e631f1312d04ff4c37a1878d6f7613e1e",
+          "message": "docs(readme): state the open-ended DSH range",
+          "ts": "2026-12-05T12:17:16Z"
+        },
+        {
+          "sha": "3572212ed44690df67cd8b5982fbc6ddc2f7c800",
+          "message": "feat(engines): drop the DSH upper bound",
+          "ts": "2026-12-05T12:17:11Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 12,
+      "automated": 13,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 12,
+  "automatedCommits": 13,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.6.0",
+      "name": "v1.6.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.6.0",
+      "publishedAt": "2026-12-05T12:24:46Z",
+      "notes": "# v1.6.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **放开 DSH 版本上限**：`engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围从 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`。DSH 升级到 0.3 及以后，本插件不会再在安装/激活时被版本门直接拒绝。\n- **为什么去掉上限**：`engines.dsh` 是 DSH 的安装与激活硬门（peer 范围只是它缺失时的兜底），`<0.3.0` 不是「兼容性提示」而是「拒绝安装」。DSH 一发 0.3.0，所有已升级用户都会被挡在门外，哪怕插件本身还能用。\n- **代价（有意接受）**：不兼容的 DSH 不再在安装阶段被拦，改为在预设行挂载时报错。这个 bundle 全部是 insert-only 的声明式补丁，契约变了会在加载时当场失败，不会静默半可用。\n- **其余没有变化**：`lead` / `worker` / `reader` 三个预设、`preset-label` 浏览器产物、`lead-presets.json` 池格式、补丁行与插件导出都与 1.5.3 完全一致。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.6.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets + persona\n│ ├── icon.svg # 该行在 Plugins 页的图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # 子智能体目录底部的预设标签（浏览器产物）\n ├── index.js # 包根行的宿主半边\n ├── client.js # 浏览器产物：按预设分组的底部列表\n └── cordis.patch.yml # 包根行声明（name 等于包名）\n```\n\n共 25 个文件，与 1.5.3 相同；只有 `package.json` 的版本号与两处版本范围变了。\n\n### 升级注意\n\n- 直接升级即可，无需额外操作：跑在 0.2.2-rc.5 上的行为与 1.5.3 完全一致。\n- 升级后如果你在某个新 DSH 上遇到预设加载失败，那是预期中的「提前失败」——请附上 DSH 版本报 issue，而不是等到插件在运行中静默出错。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`（不写版本即安装最新版）。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**；\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select`（需要固定版本时加 `@1.6.0`）\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.6.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select`（需要固定 tag 时加 `#v1.6.0`）\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本，**没有上限**（`engines.dsh`: `>=0.2.2-rc.5`；已在 0.2.2-rc.5 Desktop 验证）。\n\n### 回滚\n\n- **Settings → Agent preset** 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Drops the DSH upper bound**: `engines.dsh` and the `@deepseek-ai/dsh-agent-preset` peer range change from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`. On DSH 0.3.0 and later the bundle is no longer refused by the version gate at install or activation time.\n- **Why the ceiling is gone**: `engines.dsh` is DSH's hard install/activation gate (the peer range is only the fallback), so `<0.3.0` is not a compatibility hint — it is a refusal. The day DSH ships 0.3.0, every upgraded user is locked out even if the bundle still works.\n- **Accepted trade-off**: an incompatible DSH is no longer rejected at install time; it fails when the preset rows mount instead. Everything this bundle ships is insert-only declarative config, so a changed contract throws while loading rather than half-working silently.\n- **Nothing else changed**: the `lead` / `worker` / `reader` presets, the `preset-label` browser artifact, the `lead-presets.json` pool format, the patch rows, and the plugin exports are identical to 1.5.3.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.6.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + allowedAgentPresets + persona\n│ ├── icon.svg # this row's icon on the Plugins page\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n└── preset-label/ # preset label under the subagent catalog (browser artifact)\n ├── index.js # host half of the package-root row\n ├── client.js # browser artifact: the per-preset footer list\n └── cordis.patch.yml # package-root row declaration (name equals package name)\n```\n\n25 files, the same set as 1.5.3; only the version and the two version ranges in `package.json` differ.\n\n### Upgrade notes\n\n- Upgrade in place, no extra steps: on 0.2.2-rc.5 the behavior is identical to 1.5.3.\n- If a preset fails to load on some newer DSH after upgrading, that is the intended early\n failure — report an issue with the DSH version instead of waiting for silent misbehavior.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins** in the sidebar.\n2. Click **Add plugin** and paste the npm package name `dsh-subagent-preset-select` or the GitHub repository address `https://github.com/sogeisetsu/subagent-preset-select` (no version means the latest release).\n3. Confirm, and wait until the plugin appears in the list and is enabled.\n4. Open **Settings → Agent preset** (a top-level Settings entry) and choose **Lead**;\n5. Start a **new** conversation — presets bind at session start, so an open one keeps its preset.\n\nOther paths (all install the same lean package):\n\n- npm CLI: `dsh plugin --profile desktop add dsh-subagent-preset-select` (add `@1.6.0` to pin)…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -160,9 +198,32 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "4 own commits plus 13 automated commits",
+      "summary": "**4 own commits** were made in `sogeisetsu/subagent-preset-select`, alongside 13 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The own commits defined release number rules, prepared the `v1.6.0` release, documented the open-ended DSH range in the README, and removed the DSH upper bound from the engines configuration. The `v1.6.0` release changed `engines.dsh` and the `@deepseek-ai/dsh-agent-preset` peer range from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`, so DSH 0.3.0 and later are no longer refused at install or activation time. As an accepted trade-off, an incompatible DSH now fails when the preset rows mount instead of being rejected during installation. The `lead`, `worker`, and `reader` presets, the `preset-label` browser artifact, the `lead-presets.json` pool format, patch rows, and plugin exports remain identical to 1.5.3, and the package still contains 25 files.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.6.0",
+          "summary": "The `engines.dsh` and `@deepseek-ai/dsh-agent-preset` peer ranges changed from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`, removing the install and activation version gate for DSH 0.3.0 and later. Incompatible DSH versions are now expected to fail when the preset rows mount rather than being blocked at installation. The `lead`, `worker`, and `reader` presets, the `preset-label` browser artifact, the `lead-presets.json` pool format, patch rows, and plugin exports are unchanged from 1.5.3, with 25 files in the package."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "4 次本人提交，另有 13 次自动提交",
+      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **4 次本人提交**，另有 13 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。本人提交定义了版本号规则、准备 `v1.6.0` 发布、在 README 中说明不设上限的 DSH 版本范围，并移除了 engines 配置中的 DSH 版本上限。`v1.6.0` 将 `engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围从 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`，DSH 0.3.0 及以后版本不再在安装或激活时被版本门拒绝。作为有意接受的代价，不兼容的 DSH 改为在预设行挂载时失败，而不是在安装阶段被拦截。`lead`、`worker`、`reader` 三个预设、`preset-label` 浏览器产物、`lead-presets.json` 池格式、补丁行与插件导出均与 1.5.3 保持一致，安装包仍包含 25 个文件。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.6.0",
+          "summary": "`engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围从 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`，移除了对 DSH 0.3.0 及以后版本的安装与激活限制。不兼容的 DSH 版本改为在预设行挂载时失败，而不是在安装时被拒绝。`lead`、`worker`、`reader` 三个预设、`preset-label` 浏览器产物、`lead-presets.json` 池格式、补丁行与插件导出均与 1.5.3 相同，安装包包含 25 个文件。"
+        }
+      ]
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "a819ecad9a70d8d88b97ffa70563371056eda5d90aab6eec2f380c70862ecd0c"
+  "dataHash": "f9f4e12def5af28d11a5751439d782fa7e1c8c203aa4677e3110718470189031"
 }
