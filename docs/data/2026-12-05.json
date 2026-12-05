@@ -3,10 +3,10 @@
   "windowStart": "2026-12-05T00:00:00+08:00",
   "windowEnd": "2026-12-06T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-05T12:51:08.850Z",
+  "generatedAt": "2026-12-05T14:51:06.406Z",
   "empty": false,
   "totals": {
-    "commits": 4,
+    "commits": 5,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,14 @@
   "commits": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "count": 4,
+      "count": 5,
       "own": true,
       "messages": [
+        {
+          "sha": "d2c86d41f9376ebc803478fcd51b3312bec4734e",
+          "message": "feat(pool): seed lead-presets.json and release 1.7.0",
+          "ts": "2026-12-05T12:52:04Z"
+        },
         {
           "sha": "adfdba74d7f3aaf7e0548b2870cece7b5cfa5db5",
           "message": "docs(versioning): define the release number rules",
@@ -46,17 +51,25 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 13,
+      "automated": 15,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 13,
+  "automatedCommits": 15,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
   "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.7.0",
+      "name": "v1.7.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.7.0",
+      "publishedAt": "2026-12-05T12:52:34Z",
+      "notes": "# v1.7.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **装完就有 `lead-presets.json`**：新增 Host-only 的 `pool` 单元，首次挂载时在 profile 目录写出 `lead-presets.json`，种子内容带 `note`（`worker` / `reader` / `cordis` 各自能做什么），所以不用先手写文件，AI 也能立刻知道该怎么派子智能体。\n- **升级只在「你没改过」时动它**：bundle 在 profile 目录写一个隐藏的校验文件 `.dsh-subagent-preset-select.pool-state.json`，记录种子内容的哈希。文件仍与哈希一致时，升级会把默认池更新成新版（旧文件先留作 `lead-presets.json.bak`）；你一旦改过它，以后升级永不覆盖。删掉池文件和校验文件即可重新播种。\n- 种子内容、写入与升级逻辑都不写死预设名以外的信息：池子换成什么，`lead` 的枚举与 persona 提示就跟着变（1.5.3 的行为不变）。\n- 发布门更严：新增 `scripts/validate-pool-seed.cjs`（`npm run validate:pool-seed`，随 `npm run validate` 运行），用临时目录钉住 9 个分支：缺失→创建、未改→保留、未改+新模板→更新并写 `.bak`、改过→逐字节保留、校验文件缺失/损坏→视为用户所有、仅版本变化→刷新校验版本、`file:` URL 解析、`apply()` 落盘。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.7.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets + persona\n│ ├── icon.svg # 该行在 Plugins 页的图标\n│ └── locale/{en,zh}.json # 该行在 Plugins 页的标题/简介\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # 子智能体目录底部的预设标签（浏览器产物）\n│ ├── index.js # 包根行的宿主半边\n│ ├── client.js # 浏览器产物：按预设分组的底部列表\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件播种单元（Host-only）\n ├── index.js # 播种 / 升级判断，导出纯函数供测试\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 这是一次 MINOR 升级：不需要改任何现有配置，已有的 `lead-presets.json` 原样保留。\n- 插件装好后的**第一次挂载**会创建 `lead-presets.json` 与 `.dsh-subagent-preset-select.pool-state.json`；重载 bundle（插件页关一次再打开）或重启 DSH 即可看到文件。之后想改池子，直接编辑该 JSON，再重载一次、新开会话。\n- 想回到默认池：删除 `lead-presets.json` 和那个校验文件，然后重载 bundle。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`（不写版本即安装最新版）。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**；\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select`（需要固定版本时加 `@<version>`）\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.7.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select`（需要固定 tag 时加 `#v1.7.0`）\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- **Settings → Agent preset** 把新会话默认切回 `Standard`；或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json`（用户状态不归插件清理）；需要的话手动删除它和 `.dsh-subagent-preset-select.pool-state.json`。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **`lead-presets.json` exists right after install**: a new Host-only `pool` unit writes it into the profile directory on the first mount, with a `note` per default preset (`worker` / `reader` / `cordis`), so users do not have to create the file by hand and the Lead agent can route on the shipped hints immediately.\n- **Upgrades touch it only while you have not**: a hidden `.dsh-subagent-preset-select.pool-state.json` records the hash of the seeded content. While the file still matches, an upgrade refreshes the default pool (keeping the old file as `lead-presets.json.bak`); once you edit it, upgrades never overwrite it. Delete the pool file and the sidecar to get a fresh seed.\n- Seeding does not hard-code anything beyond the ids: whatever pool the file describes, the `agent_preset` enum and the Lead persona lines follow (the 1.5.3 behavior is unchanged).\n- A stronger gate: `scripts/validate-pool-seed.cjs` (`npm run validate:pool-seed`, part of `npm run validate`) pins 9 cases in temp dirs — missing → created, current → kept, untouched + new template → updated with `.bak`, edited → kept byte-for-byte, missing/corrupt sidecar → treated as user-owned, version-only change → sidecar refreshed, `file:` URL resolution, and `apply()` writing the file.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.7.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: root-agent preset exposing agent_preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + allowedAgentPresets + persona\n│ ├── icon.svg # row icon on the Plugins page\n│ └── locale/{en,zh}.json # row title/description on the Plugins page\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # preset labels under the subagent catalog (browser artifact)\n│ ├── index.js # host half of the package-root row\n│ ├── client.js # browser artifact: footer grouped by preset\n│ └── cordis.patch.yml # package-root row declaration (name equals package name)\n└── pool/ # the pool seeding unit (Host-only)\n ├── index.js # seeding / upgrade decision, exported for the test\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### Upgrade notes\n\n- This is a MINOR upgrade: no existing configuration has to change, and an existing `lead-presets.json` is kept as is.…"
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "tag": "v1.6.0",
@@ -200,24 +213,34 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "4 own commits plus 13 automated commits",
-      "summary": "**4 own commits** were made in `sogeisetsu/subagent-preset-select`, alongside 13 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The own commits defined release number rules, prepared the `v1.6.0` release, documented the open-ended DSH range in the README, and removed the DSH upper bound from the engines configuration. The `v1.6.0` release changed `engines.dsh` and the `@deepseek-ai/dsh-agent-preset` peer range from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`, so DSH 0.3.0 and later are no longer refused at install or activation time. As an accepted trade-off, an incompatible DSH now fails when the preset rows mount instead of being rejected during installation. The `lead`, `worker`, and `reader` presets, the `preset-label` browser artifact, the `lead-presets.json` pool format, patch rows, and plugin exports remain identical to 1.5.3, and the package still contains 25 files.",
+      "headline": "5 own commits plus 15 automated commits; two releases published",
+      "summary": "**5 own commits** were made in `sogeisetsu/subagent-preset-select`, alongside 15 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The own commits seeded `lead-presets.json` for release `v1.7.0`, documented release number rules, cut `v1.6.0`, stated the open-ended DSH range in the README, and removed the DSH upper bound. `v1.6.0` was published first, changing `engines.dsh` and the `@deepseek-ai/dsh-agent-preset` peer range from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`, so incompatible DSH versions now fail when preset rows mount instead of at install time. `v1.7.0` followed, adding a Host-only `pool` unit that writes `lead-presets.json` and a `.dsh-subagent-preset-select.pool-state.json` hash sidecar on first mount, updating the seed only when unmodified and keeping `lead-presets.json.bak`, and adding `scripts/validate-pool-seed.cjs` with `npm run validate:pool-seed`. The day recorded **0 pull requests, 0 issues, and 0 reviews**, with no discussions or state changes.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.6.0",
-          "summary": "The `engines.dsh` and `@deepseek-ai/dsh-agent-preset` peer ranges changed from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`, removing the install and activation version gate for DSH 0.3.0 and later. Incompatible DSH versions are now expected to fail when the preset rows mount rather than being blocked at installation. The `lead`, `worker`, and `reader` presets, the `preset-label` browser artifact, the `lead-presets.json` pool format, patch rows, and plugin exports are unchanged from 1.5.3, with 25 files in the package."
+          "summary": "The `engines.dsh` and `@deepseek-ai/dsh-agent-preset` peer ranges changed from `>=0.2.2-rc.5 <0.3.0` to `>=0.2.2-rc.5`, removing the DSH upper bound so the bundle is no longer refused at install or activation on DSH 0.3.0 and later. Incompatible DSH versions now fail when the preset rows mount instead of being blocked during installation. The `lead`, `worker`, and `reader` presets, the `preset-label` browser artifact, the `lead-presets.json` pool format, patch rows, and plugin exports remain identical to 1.5.3."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.7.0",
+          "summary": "A new Host-only `pool` unit writes `lead-presets.json` into the profile directory on first mount, with `note` hints for the default `worker`, `reader`, and `cordis` presets, and the `agent_preset` enum and Lead persona follow whatever pool the file describes. A hidden `.dsh-subagent-preset-select.pool-state.json` records the seed hash so upgrades refresh an unmodified pool and keep `lead-presets.json.bak`, while user-edited files are never overwritten; deleting both files restores a fresh seed. The release also adds `scripts/validate-pool-seed.cjs`, runnable via `npm run validate:pool-seed` and included in `npm run validate`, covering nine branches including creation, update with backup, byte-for-byte preservation of edited files, missing or corrupt sidecars, `file:` URL parsing, and `apply()` persistence."
         }
       ]
     },
     "zh": {
-      "headline": "4 次本人提交，另有 13 次自动提交",
-      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **4 次本人提交**，另有 13 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。本人提交定义了版本号规则、准备 `v1.6.0` 发布、在 README 中说明不设上限的 DSH 版本范围，并移除了 engines 配置中的 DSH 版本上限。`v1.6.0` 将 `engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围从 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`，DSH 0.3.0 及以后版本不再在安装或激活时被版本门拒绝。作为有意接受的代价，不兼容的 DSH 改为在预设行挂载时失败，而不是在安装阶段被拦截。`lead`、`worker`、`reader` 三个预设、`preset-label` 浏览器产物、`lead-presets.json` 池格式、补丁行与插件导出均与 1.5.3 保持一致，安装包仍包含 25 个文件。",
+      "headline": "5 次本人提交，另有 15 次自动提交；发布两个版本",
+      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **5 次本人提交**，另有 `sogeisetsu/sogeisetsu` 中由 `github-actions[bot]` 产生的 15 次自动提交。本人提交为 `v1.7.0` 播种 `lead-presets.json`、记录版本号规则、发布 `v1.6.0`、在 README 中说明无上限的 DSH 范围，并移除 DSH 版本上限。先发布的 `v1.6.0` 将 `engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围由 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`，不兼容的 DSH 版本改为在预设行挂载时报错，而非在安装阶段被拒绝。随后发布的 `v1.7.0` 新增 Host-only 的 `pool` 单元，首次挂载时写入 `lead-presets.json` 与 `.dsh-subagent-preset-select.pool-state.json` 哈希校验文件，仅在未修改时更新种子并保留 `lead-presets.json.bak`，同时新增 `scripts/validate-pool-seed.cjs` 与 `npm run validate:pool-seed`。当天 **0 个 pull request、0 个 issue、0 个 review**，也没有讨论或状态变更。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.6.0",
-          "summary": "`engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围从 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`，移除了对 DSH 0.3.0 及以后版本的安装与激活限制。不兼容的 DSH 版本改为在预设行挂载时失败，而不是在安装时被拒绝。`lead`、`worker`、`reader` 三个预设、`preset-label` 浏览器产物、`lead-presets.json` 池格式、补丁行与插件导出均与 1.5.3 相同，安装包包含 25 个文件。"
+          "summary": "`engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` 的 peer 范围由 `>=0.2.2-rc.5 <0.3.0` 改为 `>=0.2.2-rc.5`，移除 DSH 版本上限，使 bundle 在 DSH 0.3.0 及之后不再于安装或激活阶段被版本门拒绝。不兼容的 DSH 版本改为在预设行挂载时失败，而不是在安装时被拦截。`lead`、`worker`、`reader` 三个预设、`preset-label` 浏览器产物、`lead-presets.json` 池格式、补丁行与插件导出均与 1.5.3 保持一致。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.7.0",
+          "summary": "新增 Host-only 的 `pool` 单元，首次挂载时向 profile 目录写入 `lead-presets.json`，为默认的 `worker`、`reader`、`cordis` 预设附带 `note` 说明，`agent_preset` 枚举与 Lead persona 随文件描述的池内容变化。隐藏文件 `.dsh-subagent-preset-select.pool-state.json` 记录种子哈希，升级时仅刷新未修改的池并保留 `lead-presets.json.bak`，用户编辑过的文件永不被覆盖，删除两者即可重新播种。该版本还新增 `scripts/validate-pool-seed.cjs`，通过 `npm run validate:pool-seed` 运行并纳入 `npm run validate`，覆盖缺失创建、未改保留、更新并备份、逐字节保留编辑内容、校验文件缺失或损坏、`file:` URL 解析与 `apply()` 落盘等 9 个分支。"
         }
       ]
     }
@@ -225,5 +248,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "f9f4e12def5af28d11a5751439d782fa7e1c8c203aa4677e3110718470189031"
+  "dataHash": "984c19af27b24e6524035a3c0abb75d98eb335e3a2ae582f19bb0c0dc897e0c1"
 }
