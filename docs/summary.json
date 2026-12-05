@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-11-05",
-  "windowEnd": "2026-12-04",
+  "windowStart": "2026-11-06",
+  "windowEnd": "2026-12-05",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-04T16:51:12.946Z",
+  "generatedAt": "2026-12-05T16:51:39.408Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 287,
+    "commits": 270,
     "prs": 1,
     "issues": 1,
     "reviews": 0
   },
-  "automatedCommits": 561,
+  "automatedCommits": 551,
   "sources": {
-    "2026-11-05": "daily",
     "2026-11-06": "daily",
     "2026-11-07": "daily",
     "2026-11-08": "daily",
@@ -45,20 +44,21 @@
     "2026-12-01": "daily",
     "2026-12-02": "daily",
     "2026-12-03": "daily",
-    "2026-12-04": "daily"
+    "2026-12-04": "daily",
+    "2026-12-05": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "79b3df217a6cbbb2a87a4af3fc6598f9b9467e20833b6f11890a0f5680fea960",
+  "dataHash": "9f1384c8c47fffa1ba8626917b21f0ce4a055f647b0651e067a9c6a898080044",
   "repos": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "commits": 105,
+      "commits": 110,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 9
+      "releases": 11
     },
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
@@ -71,7 +71,7 @@
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 77,
+      "commits": 57,
       "automated": 0,
       "prs": 1,
       "issues": 0,
@@ -81,7 +81,7 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 14,
-      "automated": 561,
+      "automated": 551,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
@@ -90,15 +90,6 @@
     {
       "repo": "sogeisetsu/dsh-ecosystem-report",
       "commits": 11,
-      "automated": 0,
-      "prs": 0,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
-      "repo": "sogeisetsu/pixel-logo-toolkit",
-      "commits": 2,
       "automated": 0,
       "prs": 0,
       "issues": 0,
