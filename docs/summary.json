@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-11-08",
-  "windowEnd": "2026-12-07",
+  "windowStart": "2026-11-09",
+  "windowEnd": "2026-12-08",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-07T16:51:06.810Z",
+  "generatedAt": "2026-12-08T16:51:09.130Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 270,
+    "commits": 255,
     "prs": 1,
-    "issues": 1,
+    "issues": 0,
     "reviews": 0
   },
-  "automatedCommits": 550,
+  "automatedCommits": 543,
   "sources": {
-    "2026-11-08": "daily",
     "2026-11-09": "daily",
     "2026-11-10": "daily",
     "2026-11-11": "daily",
@@ -45,11 +44,12 @@
     "2026-12-04": "daily",
     "2026-12-05": "daily",
     "2026-12-06": "daily",
-    "2026-12-07": "daily"
+    "2026-12-07": "daily",
+    "2026-12-08": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "1cd9f426a4ede59dd0cab2f9538f44415ec7cf10b3fa476ae94f0a882bede845",
+  "dataHash": "f7e99b1f4ffbd3fe4bd2bbcd2b3fc11173418af9db9b0876df41ba591eab989c",
   "repos": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
@@ -71,7 +71,7 @@
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 57,
+      "commits": 53,
       "automated": 0,
       "prs": 1,
       "issues": 0,
@@ -81,27 +81,9 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 14,
-      "automated": 550,
+      "automated": 543,
       "prs": 0,
       "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
-      "repo": "sogeisetsu/dsh-ecosystem-report",
-      "commits": 11,
-      "automated": 0,
-      "prs": 0,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
-      "repo": "microsoft/PowerToys",
-      "commits": 0,
-      "automated": 0,
-      "prs": 0,
-      "issues": 1,
       "reviews": 0,
       "releases": 0
     },
