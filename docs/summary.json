@@ -1,9 +1,9 @@
 {
-  "windowStart": "2026-11-10",
-  "windowEnd": "2026-12-09",
+  "windowStart": "2026-11-11",
+  "windowEnd": "2026-12-10",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-09T16:51:05.255Z",
+  "generatedAt": "2026-12-10T16:51:06.528Z",
   "missing": {
     "days": 0,
     "dates": []
@@ -14,9 +14,8 @@
     "issues": 0,
     "reviews": 0
   },
-  "automatedCommits": 535,
+  "automatedCommits": 533,
   "sources": {
-    "2026-11-10": "daily",
     "2026-11-11": "daily",
     "2026-11-12": "daily",
     "2026-11-13": "daily",
@@ -45,11 +44,12 @@
     "2026-12-06": "daily",
     "2026-12-07": "daily",
     "2026-12-08": "daily",
-    "2026-12-09": "daily"
+    "2026-12-09": "daily",
+    "2026-12-10": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "111bc6811158f1b7538494d343d7412409eb091b721dd0525a7ea9517b520f29",
+  "dataHash": "39f57120abd3b26ad8a65175c2cce46af1258fad4017602dda57b20e72d6e24c",
   "repos": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
@@ -81,7 +81,7 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 14,
-      "automated": 535,
+      "automated": 533,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
