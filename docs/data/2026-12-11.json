@@ -3,31 +3,74 @@
   "windowStart": "2026-12-11T00:00:00+08:00",
   "windowEnd": "2026-12-12T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-11T14:51:09.429Z",
-  "empty": true,
+  "generatedAt": "2026-12-11T16:51:03.582Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 5,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 5,
+      "own": true,
+      "messages": [
+        {
+          "sha": "0ebb6bbf1e0b341fbe61764e0ac1e01c6a80c6be",
+          "message": "docs: fix stale claims found in the documentation audit",
+          "ts": "2026-12-11T15:32:37Z"
+        },
+        {
+          "sha": "8485243008932e01925f6c8433975bb097af3712",
+          "message": "docs: refresh the release template, acceptance runbook, and verification for 1.6-1.8",
+          "ts": "2026-12-11T15:25:31Z"
+        },
+        {
+          "sha": "396da90934708598e16a6760f59e3c45c76c1ccd",
+          "message": "fix(docs): repair the changelog structure and add a structure check",
+          "ts": "2026-12-11T15:18:06Z"
+        },
+        {
+          "sha": "e046d2086319caad86873857d8da0ca7e702611f",
+          "message": "fix(pool): separate the reload hint from the set summary with a blank line",
+          "ts": "2026-12-11T15:11:19Z"
+        },
+        {
+          "sha": "3230f3e64fdd9e278d967d0924bc12934ab7d782",
+          "message": "feat(pool): let the Lead agent edit the preset pool and release 1.8.0",
+          "ts": "2026-12-11T14:54:17Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 13,
+      "automated": 15,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 13,
+  "automatedCommits": 15,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.8.0",
+      "name": "v1.8.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.8.0",
+      "publishedAt": "2026-12-11T14:54:54Z",
+      "notes": "# v1.8.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **Agent 现在能替你改子智能体池**：Lead 预设新增 `preset_pool` 工具，你可以直接说「把 my-reviewer 加进池子」「只保留 worker 和 reader」「把 cordis 的 note 改掉」。工具支持 `list`（看当前池与来源）和 `set`（整份替换，未列出的 id 会被删除——**包含删除权限**）。\n- 工具在 Host 进程里读写 `<profile>/lead-presets.json`，只碰这一个文件：会话里的文件工具写不了 profile 目录，所以才需要它。写入会保留隐藏校验文件的旧值，于是文件变成「用户所有」，之后插件升级不会覆盖它。\n- 改完不会立刻生效：工具返回里会明确让 Agent 告诉你「重载 bundle（或重启 DSH）并新开会话」，不会假装已经生效。\n- 发布门更严：新增 `scripts/validate-pool-tool.cjs`（`npm run validate:pool-tool`，随 `npm run validate` 运行），覆盖注册形态、`list` 的三种来源、`set` 的增删与归一化、5 种非法输入被拒且不改文件；工具的两个 schema 还用 DSH 真实的 `assertSupportedJsonSchema` 校验过。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.8.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + allowedAgentPresets + persona + 池工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # 子智能体目录底部的预设标签（浏览器产物）\n│ ├── index.js, client.js, cordis.patch.yml\n└── pool/ # 池文件单元：播种 + Agent 编辑工具\n ├── index.js # 首次挂载播种与升级判断\n ├── tool.js # `preset_pool` 工具（list / set）\n ├── format.js # 共享的 id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 这是一次 MINOR 升级：已有配置不需要改；已在 profile 里的 `lead-presets.json` 原样保留。\n- 升级后**重载 bundle（插件页关一次再打开）或重启 DSH**，然后**新开会话**（预设选 Lead），`preset_pool` 才会出现在 Agent 的工具里。\n- 想让 Agent 改池子，直接在会话里要求即可；它改完会提示你重载与新建会话。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 npm 包名 `dsh-subagent-preset-select` 或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装并启用。\n4. **设置 → Agent 预设** 选择 **Lead**，新建会话。\n\n其它方式：`dsh plugin --profile desktop add dsh-subagent-preset-select`（可加 `@<version>`）；或下载 `dsh-subagent-preset-select-1.8.0.tgz` 后用 `dsh plugin --profile <profile> add <文件>.tgz`；Git 地址可加 `#v1.8.0`。\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- **Settings → Agent preset** 切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json`（用户状态不归插件清理）。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **The agent can now edit your child-preset pool**: the Lead preset gains a `preset_pool` tool, so you can say \"add my-reviewer to the pool\", \"keep only worker and reader\", or \"change the note of cordis\". Actions are `list` (current pool and where it came from) and `set` (replace the whole pool; ids you omit are removed — **deletion is allowed**).\n- The tool reads and writes `<profile>/lead-presets.json` from the Host process and touches no other path: the session file tools cannot write the profile directory, which is why it exists. A write leaves the seed sidecar unchanged, so the file becomes user-owned and later upgrades never overwrite it.\n- Nothing takes effect immediately: the tool result tells the agent to have you reload the bundle (or restart DSH) and start a new conversation.\n- A stronger gate: `scripts/validate-pool-tool.cjs` (`npm run validate:pool-tool`, part of `npm run validate`) covers registration, the three `list` sources, `set` add/remove/normalization, and five rejected payloads that leave the file untouched; both tool schemas were checked against DSH's real `assertSupportedJsonSchema`.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.8.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # standard tool list + allowedAgentPresets + persona + pool tool row\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # preset labels under the subagent catalog (browser artifact)\n│ ├── index.js, client.js, cordis.patch.yml\n└── pool/ # pool unit: seeding + the agent editor\n ├── index.js # seeding and the upgrade decision\n ├── tool.js # the `preset_pool` tool (list / set)\n ├── format.js # shared id/note normalization rules\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### Upgrade notes\n\n- This is a MINOR upgrade: no configuration has to change, and an existing `lead-presets.json` is kept as is.\n- After upgrading, **reload the bundle (toggle it in Plugins) or restart DSH** and start a **new conversation** (with Lead) so `preset_pool` appears in the agent's toolset.\n- Ask the agent to change the pool directly; it will tell you to reload and start a new conversation after writing.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins**, click **Add plugin**, paste `dsh-subagent-preset-select` or the GitHub repository address.\n2. Confirm and enable it.\n3. Choose **Lead** in **Settings → Agent preset** and start a new conversation.\n\nOther paths: `dsh plugin --profile desktop add dsh-subagent-preset-select` (add `@<version>` to pin), the `dsh-subagent-preset-select-1.8.0.tgz` tarball, or the Git address with `#v1.8.0`.\n\n### Requirements\n\n- DSH `0.2.2-rc.5` or newer (`engines.dsh`: `>=0.2.2-rc.5`, no upper bound).…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -160,9 +203,32 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "5 own commits plus 15 automated commits and release v1.8.0",
+      "summary": "**5 own commits** were made in `sogeisetsu/subagent-preset-select`, alongside 15 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The documentation work corrected stale claims, refreshed the release template, acceptance runbook, and verification guidance for versions 1.6 through 1.8, and repaired the changelog structure with a structure check. The pool changes separated the reload hint from the set summary with a blank line and added Lead-agent editing of the preset pool. `v1.8.0` was published for `sogeisetsu/subagent-preset-select`, introducing the `preset_pool` tool with `list` and `set` actions, including whole-pool replacement and deletion of omitted IDs. The tool reads and writes only `<profile>/lead-presets.json` from the Host process, preserves the hidden seed sidecar so later upgrades do not overwrite user changes, and requires a bundle reload or DSH restart plus a new conversation to take effect. Release validation added `scripts/validate-pool-tool.cjs` and the `npm run validate:pool-tool` command, covering registration, three `list` sources, `set` add/remove/normalization, and five invalid payloads that leave the file unchanged; both tool schemas were checked with DSH's `assertSupportedJsonSchema`.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.8.0",
+          "summary": "The Lead preset gains a `preset_pool` tool with `list` and `set` actions, allowing the agent to inspect the child-preset pool or replace it entirely, including deleting omitted IDs. The tool operates on `<profile>/lead-presets.json` in the Host process, leaves the seed sidecar unchanged so upgrades do not overwrite user-owned state, and tells the user to reload the bundle or restart DSH and open a new conversation. A new `scripts/validate-pool-tool.cjs` check runs through `npm run validate:pool-tool` and covers registration, three `list` sources, `set` additions, removals and normalization, plus five invalid payloads that must not modify the file. The release requires DSH `0.2.2-rc.5` or newer, preserves existing `lead-presets.json` on upgrade, and includes `SHA256SUMS.txt` for verification."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "5 次本人提交，另有 15 次自动提交，并发布 v1.8.0",
+      "summary": "在 `sogeisetsu/subagent-preset-select` 完成 **5 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 15 次。文档工作修正了过期表述，更新了发布模板、验收运行手册以及 1.6 至 1.8 版本的验证说明，并修复 changelog 结构且加入结构检查。池相关改动用空行分隔重载提示与集合摘要，并让 Lead 智能体能够编辑预设池。`sogeisetsu/subagent-preset-select` 发布 `v1.8.0`，新增带 `list` 和 `set` 操作的 `preset_pool` 工具，支持整体替换池并删除未列出的 ID。该工具仅在 Host 进程中读写 `<profile>/lead-presets.json`，保留隐藏的种子旁文件，避免后续升级覆盖用户修改，并要求重载 bundle 或重启 DSH 后新开会话才会生效。发布校验新增 `scripts/validate-pool-tool.cjs` 和 `npm run validate:pool-tool` 命令，覆盖注册形态、三种 `list` 来源、`set` 的增删与归一化，以及五种不会改动文件的非法输入；两个工具 schema 均通过 DSH 的 `assertSupportedJsonSchema` 校验。该版本要求 DSH `0.2.2-rc.5` 或更高版本，升级时保留现有 `lead-presets.json`，并提供 `SHA256SUMS.txt` 用于校验和验证。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.8.0",
+          "summary": "Lead 预设新增 `preset_pool` 工具，提供 `list` 和 `set` 操作，允许智能体查看子智能体池或整体替换池内容，包括删除未列出的 ID。该工具在 Host 进程中操作 `<profile>/lead-presets.json`，保持种子旁文件不变，使升级不会覆盖用户自有状态，并提示用户重载 bundle 或重启 DSH 后新开会话。新增 `scripts/validate-pool-tool.cjs` 校验，通过 `npm run validate:pool-tool` 运行，覆盖注册形态、三种 `list` 来源、`set` 的添加、删除与归一化，以及五种必须不修改文件的非法输入。该版本要求 DSH `0.2.2-rc.5` 或更高版本，升级时保留现有 `lead-presets.json`，并附带 `SHA256SUMS.txt` 供验证。"
+        }
+      ]
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "9cb8949a695cf1159e5193a1aa921e5e760d094fda20df035978f4ddff92a369"
+  "dataHash": "49dcffed566def55cb4c4659e144b820a3eb4caf550378474b035e0873379f4b"
 }
