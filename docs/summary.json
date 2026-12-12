@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-11-12",
-  "windowEnd": "2026-12-11",
+  "windowStart": "2026-11-13",
+  "windowEnd": "2026-12-12",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-12T12:51:41.828Z",
+  "generatedAt": "2026-12-12T16:52:09.009Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 277,
+    "commits": 295,
     "prs": 1,
     "issues": 0,
     "reviews": 0
   },
-  "automatedCommits": 529,
+  "automatedCommits": 528,
   "sources": {
-    "2026-11-12": "daily",
     "2026-11-13": "daily",
     "2026-11-14": "daily",
     "2026-11-15": "daily",
@@ -45,33 +44,34 @@
     "2026-12-08": "daily",
     "2026-12-09": "daily",
     "2026-12-10": "daily",
-    "2026-12-11": "daily"
+    "2026-12-11": "daily",
+    "2026-12-12": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "3bfd89746ff74255c5825458b50432a52451e6036742349d05c75c57cc751b5a",
+  "dataHash": "48fddac00eab96ca0f49ed3569fb403b29f6546e50717d6fc3730b2dfde7fa53",
   "repos": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "commits": 115,
+      "commits": 122,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 12
+      "releases": 13
     },
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "commits": 94,
+      "commits": 107,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 1
+      "releases": 3
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 53,
+      "commits": 52,
       "automated": 0,
       "prs": 1,
       "issues": 0,
@@ -81,16 +81,7 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 14,
-      "automated": 529,
-      "prs": 0,
-      "issues": 0,
-      "reviews": 0,
-      "releases": 0
-    },
-    {
-      "repo": "sogeisetsu/myBlog",
-      "commits": 1,
-      "automated": 0,
+      "automated": 528,
       "prs": 0,
       "issues": 0,
       "reviews": 0,

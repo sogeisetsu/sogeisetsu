@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-13",
+  "windowStart": "2026-12-13T00:00:00+08:00",
+  "windowEnd": "2026-12-14T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-12-12T16:52:01.025Z",
+  "empty": false,
+  "totals": {
+    "commits": 5,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 5,
+      "own": true,
+      "messages": [
+        {
+          "sha": "dbb3bb5647c0e15f7e93810bfd1e4293aa2dea1d",
+          "message": "feat(model-favorites): use the link accent on group names, as decided",
+          "ts": "2026-12-12T16:47:18Z"
+        },
+        {
+          "sha": "7f61d224d63ea7549de59d0f0f8a692d87c68031",
+          "message": "fix(model-favorites): remove the plugin-invented CSS variable",
+          "ts": "2026-12-12T16:44:46Z"
+        },
+        {
+          "sha": "7dfd7b25f40014676b8b94848d609f967ccff872",
+          "message": "fix(model-favorites): drop the hardcoded blue on group names",
+          "ts": "2026-12-12T16:40:51Z"
+        },
+        {
+          "sha": "fbcf363f91d36ff7afdb30e074b678306bbe3968",
+          "message": "feat(model-favorites): tint group names with the accent ink",
+          "ts": "2026-12-12T16:36:34Z"
+        },
+        {
+          "sha": "45ad328dfe79579d58bdf3ef1b5e6a37f4801267",
+          "message": "fix(selection-reader): swallow the async rejection from reader.cancel()",
+          "ts": "2026-12-12T16:27:45Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "number": 8831,
+      "title": "[Bug] Opening a large Markdown file in sidebar preview appears to freeze the UI",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/8831",
+      "category": "General",
+      "comments": 2,
+      "action": "commented",
+      "ts": "2026-12-12T16:33:07.000Z",
+      "own": false
+    }
+  ],
+  "ai": {
+    "en": {
+      "headline": "5 commits in sogeisetsu/dsh-openchamber-plugins",
+      "summary": "**5 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`. The `model-favorites` work applied the link accent to group names, tinted them with the accent ink, removed the hardcoded blue, and deleted the plugin-invented CSS variable. A separate `selection-reader` fix now swallows the asynchronous rejection from `reader.cancel()`. The user also joined an existing discussion in `deepseek-ai/deepseek-harness`: “[Bug] Opening a large Markdown file in sidebar preview appears to freeze the UI” (#8831), which has 2 comments. No pull requests, issues, reviews, or releases were recorded.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "sogeisetsu/dsh-openchamber-plugins 提交 5 次",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 落地 **5 次本人提交**。`model-favorites` 相关改动让分组名称使用链接强调色，并以强调色墨水着色，移除了硬编码的蓝色和插件自行发明的 CSS 变量。另一项 `selection-reader` 修复吞掉了 `reader.cancel()` 产生的异步拒绝。用户还在 `deepseek-ai/deepseek-harness` 的现有讨论“[Bug] Opening a large Markdown file in sidebar preview appears to freeze the UI”（#8831）中参与回复，该讨论共有 2 条评论。当天没有记录拉取请求、issue、评审或发布。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
+  "aiFailure": null,
+  "dataHash": "41fb73ebe071a864902c505acbcffb477f2fb9377c0af10ce40d50c4acc1a420"
+}
