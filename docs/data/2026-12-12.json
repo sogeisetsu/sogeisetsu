@@ -3,7 +3,7 @@
   "windowStart": "2026-12-12T00:00:00+08:00",
   "windowEnd": "2026-12-13T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-12T14:51:14.599Z",
+  "generatedAt": "2026-12-12T14:53:18.696Z",
   "empty": false,
   "totals": {
     "commits": 20,
@@ -135,13 +135,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 15,
+      "automated": 16,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 15,
+  "automatedCommits": 16,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -328,50 +328,50 @@
   ],
   "ai": {
     "en": {
-      "headline": "20 own commits plus 15 automated, 3 releases, 2 discussions",
-      "summary": "**20 own commits** were recorded across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **15 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work unified the info control across bundles, added a canonical help marker, explained collapsed-message line counts with an info bubble, kept model-favorites status panes above the footer, and updated documentation for the `0.2.2-rc.5` re-check and packed installation. In `sogeisetsu/subagent-preset-select`, changes tightened agent instructions for edit anchors and the git tool batch allowlist, recorded the DSH install as an `asar` archive, documented two Ideas submissions, marked older verification sections as historical, and prepared `v1.8.1`. Three releases were published: `v0.6.0` and `v0.6.1` for `sogeisetsu/dsh-openchamber-plugins`, and `v1.8.1` for `sogeisetsu/subagent-preset-select`. The user also started two Ideas discussions in `deepseek-ai/deepseek-harness`: #15411 about showing each child's Agent preset in the subagent catalog popup, and #15412 about exposing each assignable preset's description in the `agent_preset` schema. No pull requests, issues, or reviews were recorded.",
+      "headline": "20 own commits plus 16 automated commits by github-actions[bot]",
+      "summary": "Across three repositories the day produced **20** own commits and 16 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` 13 commits updated UI consistency — a canonical info control for every plugin bundle, an information glyph in the host's help ring, matching the host's own help marker, and an info bubble explaining the line count for `collapse-long-user-messages` — plus docs recording the `rc.5` re-check and correcting `selection-reader` model-resolution wording. In `sogeisetsu/subagent-preset-select` 7 commits tightened agent docs: requiring a unique edit anchor for `CHANGELOG` and `READMEs`, spelling out the git tool batch allowlist, recording the DSH install as an asar archive, filling instruction gaps from an init audit, logging two Ideas submissions, and marking the 1.4.0/1.5.0 verification sections as historical. The `sogeisetsu/sogeisetsu` repo received only the 16 automated commits.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.1",
-          "summary": "This release adds the `dsh-collapse-long-user-messages` 0.1.4 bundle, which folds long user bubbles and `/plan` steering rows to a configurable 2–10 lines (default 2) with Show more/Show less controls and an immediate Settings → General preference. `dsh-selection-reader` moves from 0.4.4 to 0.4.5 so its settings marker matches the stroke SVG used by `dsh-large-text-paste`. `AGENTS.md` defines one shared 22×22 borderless info control with a 14×14 inline SVG, fixed-position bubble, hover/focus and click-to-pin behavior, and matching ARIA state; bundles copy the pattern rather than importing it. The release also documents the `0.2.2-rc.5` re-check for both collapse DOM paths."
+          "summary": "Adds new bundle `dsh-collapse-long-user-messages` 0.1.4: long user bubbles fold to a configurable 2–10 lines (default 2) with Show more/less control; preference lives in Settings → General and applies immediately, verified on DSH 0.2.2-rc.5 with soft-fail if DOM seams change. Unifies the info control across bundles per `AGENTS.md`: a 22×22 borderless marker with 14×14 inline SVG, fixed-position bubble (12px 14px, border-l2, radius-md, layer-1, elevation-panel, 12/18 text, 320px max width clamped to viewport), hover/focus open with 160 ms grace close, click-to-pin, Escape/outside/scroll/resize close, and matching ARIA state. Updates `dsh-selection-reader` 0.4.4 → 0.4.5 so its settings ⓘ matches the stroke SVG used by `dsh-large-text-paste`. Documents the `rc.5` re-check for both DOM paths in the collapse bundle's README."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.0",
-          "summary": "This release updates `dsh-selection-reader` from 0.2.5 to 0.4.4, adding route-resolved and controllable reasoning levels, usage reporting for thinking cost, SSE streaming with a spinner, client hang-up aborts, source-labelled cards, an info bubble, and a searchable model picker. `dsh-model-favorites` moves from 2.1.2 to 2.3.13 with native DSH menu material, grouped favorites, Recent, fuzzy search, per-row context and thinking levels, drag reordering, sticky groups, capability hover cards, per-model thinking memory, and distinct empty and error states. `dsh-ai-rename` moves from 0.2.2 to 0.2.7, binding its progress mark to the run with a pulsing sparkle followed by a check or cross. `AGENTS.md` adds the repository's decoupling philosophy, and `docs/` gains five notes on host UI material, routes, fonts, session rows, and link-install removal."
+          "summary": "Introduces six independent DSH bundles and 13 user-level skills. `dsh-selection-reader` 0.2.5 → 0.4.4 resolves thinking cost: Host asks route for reasoning levels and sends lowest (`off` when exposed), dropping one-word translation from 2,662 to 56 output tokens; usage line reports reasoning as \"of which\" or \"thinking included\"; AI request streams over SSE with connect/think/write spinner; client hang-up aborts model call; cards state source (offline dictionary, built-in translator, fallback vendor); ⓘ bubble replaces permanent settings note; phrases get trailing `NOTE:` only when model judges necessary; Settings gains searchable model picker. `dsh-model-favorites` 2.1.2 → 2.3.13 adopts DSH-native menu material and typography, keeps favorites inside provider groups plus top shortcut and Recent list, adds fuzzy search, inline context and thinking level per row, drag reordering from grip (Alt for keyboard reorder), sticky group bands, overlay scrollbar, capability hover cards, per-model thinking memory, distinct empty/error states, status panes above footer. `dsh-ai-rename` 0.2.2 → 0.2.7 binds progress mark to the run: pulsing brand sparkle (then check or cross) visible through trailing seat and row hover card while model streams."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.8.1",
-          "summary": "This release separates the `preset_pool` `set` summary from the “Reload the bundle…” hint with a blank line, while leaving tool behavior, returned fields, and write results unchanged. The README's “Lead vs `standard`” section now lists three changes: `allowedAgentPresets`, the per-`note` persona routing line, and the `preset_pool` tool, with new comparison rows for persona routing hints and preset-pool editing. The package includes the `lead`, `worker`, `reader`, `preset-label`, and `pool` units, requires DSH `0.2.2-rc.5` or higher, and preserves `<profile>/lead-presets.json` during upgrades."
+          "summary": "In `preset_pool` `set` result, summary and \"Reload the bundle…\" hint now separated by a blank line instead of sharing one line; tool behavior, fields, and write result unchanged. README \"Lead vs `standard`\" corrected to three changes (`allowedAgentPresets`, per-`note` persona routing line, `preset_pool` tool) and comparison table gains \"persona routing hints\" and \"preset-pool editing\" rows — previous \"it changes one thing\" was inaccurate. Bundle includes lead/worker/reader/preset-label/pool units with locale files, icons, and patch manifests; requires DSH >=0.2.2-rc.5; direct upgrade supported, `<profile>/lead-presets.json` preserved; rollback via Settings → Agent preset back to Standard or disable/uninstall plugin."
         }
       ]
     },
     "zh": {
-      "headline": "20 次本人提交，另有 15 次自动提交，3 个版本发布，2 个讨论",
-      "summary": "当天在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select` 完成 **20 次本人提交**，另有 **15 次由 `github-actions[bot]` 自动提交**的记录，发生在 `sogeisetsu/sogeisetsu`。`sogeisetsu/dsh-openchamber-plugins` 的工作统一了各 bundle 的信息控件，新增统一帮助标识，用信息气泡说明折叠消息的行数，将 model-favorites 的状态面板保持在页脚上方，并更新了 `0.2.2-rc.5` 复检与打包安装的文档。`sogeisetsu/subagent-preset-select` 完善了代理指令中的编辑锚点和 git 工具批量允许列表，记录 DSH 安装为 `asar` 归档，登记两条 Ideas 投稿，将旧版验证章节标为历史记录，并完成 `v1.8.1` 准备。当天发布三个版本：`sogeisetsu/dsh-openchamber-plugins` 的 `v0.6.0` 与 `v0.6.1`，以及 `sogeisetsu/subagent-preset-select` 的 `v1.8.1`。用户还在 `deepseek-ai/deepseek-harness` 发起了两条 Ideas 讨论：#15411 建议在子智能体目录弹窗的每一行显示子级 Agent 预设，#15412 建议在 `agent_preset` schema 中向模型展示每个可指派预设的描述。当天没有 pull request、issue 或 review 记录。",
+      "headline": "20 次本人提交，另有 16 次由 github-actions[bot] 自动提交",
+      "summary": "三个仓库共产出 **20** 次本人提交与 16 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 13 次提交推进 UI 一致性：为每个插件 bundle 确立唯一信息控件、在宿主帮助环使用信息符号、改用宿主自带帮助标记、为 `collapse-long-user-messages` 增加行数说明气泡，并补齐 `rc.5` 复核记录与 `selection-reader` 模型解析措辞修正。`sogeisetsu/subagent-preset-select` 7 次提交完善智能体文档：要求 `CHANGELOG` 与 `READMEs` 的唯一编辑锚点、列出 git 工具批量允许清单、记录 DSH 安装为 asar 归档、补全初始化审计发现的指令空白、记录两份 Ideas 提交、将 1.4.0/1.5.0 验证章节标记为历史。`sogeisetsu/sogeisetsu` 仅收到 16 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 发布两个版本：`v0.6.0` 引入六个 bundle（`dsh-ai-rename`、`dsh-files-show-hidden`、`dsh-large-text-paste`、`dsh-model-favorites`、`dsh-selection-reader`、`dsh-summary-command`）与 13 个技能，`selection-reader` 解决推理成本（最低 reasoning level、单词翻译从 2,662 降至 56 token）、SSE 流式请求、模型选择器；`model-favorites` 改用原生菜单材质、模糊搜索、拖拽排序、能力卡片；`ai-rename` 进度标记绑定运行。`v0.6.1` 新增 `dsh-collapse-long-user-messages` 0.1.4（可配置 2–10 行折叠、Show more/less、Settings → General 生效、DOM 变更软失败）、统一信息控件规范（22×22 无边框标记、14×14 内联 SVG、固定位置气泡、hover/focus/点击固定/Escape/外部/滚动/缩放关闭、ARIA 状态）、`selection-reader` 0.4.5 统一 ⓘ 为描边 SVG、记录 `rc.5` 复核。`sogeisetsu/subagent-preset-select` 发布 `v1.8.1`：`preset_pool` `set` 结果的摘要与「Reload the bundle…」提示改为空行分隔；README「Lead vs `standard`」修正为三处变更（`allowedAgentPresets`、按 `note` 的人设路由提示、`preset_pool` 工具）并补齐两行对比。在 `deepseek-ai/deepseek-harness` 发起两个讨论：#15412「在 agent_preset schema 中向模型展示每个可分配预设的描述」与 #15411「子智能体目录弹窗：在每行显示该子项的 Agent preset（或增加逐行插槽）」。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.1",
-          "summary": "该版本新增 `dsh-collapse-long-user-messages` 0.1.4 bundle，可将长用户消息气泡和 `/plan` steering 行折叠为可配置的 2–10 行（默认 2），提供 Show more/Show less 控件，并在 Settings → General 中即时生效。`dsh-selection-reader` 从 0.4.4 升至 0.4.5，其设置标识改用与 `dsh-large-text-paste` 一致的描边 SVG。`AGENTS.md` 规定统一的 22×22 无边框信息控件，使用 14×14 内联 SVG、固定定位气泡、悬停/聚焦与点击固定行为，并配套 ARIA 状态；各 bundle 复制该模式而不互相导入。发布说明还记录了折叠功能两条 DOM 路径的 `0.2.2-rc.5` 复检结果。"
+          "summary": "新增 bundle `dsh-collapse-long-user-messages` 0.1.4：长用户气泡可折叠为 2–10 行（默认 2），带 Show more/less 控件；偏好设置在 Settings → General 即时生效，已在 DSH 0.2.2-rc.5 双路径验证，DOM seam 变更时软失败（不折叠、无控件、消息其余不受影响）。按 `AGENTS.md` 统一信息控件：22×22 无边框标记 + 14×14 内联 SVG，固定位置气泡（12px 14px、border-l2、radius-md、layer-1、elevation-panel、12/18 文字、320px 最大宽度并视口钳制）、hover/focus 打开含 160 ms 宽限关闭、点击固定、Escape/外部/滚动/缩放关闭、匹配 ARIA 状态。`dsh-selection-reader` 0.4.4 → 0.4.5 将设置 ⓘ 统一为 `dsh-large-text-paste` 同款描边 SVG。补齐 collapse bundle README 中的 `rc.5` 双路径复核记录。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.0",
-          "summary": "该版本将 `dsh-selection-reader` 从 0.2.5 升至 0.4.4，新增按路由解析并可控制的思考等级、思考用量展示、SSE 流式响应与加载指示器、客户端中断时取消模型调用、来源标注卡片、信息气泡，以及可搜索的模型选择器。`dsh-model-favorites` 从 2.1.2 升至 2.3.13，采用 DSH 原生菜单样式，支持按提供方分组的收藏、Recent、模糊搜索、逐行上下文与思考等级、拖拽排序、粘性分组、能力悬停卡片、按模型记忆思考等级，以及独立的空状态和错误状态。`dsh-ai-rename` 从 0.2.2 升至 0.2.7，将进度标识绑定本次运行，以脉冲星标后接勾或叉表示结果。`AGENTS.md` 增加仓库解耦理念，`docs/` 新增五篇关于宿主界面素材、路由、字体、会话行和 link-install 移除的笔记。"
+          "summary": "引入六个独立 DSH bundle 与 13 个用户级技能。`dsh-selection-reader` 0.2.5 → 0.4.4 解决思考成本：Host 向路由询问 reasoning level 并发送最低级（暴露 `off` 时用 `off`），单词翻译输出 token 从 2,662 降至 56；用量行以「of which」或「thinking included」标注推理；AI 请求走 SSE 流式（连接/思考/写入三段 spinner），客户端挂起即中止模型调用；卡片标注来源（离线词典/内置翻译/兜底厂商）；ⓘ 气泡替代永久设置备注；仅当模型判断必要时才在短语后加 `NOTE:`；设置新增可搜索模型选择器。`dsh-model-favorites` 2.1.2 → 2.3.13 采用 DSH 原生菜单材质与排版，收藏保留在提供商分组内并置顶快捷方式与 Recent 列表，新增模糊搜索、行内上下文与思考等级、拖拽排序（Alt 键盘重排）、粘性分组条、覆盖层滚动条、能力悬浮卡、逐模型思考记忆、区分空/错状态、状态面板置于页脚上方。`dsh-ai-rename` 0.2.2 → 0.2.7 将进度标记绑定运行：脉冲品牌闪光（随后对勾或叉号）贯穿 trailing seat 与行悬浮卡，随模型流式输出持续可见。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.8.1",
-          "summary": "该版本在 `preset_pool` 的 `set` 结果中，用空行分隔摘要与“Reload the bundle…”提示，工具行为、返回字段和写入结果保持不变。README 的“Lead vs `standard`”章节改为列出三处改动：`allowedAgentPresets`、按 `note` 追加的人设路由提示，以及 `preset_pool` 工具，并在对比表中补充“人设路由提示”和“池文件编辑”两行。安装包包含 `lead`、`worker`、`reader`、`preset-label` 和 `pool` 单元，要求 DSH `0.2.2-rc.5` 或更高版本，升级时保留 `<profile>/lead-presets.json`。"
+          "summary": "`preset_pool` `set` 结果中，摘要与「Reload the bundle…」提示改为空行分隔，不再挤在同一行；工具行为、返回字段、写入结果均不变。README「Lead vs `standard`」修正为三处变更（`allowedAgentPresets`、按 `note` 的人设路由提示行、`preset_pool` 工具），对比表补上「人设路由提示」与「池文件编辑」两行——原「只改一处」已不准确。打包含 lead/worker/reader/preset-label/pool 五个单元及其 locale、图标、patch 清单；要求 DSH >=0.2.2-rc.5；直接升级即可，`<profile>/lead-presets.json` 原样保留；回退可在 Settings → Agent preset 切回 Standard 或禁用/卸载插件。"
         }
       ]
     }
   },
-  "aiProvider": "nvidia-minimax-flash",
-  "aiModel": "minimaxai/minimax-m3.1-flash",
+  "aiProvider": "nvidia-nemotron-ultra",
+  "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "b065608242739fdd1a3a1f41a7ed2f19075899898b83d0481beb586574c67026"
+  "dataHash": "c1e86825e23681696b3b9dfb005169bd053dfed8fc1d140641c4ca04b641e414"
 }
