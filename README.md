@@ -3,13 +3,13 @@
 ![GitHub activity over the last 30 days](./assets/30-day-activity.svg)
 
 <!--START:activity-->
-_Updated automatically: 2026-12-12_
+_Updated automatically: 2026-12-13_
 
 <details><summary>🔨 Owned repos</summary>
 
 - 📝 Pushed 192 commits to `sogeisetsu/subagent-preset-select`
-- 📝 Pushed 173 commits to `sogeisetsu/dsh-openchamber-plugins`
-- 📝 Pushed 56 commits to `sogeisetsu/opencode-agent-sandbox`
+- 📝 Pushed 178 commits to `sogeisetsu/dsh-openchamber-plugins`
+- 📝 Pushed 53 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 14 commits to `sogeisetsu/sogeisetsu`
 - 🚀 [docs\(agents\): 补 .opencode/skills 与本地忽略目录、统一 push 规则](https://github.com/sogeisetsu/opencode-agent-sandbox/pull/1) · merged
 - 📦 Released [v0.6.1](https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.6.1) in `sogeisetsu/dsh-openchamber-plugins`
