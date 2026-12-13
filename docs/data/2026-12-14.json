@@ -3,10 +3,10 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T16:52:06.024Z",
+  "generatedAt": "2026-12-13T18:51:17.091Z",
   "empty": false,
   "totals": {
-    "commits": 4,
+    "commits": 13,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,54 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 4,
+      "count": 13,
       "own": true,
       "messages": [
+        {
+          "sha": "49d0def7508000ff9ab65ac1863b6f5290a595ec",
+          "message": "docs(changelog): cut v0.7.2 release entry",
+          "ts": "2026-12-13T18:00:02Z"
+        },
+        {
+          "sha": "ba57cb88371797cfb77fa801c3ccf751b4035176",
+          "message": "docs(collapse): record steering toggle placement fix in changelog",
+          "ts": "2026-12-13T17:47:03Z"
+        },
+        {
+          "sha": "3ad4d66dfd24d2d2ef25024757ff16716fb10b73",
+          "message": "fix(collapse): mount steering toggle under bubble above clock row",
+          "ts": "2026-12-13T17:45:50Z"
+        },
+        {
+          "sha": "ea8bcd4132308489bcd73b49ec21031e473c5d79",
+          "message": "docs(composer-draft-refine): record user verification after restart",
+          "ts": "2026-12-13T16:52:03Z"
+        },
+        {
+          "sha": "60b61761c9c62589b61013ee889cc989cee45870",
+          "message": "fix(composer-draft-refine): declare slots inject so client applies",
+          "ts": "2026-12-13T16:48:07Z"
+        },
+        {
+          "sha": "f7a0f549986c923d77ebcb259b3ac8dfe945472f",
+          "message": "docs(composer-draft-refine): mark plugin delivered after packed install",
+          "ts": "2026-12-13T16:41:13Z"
+        },
+        {
+          "sha": "113c8d7c28d61e8ebd6b03015d6007c4146df320",
+          "message": "docs(composer-draft-refine): document plugin in readme, changelog and backlog",
+          "ts": "2026-12-13T16:38:44Z"
+        },
+        {
+          "sha": "49f5655226518d9bcdf5decd5b93d07a26694d66",
+          "message": "feat(composer-draft-refine): add composer sparkle button with undo",
+          "ts": "2026-12-13T16:36:58Z"
+        },
+        {
+          "sha": "a91431c3c8364606a4547fcada1e17625fab82e0",
+          "message": "feat(composer-draft-refine): add bundle scaffold and host rewrite route",
+          "ts": "2026-12-13T16:34:42Z"
+        },
         {
           "sha": "7c55cfe7ec475d8f557eb4120ef1a8af28d15309",
           "message": "docs(changelog): record markdown table copy plugin in Unreleased",
@@ -40,13 +85,32 @@
       ],
       "automated": 0,
       "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 0,
+      "own": true,
+      "messages": [],
+      "automated": 2,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
     }
   ],
-  "automatedCommits": 0,
+  "automatedCommits": 2,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "tag": "v0.7.2",
+      "name": "v0.7.2 — two new bundles: Markdown table copy and composer draft refine",
+      "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.7.2",
+      "publishedAt": "2026-12-13T18:03:16Z",
+      "notes": "# v0.7.2 — two new bundles: Markdown table copy and composer draft refine\n\n**English**\n\nTwo bundles join the set, and everything from `v0.7.1` keeps working.\n\n- `dsh-markdown-table-to-clipboard` **0.1.1** (new) — a copy button on Markdown\n tables in assistant replies: one click copies only that table as Markdown\n (links preserved, alignment kept when the renderer marks it), with a check\n flash on success. The shipped Chat contracts expose no table-level slot, so\n it decorates rendered tables through a DOM observer; reasoning and\n tool-result tables stay undecorated.\n- `dsh-composer-draft-refine` **0.1.1** (new) — a sparkle button beside the\n composer asks the current session model to rewrite the draft into a clearer\n prompt for the same request, replaces it in place with one-click undo, and\n discards the result if the draft changed while the call ran. Plain-text\n drafts only: drafts with reference chips are refused, attachments are never\n touched, and the draft is never sent. Extracted from `dsh-agent-enhancer`'s\n prompt-optimize feature as a single-purpose bundle.\n- `dsh-collapse-long-user-messages` **0.1.12** — folds the bubble that echoes a\n Question answer (measured from its text-node line boxes, with the plugin\n drawing its own ellipsis), and mounts the steering rows' Show more control\n directly under the bubble so it sits above the clock/copy row again.\n- `dsh-git-operations` **1.4.3** and `dsh-mermaid` **1.0.1** — manifest-only:\n `dsh.engines.dsh` is now declared, so a Host below `0.3.0-rc.1` is named in\n the manifest. DSH `0.3.0-rc.1` does not enforce that floor at install time.\n\n## Bundles in this release\n\n| Bundle | Version | What it does |\n| --- | --- | --- |\n| `dsh-ai-rename` | 0.2.8 | AI rename in the sidebar session menu; title from the last three turns plus two sampled older turns. |\n| `dsh-collapse-long-user-messages` | 0.1.12 | Collapses long user message bubbles to a configurable line count with a Show more / Show less control. |\n| `dsh-composer-draft-refine` | 0.1.1 | Sparkle button beside the composer: rewrites the draft into a clearer prompt for the same request via the session model, with one-click undo. |\n| `dsh-files-show-hidden` | 0.1.5 | Eye toggle on the files page header; drives the file browser's own hidden-entry preference. |\n| `dsh-git-operations` | 1.4.3 | Workspace-write git operations (clone/fetch/pull/push/local) with batching, fail-fast chains and credential scoping; bundles the `git-usage-report` skill. |\n| `dsh-large-text-paste` | 0.4.8 | Large pasted text becomes an attachment; choice bar, threshold and unsent-draft keep-alive. |\n| `dsh-markdown-table-to-clipboard` | 0.1.1 | Copy button on Markdown tables in assistant replies; copies only that table as Markdown. |\n| `dsh-mermaid` | 1.0.1 | Mermaid fences render as diagrams in chat and the Markdown preview, themed by DSH tokens, with zoom and SVG/PNG export. |\n| `dsh-model-favorites` | 2.4.2 | OpenChamber-style model picker: row stars, favorites shortcut, provider groups, capability hover card, and the model menu's plugin pane. |\n| `dsh-selection-tools` | 0.5.25 | Selection tools: offline word card, chunked translation, optional AI translation, quote comments staged above the composer (also from the Markdown preview, with the file path), and a queue-steering Enter. |\n| `dsh-style-switcher` | 1.9.7 | Visual styles panel: eighteen looks, independent light/dark picks, twelve bundled fonts, five font roles. |\n| `dsh-summary-command` | 2.1.4 | Localized `/summary [topic]` row for a hand-off-ready session summary. |\n\n## Install\n\nEach asset below is a `pnpm pack` tarball, installable as published:\n\n```sh\ndsh plugin --profile <profile> add <downloaded .tgz>\n```\n\n`dsh-git-operations` registers a git tool and the `git-usage-report` skill; the\nother bundles register through the Plugin Manager like any DSH plugin.\n\n## Skills\n\n`dsh-skills-0.7.2.tar.gz` contains the thirteen user-level skills under\n`skills/` (`reflect`, `grilling`, `install-review`, `init`, `catch-up`,\n`verification-planning`, `simplify`, `deepwork`, `dsh-surface-check`,\n`external-submission`, `ai-estimates`, `deanchor`, `handoff-review`). Copy a\nskill directory into `<dshHome>/skills/` to install it.\n\n---\n\n**中文**\n\n新增两个 bundle，`v0.7.1` 的内容全部仍然可用。\n\n- `dsh-markdown-table-to-clipboard` **0.1.1**（新增）——给助手回复里的 Markdown\n 表格加复制按钮：点一下只把这张表格复制为 Markdown（保留链接，渲染器标记对齐时\n 保留对齐），成功后短暂闪对勾。官方 Chat 契约没有表格级 slot，所以它用 DOM\n 观察器给渲染后的表格挂按钮；reasoning 和工具结果里的表格不加按钮。\n- `dsh-composer-draft-refine` **0.1.1**（新增）——输入框旁的小星星按钮让当前会话\n 模型把草稿改写成更清晰的同一条请求，当场替换并可一键撤销；调用期间草稿被改过\n 就丢弃结果。只处理纯文本草稿：含引用 chip 的草稿会被拒绝，附件从不触碰，草稿\n 不会被发送。它是从 `dsh-agent-enhancer` 的提示词优化功能提取出的单功能 bundle。\n- `dsh-collapse-long-user-messages` **0.1.12** ——新增「问题回答」回显气泡的折叠\n （按文本节点行盒测量，并由插件自己绘制省略号）；steering 行的展开控件改挂到气泡\n 正下方，重新位于时间/复制行之上。\n- `dsh-git-operations` **1.4.3** 与 `dsh-mermaid` **1.0.1** ——只是清单改动：\n 现在声明了 `dsh.engines.dsh`，低于 `0.3.0-rc.1` 的 Host 会在清单里被点名。\n DSH `0.3.0-rc.1` 在安装时不校验这个下限。\n\n## 本版本的 bundle\n\n| Bundle | 版本 | 功能 |\n| --- | --- | --- |\n| `dsh-ai-rename` | 0.2.8 | 侧栏会话菜单的 AI 重命名；标题取最近三轮加随机两条更早轮次。 |\n| `dsh-collapse-long-user-messages` | 0.1.12 | 超长用户消息气泡按可配置行数折叠，带展开/收起控件。 |\n| `dsh-composer-draft-refine` | 0.1.1 | 输入框旁的星星按钮：用当前会话模型把草稿改写成更清晰的同一条请求，可一键撤销。 |\n| `dsh-files-show-hidden` | 0.1.5 | 文件页头部的眼睛开关；驱动文件浏览器自己的隐藏项偏好。 |\n| `dsh-git-operations` | 1.4.3 | 工作区权限下的 git 操作（clone/fetch/pull/push/local），支持批量只读、失败即停链与凭据单次化；附带 `git-usage-report` 技能。 |\n| `dsh-large-text-paste` | 0.4.8 | 大段粘贴文本转附件；询问条、阈值与未发送草稿保活。 |\n| `dsh-markdown-table-to-clipboard` | 0.1.1 | 助手回复里 Markdown 表格的复制按钮；只把这张表格复制为 Markdown。 |\n| `dsh-mermaid` | 1.0.1 | 聊天与 Markdown 预览中的 Mermaid 围栏渲染为图，按 DSH 主题配色，支持缩放与 SVG/PNG 导出。 |\n| `dsh-model-favorites` | 2.4.2 | OpenChamber 风格模型选择器：行内星标、收藏快捷区、提供商分组、能力悬停卡，以及模型菜单的插件设置面板。 |\n| `dsh-selection-tools` | 0.5.25 | 划词工具：离线词卡、分句翻译、可选 AI 翻译、暂存在输入框上方的引用评论（Markdown 预览中也带文件路径），以及会话运行时的整队插话。 |\n| `dsh-style-switcher` | 1.9.7 | 视觉样式面板：十八种外观、明暗独立选择、十二款内置字体、五种字体角色。 |…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -181,18 +245,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "4 own commits added a markdown table copy plugin",
-      "summary": "**4 own commits** were made in `sogeisetsu/dsh-openchamber-plugins`, with no automated commits. The work added a `markdown-table-to-clipboard` assistant plugin that provides a table copy button. A follow-up change made the button show a copy hint on hover. The plugin was then marked as delivered, and the changelog recorded it under Unreleased. No pull requests, issues, reviews, releases, or discussions were recorded for the day.",
-      "releaseNotes": []
+      "headline": "13 own commits plus 2 automated commits",
+      "summary": "**13 own commits** were made in `sogeisetsu/dsh-openchamber-plugins`, plus 2 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. Work added the `dsh-composer-draft-refine` bundle scaffold and host rewrite route, a composer sparkle button with one-click undo, and the `slots inject` declaration needed for client application. The plugin was documented in the README, changelog, and backlog, then marked delivered after a packed install and user verification following restart. A separate fix moved the steering toggle for collapsed long user messages under the bubble and above the clock row, with the change recorded in the changelog. The changelog also recorded the Markdown table copy plugin under Unreleased and cut the `v0.7.2` release entry. No pull requests, issues, or reviews were recorded.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/dsh-openchamber-plugins",
+          "tag": "v0.7.2",
+          "summary": "The release added `dsh-markdown-table-to-clipboard` 0.1.1, which decorates rendered Markdown tables in assistant replies with a copy button that preserves links and marked alignment, while leaving reasoning and tool-result tables undecorated. It also added `dsh-composer-draft-refine` 0.1.1, whose sparkle button asks the session model to rewrite a plain-text draft, replaces it in place with one-click undo, discards results if the draft changed during the call, refuses drafts with reference chips, and never sends the draft or touches attachments. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and places the Show more control under the bubble above the clock/copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 were manifest-only updates declaring `dsh.engines.dsh`."
+        }
+      ]
     },
     "zh": {
-      "headline": "4 次本人提交新增 Markdown 表格复制插件",
-      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 完成 **4 次本人提交**，无自动提交。此次工作新增了 `markdown-table-to-clipboard` 助手插件，提供表格复制按钮。后续改动让按钮在悬停时显示复制提示。插件随后被标记为已交付，变更日志也将其记录在 Unreleased 项下。当天没有记录拉取请求、issue、评审、发布或讨论。",
-      "releaseNotes": []
+      "headline": "13 次本人提交，另有 2 次自动提交",
+      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 完成 **13 次本人提交**，另有 2 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。改动新增了 `dsh-composer-draft-refine` 插件脚手架与宿主重写路由、输入框旁的星光按钮及一键撤销，并声明 `slots inject` 以便客户端应用。插件随后被写入 README、变更日志和待办清单，并在打包安装及重启后经用户验证后标记为已交付。另一项修复将折叠长用户消息的引导开关移到气泡下方、时钟行上方，相关变更已记录在变更日志中。变更日志还把 Markdown 表格复制插件记入 Unreleased，并补充了 `v0.7.2` 发布条目。当天没有拉取请求、issue 或评审记录。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/dsh-openchamber-plugins",
+          "tag": "v0.7.2",
+          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，可保留链接和渲染器标记的对齐方式，且不装饰推理与工具结果表格。还新增 `dsh-composer-draft-refine` 0.1.1，其星光按钮会调用会话模型重写纯文本草稿并原地替换，支持一键撤销；若调用期间草稿发生变化则丢弃结果，带引用标签的草稿会被拒绝，且不会发送草稿或改动附件。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡，并将“显示更多”控件置于气泡下方、时钟与复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 仅更新清单，声明 `dsh.engines.dsh`。"
+        }
+      ]
     }
   },
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "9e4a83ed9788703f5518a7dd1be90597530f39377f500be71d05ea76d45ac13e"
+  "dataHash": "b8817f94200455e12ecd163f8ffd8565fd0a75704ed7f98809e742f6edebe86c"
 }
