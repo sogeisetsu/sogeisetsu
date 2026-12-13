@@ -3,7 +3,7 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T22:51:38.468Z",
+  "generatedAt": "2026-12-13T23:52:13.679Z",
   "empty": false,
   "totals": {
     "commits": 37,
@@ -211,13 +211,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 6,
+      "automated": 8,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 6,
+  "automatedCommits": 8,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -365,24 +365,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "37 own commits plus 6 automated commits",
-      "summary": "**37 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 6 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs, shared token matching and stored-list parsing, removed dead code paths, and corrected documentation for selection tools, large-text paste, git operations, and hidden-file display. Fixes included shipping the Mermaid README in its package, completing install docs, and correcting the Markdown table clipboard alignment comment. The release `v0.7.2` added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles, updated `dsh-collapse-long-user-messages`, and declared the `dsh.engines.dsh` manifest field for `dsh-git-operations` and `dsh-mermaid`. No pull requests, issues, or reviews were recorded.",
+      "headline": "37 own commits plus 8 automated commits",
+      "summary": "**37** own commits landed in `sogeisetsu/dsh-openchamber-plugins`, plus 8 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs, shared token matching and stored-list parsing, removed dead font-adjust and translation paths, and corrected documentation for selection tools, large-text paste, git operations, and hidden-file display. Fixes also shipped the Mermaid README in its package, completed install documentation, and corrected the Markdown table clipboard alignment comment. The release `v0.7.2` added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles, updated `dsh-collapse-long-user-messages`, and declared the `dsh.engines.dsh` manifest field for `dsh-git-operations` and `dsh-mermaid`. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to rendered Markdown tables in assistant replies while preserving links and marked alignment, and `dsh-composer-draft-refine` 0.1.1, which rewrites plain-text drafts through the session model with one-click undo and discards results if the draft changed. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and repositions the Show more control. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 added the `dsh.engines.dsh` manifest declaration naming Host versions below `0.3.0-rc.1`."
+          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to rendered Markdown tables in assistant replies while preserving links and marked alignment, and `dsh-composer-draft-refine` 0.1.1, which rewrites plain-text drafts through the session model with one-click undo and discards results if the draft changed. `dsh-collapse-long-user-messages` 0.1.12 folds echoed question bubbles and repositions the Show more control above the clock and copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 added the `dsh.engines.dsh` manifest declaration naming Host versions below `0.3.0-rc.1`."
         }
       ]
     },
     "zh": {
-      "headline": "37 次本人提交，另有 6 次自动提交",
-      "summary": "`sogeisetsu/dsh-openchamber-plugins` 落地 **37 次本人提交**，`sogeisetsu/sogeisetsu` 另有 6 次由 `github-actions[bot]` 自动提交。改动包括同步版本与变更日志、复用 token 匹配和存储列表解析逻辑、移除无效代码路径，并修正选择工具、大文本粘贴、git 操作和隐藏文件显示的文档。修复内容涵盖在 Mermaid 包中附带 README、补全安装说明，以及更正 Markdown 表格剪贴板的对齐注释。发布 `v0.7.2` 新增 `dsh-markdown-table-to-clipboard` 和 `dsh-composer-draft-refine` 两个 bundle，更新 `dsh-collapse-long-user-messages`，并为 `dsh-git-operations` 与 `dsh-mermaid` 声明 `dsh.engines.dsh` 清单字段。当天没有记录拉取请求、issue 或评审。",
+      "headline": "37 次本人提交，另有 8 次自动提交",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 完成 **37** 次本人提交，`sogeisetsu/sogeisetsu` 另有 8 次由 `github-actions[bot]` 自动提交。改动包括同步版本与变更日志、复用令牌匹配器和存储列表解析器、移除无效的字体调整与翻译分支，并修正选择工具、大文本粘贴、Git 操作和隐藏文件显示的文档。修复内容还涵盖在 Mermaid 包中附带 README、补全安装说明，以及更正 Markdown 表格剪贴板的对齐注释。发布 `v0.7.2` 新增 `dsh-markdown-table-to-clipboard` 和 `dsh-composer-draft-refine` 两个插件包，更新 `dsh-collapse-long-user-messages`，并为 `dsh-git-operations` 与 `dsh-mermaid` 声明 `dsh.engines.dsh` 清单字段。当天没有拉取请求、issue 或评审记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，保留链接和已标记的对齐；新增 `dsh-composer-draft-refine` 0.1.1，通过当前会话模型改写纯文本草稿，支持一键撤销，并在草稿发生变化时丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡并调整 Show more 控件位置。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 增加 `dsh.engines.dsh` 清单声明，标明低于 `0.3.0-rc.1` 的 Host 版本。"
+          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，并保留链接与已标记的对齐方式；新增 `dsh-composer-draft-refine` 0.1.1，通过当前会话模型改写纯文本草稿，支持一键撤销，并在草稿发生变化时丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显问题的消息气泡，并将“显示更多”控件移回时钟与复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 增加 `dsh.engines.dsh` 清单声明，标明低于 `0.3.0-rc.1` 的 Host 版本。"
         }
       ]
     }
@@ -390,5 +390,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "012957ccf9be9b90f72ff30bdea76fc1d8e411e500819a0117d8bc0b0f7409b8"
+  "dataHash": "19ea15904bd0151e57941e59b3860e61fecd031a7fd473a070a7614874d05840"
 }
