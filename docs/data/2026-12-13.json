@@ -3,7 +3,7 @@
   "windowStart": "2026-12-13T00:00:00+08:00",
   "windowEnd": "2026-12-14T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T06:28:45.722Z",
+  "generatedAt": "2026-12-13T08:51:13.660Z",
   "empty": false,
   "totals": {
     "commits": 35,
@@ -201,13 +201,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 13,
+      "automated": 15,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 13,
+  "automatedCommits": 15,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -386,40 +386,40 @@
   ],
   "ai": {
     "en": {
-      "headline": "35 own commits plus 13 automated by github-actions[bot]",
-      "summary": "The day centered on `sogeisetsu/dsh-openchamber-plugins` with **35** commits covering documentation, style-switcher fixes, and locale work. A new bundle `dsh-style-switcher` 1.9.7 arrived in `v0.6.3`, adding a Visual styles panel with eighteen curated looks, independent light/dark picks, twelve bundled SIL OFL 1.1 webfonts, and five font roles (UI, conversation body, headings, code, terminal) that mirror into the host's font settings. Each bundle now carries its own `dsh-<bundle>-v<version>` tag for independent checkout. `v0.6.2` shipped earlier the same day: a unified info control (`ⓘ` spec in `AGENTS.md`), `dsh-model-favorites` 2.3.18 tinting group names with `--dsw-alias-link`, `dsh-selection-reader` 0.4.10 fixing an unhandled rejection on abort, `dsh-summary-command` 2.1.3 blocking attachments and inline file references for `/summary` (pinned by `scripts/check-reference-guard.mjs`), `dsh-files-show-hidden` 0.1.4 verified live on DSH `0.2.2-rc.5`, and `dsh-collapse-long-user-messages` 0.1.8 dropping a duplicated stylesheet. In `sogeisetsu/sogeisetsu`, 13 automated commits were made by `github-actions[bot]`. In `deepseek-ai/deepseek-harness`, a discussion was started on a Windows hidden title-bar overlay colour block (#15461), and a comment was added to a bug about large Markdown file preview freezing the UI (#8831).",
+      "headline": "35 own commits plus 15 automated, two releases, two discussions",
+      "summary": "**35 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 15 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work focused on `dsh-style-switcher`: localizing the plugin page with per-locale detail documents, improving Claude button legibility and the dark sidebar step, squaring the shell corner, and closing coverage gaps in the copy check. Documentation commits recorded LF conventions, bundle-local checks, desktop window chrome, three workflow rules, and live `rc.5` visual verification across four bundles. `dsh-summary` was corrected to cover directory references, while `dsh-files-show-hidden` received live `rc.5` verification notes. The user opened discussion #15461 in `deepseek-ai/deepseek-harness` about a Windows hidden title-bar overlay leaving a colour block above the conversation header, and joined discussion #8831 about large Markdown sidebar previews appearing to freeze the UI. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.3",
-          "summary": "Introduces new bundle `dsh-style-switcher` 1.9.7 with a Visual styles panel offering eighteen curated looks, independent light/dark selections, twelve bundled SIL OFL 1.1 webfonts, and five font roles (UI, conversation body, headings, code, terminal) that sync with the host's font settings. Adds per-bundle tags `dsh-<bundle>-v<version>` for independent checkout. Other seven bundles unchanged from v0.6.2. Skills archive carries the same thirteen skills."
+          "summary": "This snapshot adds the `dsh-style-switcher` 1.9.7 bundle with a Visual styles panel offering eighteen curated looks, independent light and dark selections, twelve bundled SIL OFL 1.1 webfont files, and five font roles with optional CJK fallbacks. Font choices mirror into the host settings, the heading role styles the conversation header title, code supports ligatures and weight overrides, and disabling custom fonts preserves saved selections. Each bundle version now has its own `dsh-<bundle>-v<version>` tag, while the other seven bundles remain unchanged from `v0.6.2`."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.2",
-          "summary": "Delivers a unified info control (`ⓘ` spec in `AGENTS.md`), `dsh-model-favorites` 2.3.18 tinting group names with `--dsw-alias-link`, `dsh-selection-reader` 0.4.10 fixing an unhandled rejection on abort, `dsh-summary-command` 2.1.3 blocking attachments and inline file references for `/summary` (validated by `scripts/check-reference-guard.mjs`), `dsh-files-show-hidden` 0.1.4 verified live on DSH `0.2.2-rc.5`, and `dsh-collapse-long-user-messages` 0.1.8 removing a duplicated stylesheet. Two client bundles independently reviewed before release."
+          "summary": "This snapshot standardizes all settings explanations on a shared 16×16 help control with a `.5px` `border-l3` stroke, an `i` glyph, `cursor: help`, and keyboard focus support, and documents the specification in `AGENTS.md`. `dsh-model-favorites` 2.3.18 tints group names with `--dsw-alias-link`, `dsh-selection-reader` 0.4.10 handles aborted translations without an unhandled rejection, and `dsh-summary-command` 2.1.3 rejects attachments and inline file references while preserving ordinary mentions such as `@types/node`. `dsh-files-show-hidden` 0.1.4 was verified live on `0.2.2-rc.5` and now owns its locale disposer, while `dsh-collapse-long-user-messages` 0.1.8 removes a duplicated stylesheet block that overrode the shared info control."
         }
       ]
     },
     "zh": {
-      "headline": "35 次本人提交，另有 13 次由 github-actions[bot] 自动提交；dsh-openchamber-plugins 发布两个版本",
-      "summary": "当天工作集中在 `sogeisetsu/dsh-openchamber-plugins`，**35** 次提交涵盖文档、style-switcher 修复与本地化。`v0.6.3` 新增 `dsh-style-switcher` 1.9.7，提供视觉样式面板：十八套精选外观、独立明/暗模式、十二款 SIL OFL 1.1 打包字体、五种字体角色（UI、对话正文、标题、代码、终端）并同步到宿主字体设置。每个 bundle 现拥有独立 `dsh-<bundle>-v<version>` 标签。`v0.6.2` 同日更早发布：统一信息控件（`AGENTS.md` 记录 `ⓘ` 规范）、`dsh-model-favorites` 2.3.18 用 `--dsw-alias-link` 着色分组名、`dsh-selection-reader` 0.4.10 修复中止时的未处理拒绝、`dsh-summary-command` 2.1.3 禁止 `/summary` 的附件与内联文件引用（由 `scripts/check-reference-guard.mjs` 守护）、`dsh-files-show-hidden` 0.1.4 在 DSH `0.2.2-rc.5` 实测通过、`dsh-collapse-long-user-messages` 0.1.8 移除重复样式表。`sogeisetsu/sogeisetsu` 有 13 次由 `github-actions[bot]` 自动提交。在 `deepseek-ai/deepseek-harness` 发起关于 Windows 隐藏标题栏残留色块的讨论 (#15461)，并在大型 Markdown 侧栏预览冻结 UI 的 Bug (#8831) 下发表评论。",
+      "headline": "35 次本人提交，另有 15 次自动提交，发布两个版本并参与两场讨论",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 完成 **35 次本人提交**，`sogeisetsu/sogeisetsu` 另有 15 次由 `github-actions[bot]` 自动提交。提交主要完善 `dsh-style-switcher`：为插件页增加按语言区分的详情文档，改进 Claude 按钮可读性与深色侧栏步骤，修正外壳圆角，并补齐复制检查自身的覆盖缺口。文档提交记录了 LF 约定、bundle 内检查、桌面窗口边框、三条工作流规则，以及四个 bundle 在 `rc.5` 上的实时视觉验证。`dsh-summary` 修正了对目录引用的处理，`dsh-files-show-hidden` 则补充了 `rc.5` 实时验证记录。用户发起了 `deepseek-ai/deepseek-harness` 讨论 #15461，指出 Windows 隐藏标题栏覆盖层在会话标题上方留下色块，并参与了讨论 #8831，讨论大型 Markdown 文件在侧栏预览中打开时界面看似冻结的问题。当天没有记录拉取请求、issue 或评审。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.3",
-          "summary": "新增 `dsh-style-switcher` 1.9.7，提供视觉样式面板：十八套精选外观、独立明/暗模式、十二款 SIL OFL 1.1 打包字体、五种字体角色（UI、对话正文、标题、代码、终端）并同步到宿主字体设置。新增每个 bundle 专属 `dsh-<bundle>-v<version>` 标签以便单独检出。其余七个 bundle 与 v0.6.2 保持一致。技能包仍包含相同十三项技能。"
+          "summary": "该快照新增 `dsh-style-switcher` 1.9.7 bundle，提供包含十八种精选外观、独立浅色与深色选择、十二个随附 SIL OFL 1.1 webfont 文件及五种字体角色的视觉样式面板，每种字体角色均可配置可选的 CJK 回退字体。字体选择会同步到宿主设置，标题角色会作用于会话标题，代码字体支持连字与字重覆盖，关闭自定义字体后仍保留已保存的选择。每个 bundle 版本现在都有独立的 `dsh-<bundle>-v<version>` 标签，其余七个 bundle 与 `v0.6.2` 保持一致。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.2",
-          "summary": "交付统一信息控件（`AGENTS.md` 记录 `ⓘ` 规范）、`dsh-model-favorites` 2.3.18 用 `--dsw-alias-link` 着色分组名、`dsh-selection-reader` 0.4.10 修复中止时的未处理拒绝、`dsh-summary-command` 2.1.3 禁止 `/summary` 的附件与内联文件引用（由 `scripts/check-reference-guard.mjs` 校验）、`dsh-files-show-hidden` 0.1.4 在 DSH `0.2.2-rc.5` 实测通过、`dsh-collapse-long-user-messages` 0.1.8 移除重复样式表。两个客户端 bundle 经独立审查后发布。"
+          "summary": "该快照将所有设置说明统一为共享的 16×16 帮助控件，采用 `.5px` `border-l3` 描边、`i` 字形、`cursor: help` 与键盘焦点支持，并在 `AGENTS.md` 中记录规范。`dsh-model-favorites` 2.3.18 使用 `--dsw-alias-link` 为分组名称着色，`dsh-selection-reader` 0.4.10 处理中止翻译时不再产生未处理的 rejection，`dsh-summary-command` 2.1.3 拒绝附件和内联文件引用，同时保留 `@types/node` 等普通提及。`dsh-files-show-hidden` 0.1.4 已在 `0.2.2-rc.5` 上实时验证并自行管理 locale disposer，`dsh-collapse-long-user-messages` 0.1.8 则移除了覆盖共享帮助控件的重复样式块。"
         }
       ]
     }
   },
-  "aiProvider": "nvidia-nemotron-ultra",
-  "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "5090d43492634b8e0636dfaf25a1a0ce9cb38425c8d54a668ab3ab5dfe9ecac2"
+  "dataHash": "6c8a0a925c052508f2877abd776ecf85b8af3febdcab9ec8c1f594f3f3bc8bcd"
 }
