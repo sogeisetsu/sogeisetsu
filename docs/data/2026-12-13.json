@@ -3,7 +3,7 @@
   "windowStart": "2026-12-13T00:00:00+08:00",
   "windowEnd": "2026-12-14T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T08:51:13.660Z",
+  "generatedAt": "2026-12-13T10:51:13.147Z",
   "empty": false,
   "totals": {
     "commits": 35,
@@ -201,13 +201,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 15,
+      "automated": 16,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 15,
+  "automatedCommits": 16,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -386,34 +386,34 @@
   ],
   "ai": {
     "en": {
-      "headline": "35 own commits plus 15 automated, two releases, two discussions",
-      "summary": "**35 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 15 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work focused on `dsh-style-switcher`: localizing the plugin page with per-locale detail documents, improving Claude button legibility and the dark sidebar step, squaring the shell corner, and closing coverage gaps in the copy check. Documentation commits recorded LF conventions, bundle-local checks, desktop window chrome, three workflow rules, and live `rc.5` visual verification across four bundles. `dsh-summary` was corrected to cover directory references, while `dsh-files-show-hidden` received live `rc.5` verification notes. The user opened discussion #15461 in `deepseek-ai/deepseek-harness` about a Windows hidden title-bar overlay leaving a colour block above the conversation header, and joined discussion #8831 about large Markdown sidebar previews appearing to freeze the UI. No pull requests, issues, or reviews were recorded.",
+      "headline": "35 own commits plus 16 automated commits; two plugin releases published",
+      "summary": "**35 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 16 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work documented the LF convention and bundle-local checks, captured desktop window chrome and workflow rules from review, and recorded live `rc.5` visual passes for four bundles. Changes to `dsh-style-switcher` closed copy-check coverage gaps, localized the plugin page with per-locale detail documents, improved Claude button legibility and the dark sidebar step, and squared the shell corner. `dsh-summary` was updated to cover directory references and accurately describe the remaining gap. Releases `v0.6.2` and `v0.6.3` were published for `sogeisetsu/dsh-openchamber-plugins`. The user started discussion #15461, “Windows: hidden title-bar overlay leaves a visible colour block above the conversation header”, in `deepseek-ai/deepseek-harness`, and commented in discussion #8831 about the sidebar preview appearing to freeze when opening a large Markdown file.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.3",
-          "summary": "This snapshot adds the `dsh-style-switcher` 1.9.7 bundle with a Visual styles panel offering eighteen curated looks, independent light and dark selections, twelve bundled SIL OFL 1.1 webfont files, and five font roles with optional CJK fallbacks. Font choices mirror into the host settings, the heading role styles the conversation header title, code supports ligatures and weight overrides, and disabling custom fonts preserves saved selections. Each bundle version now has its own `dsh-<bundle>-v<version>` tag, while the other seven bundles remain unchanged from `v0.6.2`."
+          "summary": "This snapshot adds the `dsh-style-switcher` 1.9.7 bundle with a Visual styles panel offering eighteen curated looks, independent light and dark selections, twelve bundled SIL OFL 1.1 webfont files, and five font roles with optional CJK fallbacks. Each bundle version now has its own `dsh-<bundle>-v<version>` tag, while the other seven bundles keep their `v0.6.2` versions. Installation uses the packed tarball through the Plugin Manager or `plugin_manager` with `install_bundle`; Host routes require a DSH restart and Client-only edits require a page reload."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.2",
-          "summary": "This snapshot standardizes all settings explanations on a shared 16×16 help control with a `.5px` `border-l3` stroke, an `i` glyph, `cursor: help`, and keyboard focus support, and documents the specification in `AGENTS.md`. `dsh-model-favorites` 2.3.18 tints group names with `--dsw-alias-link`, `dsh-selection-reader` 0.4.10 handles aborted translations without an unhandled rejection, and `dsh-summary-command` 2.1.3 rejects attachments and inline file references while preserving ordinary mentions such as `@types/node`. `dsh-files-show-hidden` 0.1.4 was verified live on `0.2.2-rc.5` and now owns its locale disposer, while `dsh-collapse-long-user-messages` 0.1.8 removes a duplicated stylesheet block that overrode the shared info control."
+          "summary": "All settings explanations now use a shared 16×16 help control with a `.5px` `border-l3` stroke, an `i` glyph, `cursor: help`, and a keyboard focus ring, with the specification added to `AGENTS.md`. `dsh-model-favorites` 2.3.18 tints group names with `--dsw-alias-link`, `dsh-selection-reader` 0.4.10 handles the abort path so cancelled translations no longer log an unhandled rejection, and `dsh-summary-command` 2.1.3 rejects attachments and inline file references while preserving ordinary mentions such as `@types/node`. `dsh-files-show-hidden` 0.1.4 was verified live on `0.2.2-rc.5` and now owns its locale disposer, while `dsh-collapse-long-user-messages` 0.1.8 removed a duplicated stylesheet block that overrode the shared info control."
         }
       ]
     },
     "zh": {
-      "headline": "35 次本人提交，另有 15 次自动提交，发布两个版本并参与两场讨论",
-      "summary": "`sogeisetsu/dsh-openchamber-plugins` 完成 **35 次本人提交**，`sogeisetsu/sogeisetsu` 另有 15 次由 `github-actions[bot]` 自动提交。提交主要完善 `dsh-style-switcher`：为插件页增加按语言区分的详情文档，改进 Claude 按钮可读性与深色侧栏步骤，修正外壳圆角，并补齐复制检查自身的覆盖缺口。文档提交记录了 LF 约定、bundle 内检查、桌面窗口边框、三条工作流规则，以及四个 bundle 在 `rc.5` 上的实时视觉验证。`dsh-summary` 修正了对目录引用的处理，`dsh-files-show-hidden` 则补充了 `rc.5` 实时验证记录。用户发起了 `deepseek-ai/deepseek-harness` 讨论 #15461，指出 Windows 隐藏标题栏覆盖层在会话标题上方留下色块，并参与了讨论 #8831，讨论大型 Markdown 文件在侧栏预览中打开时界面看似冻结的问题。当天没有记录拉取请求、issue 或评审。",
+      "headline": "35 次本人提交，另有 16 次自动提交；发布两个插件版本",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 落地 **35 次本人提交**，`sogeisetsu/sogeisetsu` 另有 16 次由 `github-actions[bot]` 自动提交。提交记录了 LF 约定与 bundle 内部检查，整理评审中确认的桌面窗口外观和三条工作流规则，并记录四个 bundle 在 `rc.5` 上的实机视觉验证。`dsh-style-switcher` 补齐文案检查覆盖缺口，为插件页增加按语言区分的说明文档，改进 Claude 按钮可读性与深色侧栏步骤，并修正外壳圆角。`dsh-summary` 补充目录引用处理，并如实说明仍存在的差距。`sogeisetsu/dsh-openchamber-plugins` 发布了 `v0.6.2` 与 `v0.6.3`。用户在 `deepseek-ai/deepseek-harness` 发起了讨论 #15461“Windows: hidden title-bar overlay leaves a visible colour block above the conversation header”，并在讨论 #8831 中评论侧栏预览打开大型 Markdown 文件时界面看似卡死的问题。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.3",
-          "summary": "该快照新增 `dsh-style-switcher` 1.9.7 bundle，提供包含十八种精选外观、独立浅色与深色选择、十二个随附 SIL OFL 1.1 webfont 文件及五种字体角色的视觉样式面板，每种字体角色均可配置可选的 CJK 回退字体。字体选择会同步到宿主设置，标题角色会作用于会话标题，代码字体支持连字与字重覆盖，关闭自定义字体后仍保留已保存的选择。每个 bundle 版本现在都有独立的 `dsh-<bundle>-v<version>` 标签，其余七个 bundle 与 `v0.6.2` 保持一致。"
+          "summary": "本次快照新增 `dsh-style-switcher` 1.9.7 bundle，提供 Visual styles 面板，包含十八套精选外观、可独立选择的明暗主题、十二个随附的 SIL OFL 1.1 webfont 文件，以及支持可选 CJK 回退的五个字体角色。每个 bundle 版本现在都有独立的 `dsh-<bundle>-v<version>` 标签，其余七个 bundle 保持 `v0.6.2` 的版本。安装时通过 Plugin Manager 或 `plugin_manager` 的 `install_bundle` 使用打包 tarball；Host 路由需要重启 DSH，仅 Client 的改动需要刷新页面。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.2",
-          "summary": "该快照将所有设置说明统一为共享的 16×16 帮助控件，采用 `.5px` `border-l3` 描边、`i` 字形、`cursor: help` 与键盘焦点支持，并在 `AGENTS.md` 中记录规范。`dsh-model-favorites` 2.3.18 使用 `--dsw-alias-link` 为分组名称着色，`dsh-selection-reader` 0.4.10 处理中止翻译时不再产生未处理的 rejection，`dsh-summary-command` 2.1.3 拒绝附件和内联文件引用，同时保留 `@types/node` 等普通提及。`dsh-files-show-hidden` 0.1.4 已在 `0.2.2-rc.5` 上实时验证并自行管理 locale disposer，`dsh-collapse-long-user-messages` 0.1.8 则移除了覆盖共享帮助控件的重复样式块。"
+          "summary": "所有设置说明统一使用 16×16 的帮助控件，包含 `.5px` 的 `border-l3` 描边、`i` 字形、`cursor: help` 和键盘焦点环，并在 `AGENTS.md` 中补充了规格。`dsh-model-favorites` 2.3.18 使用 `--dsw-alias-link` 为分组名称着色，`dsh-selection-reader` 0.4.10 处理中止路径，取消翻译不再产生未处理的 rejection，`dsh-summary-command` 2.1.3 拒绝附件和内联文件引用，同时保留 `@types/node` 等普通提及。`dsh-files-show-hidden` 0.1.4 已在 `0.2.2-rc.5` 上实机验证并自行管理 locale disposer，`dsh-collapse-long-user-messages` 0.1.8 删除了覆盖共享帮助控件的重复样式块。"
         }
       ]
     }
@@ -421,5 +421,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "6c8a0a925c052508f2877abd776ecf85b8af3febdcab9ec8c1f594f3f3bc8bcd"
+  "dataHash": "4f8f2fb7737f9fb1dd8929948803aab9fd47113e0f0521be953e38aee7d7d583"
 }
