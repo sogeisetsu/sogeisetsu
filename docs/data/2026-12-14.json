@@ -3,10 +3,10 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T18:51:17.091Z",
+  "generatedAt": "2026-12-13T20:51:15.437Z",
   "empty": false,
   "totals": {
-    "commits": 13,
+    "commits": 37,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,129 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 13,
+      "count": 37,
       "own": true,
       "messages": [
+        {
+          "sha": "86e7ec7ccde6d3b7faa0b41fc5125674e18dffd7",
+          "message": "docs: sync versions and changelog for audit-fix bumps",
+          "ts": "2026-12-13T19:54:11Z"
+        },
+        {
+          "sha": "45894924d9fe0bd264c6d78463f6d0e5f699d45d",
+          "message": "refactor(summary-command): share token matcher and complete docs",
+          "ts": "2026-12-13T19:52:12Z"
+        },
+        {
+          "sha": "08f2374c6abc67c8561d67cf87a0dfaacec7261b",
+          "message": "refactor(style-switcher): drop dead font adjust branch",
+          "ts": "2026-12-13T19:50:15Z"
+        },
+        {
+          "sha": "72a3b4490a777cbb510681ad8321e96dcb61e958",
+          "message": "docs(selection-tools): correct stale counts routes and settings docs",
+          "ts": "2026-12-13T19:48:48Z"
+        },
+        {
+          "sha": "ceb64aaa259803b951a46b76948a08f1b5f91363",
+          "message": "refactor(model-favorites): share one stored-list parser",
+          "ts": "2026-12-13T19:45:21Z"
+        },
+        {
+          "sha": "439a632db5c084068427edee2bc5928f1c7c6458",
+          "message": "fix(mermaid): ship README in package and complete install docs",
+          "ts": "2026-12-13T19:43:58Z"
+        },
+        {
+          "sha": "278ffe34147e814dc43c76b84d1e3791a8cf2a68",
+          "message": "fix(markdown-table-to-clipboard): correct alignment comment and drop dead translate path",
+          "ts": "2026-12-13T19:42:40Z"
+        },
+        {
+          "sha": "b5a6568b307564ee2200760229963433c763b644",
+          "message": "docs(large-text-paste): add install section and align engines floor",
+          "ts": "2026-12-13T19:40:43Z"
+        },
+        {
+          "sha": "5a180fedd60b4514365225ec7dae9424cc60296d",
+          "message": "fix(git-operations): sync readme version and remove dead checks",
+          "ts": "2026-12-13T19:38:00Z"
+        },
+        {
+          "sha": "cb861cb5d9fcc4732606f9642fbf2d58938affe0",
+          "message": "docs(files-show-hidden): record user verification on 0.3.0-rc.1",
+          "ts": "2026-12-13T19:36:35Z"
+        },
+        {
+          "sha": "5a97bc896929196e8ec49e1e4bdf1c0c4a629954",
+          "message": "docs(files-show-hidden): align engines floor and verification record",
+          "ts": "2026-12-13T19:34:56Z"
+        },
+        {
+          "sha": "7a32bce728cc6e38b7dfef636720e47d6aa06529",
+          "message": "fix(composer-draft-refine): document retry path and dedupe locale lookup",
+          "ts": "2026-12-13T19:32:54Z"
+        },
+        {
+          "sha": "f5fe543ca2cbd40f2c81a1af75b95f37c9cac1f5",
+          "message": "docs(collapse): sync detail pages with shipped behavior",
+          "ts": "2026-12-13T19:31:31Z"
+        },
+        {
+          "sha": "227017cebaf7ac66577fec453f5d40137958083f",
+          "message": "fix(ai-rename): correct retry docs and drop dead variable",
+          "ts": "2026-12-13T19:29:22Z"
+        },
+        {
+          "sha": "b7d4a9b538aa1d05bfa01a8e433fdcb9eefd035e",
+          "message": "docs(readme): restructure around quick install and plugin catalog",
+          "ts": "2026-12-13T19:24:18Z"
+        },
+        {
+          "sha": "cf1091aad173a6f002e39b131a6d1b7d4a86556b",
+          "message": "docs(readme): use plain available status instead of packed install",
+          "ts": "2026-12-13T19:08:46Z"
+        },
+        {
+          "sha": "fd0a18f78e431dd96ebd14ec8a6560593a73e06b",
+          "message": "fix(release): launch npm through shell on Windows",
+          "ts": "2026-12-13T19:02:22Z"
+        },
+        {
+          "sha": "66251fa8ddc4aeb22032304f4bbb204988a25742",
+          "message": "docs(release): document NPM_TOKEN secret auth after EOTP finding",
+          "ts": "2026-12-13T18:41:48Z"
+        },
+        {
+          "sha": "0cf0c45f798ea9dbd21602bb83ef7721c7eef526",
+          "message": "feat(release): authenticate npm publish via NPM_TOKEN secret",
+          "ts": "2026-12-13T18:40:52Z"
+        },
+        {
+          "sha": "a8f3a36aeaa7685a066450d51742477561f13787",
+          "message": "docs(release): document npm publishing mechanism and prerequisites",
+          "ts": "2026-12-13T18:30:36Z"
+        },
+        {
+          "sha": "f53390f9c2edcab31d9138405cd12025dc7f9dd4",
+          "message": "feat(release): generate per-bundle npm install commands for release notes",
+          "ts": "2026-12-13T18:28:02Z"
+        },
+        {
+          "sha": "3521ee56645d70d10d44b9ab04a2d82e61195af5",
+          "message": "feat(release): publish changed bundles to npm on GitHub Release",
+          "ts": "2026-12-13T18:27:08Z"
+        },
+        {
+          "sha": "8651e55c22fb2589969f01de0df898742800b832",
+          "message": "chore(bundles): prepare manifests for npm publishing",
+          "ts": "2026-12-13T18:25:55Z"
+        },
+        {
+          "sha": "130ae0503a904698a7bddc5307d49634108f2756",
+          "message": "refactor(mermaid): rename npm package to scoped name",
+          "ts": "2026-12-13T18:24:07Z"
+        },
         {
           "sha": "49d0def7508000ff9ab65ac1863b6f5290a595ec",
           "message": "docs(changelog): cut v0.7.2 release entry",
@@ -91,13 +211,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 2,
+      "automated": 4,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 2,
+  "automatedCommits": 4,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -245,24 +365,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "13 own commits plus 2 automated commits",
-      "summary": "**13 own commits** were made in `sogeisetsu/dsh-openchamber-plugins`, plus 2 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. Work added the `dsh-composer-draft-refine` bundle scaffold and host rewrite route, a composer sparkle button with one-click undo, and the `slots inject` declaration needed for client application. The plugin was documented in the README, changelog, and backlog, then marked delivered after a packed install and user verification following restart. A separate fix moved the steering toggle for collapsed long user messages under the bubble and above the clock row, with the change recorded in the changelog. The changelog also recorded the Markdown table copy plugin under Unreleased and cut the `v0.7.2` release entry. No pull requests, issues, or reviews were recorded.",
+      "headline": "37 own commits plus 4 automated commits",
+      "summary": "**37** own commits landed in `sogeisetsu/dsh-openchamber-plugins`, plus 4 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs, shared token matching in `summary-command`, removed dead branches from `style-switcher` and `markdown-table-to-clipboard`, and unified stored-list parsing for `model-favorites`. Documentation fixes covered stale route and settings counts in `selection-tools`, installation guidance for `large-text-paste`, the `mermaid` README and install steps, and the `git-operations` README version. The `files-show-hidden` notes recorded user verification on `0.3.0-rc.1`. The `v0.7.2` release added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles, updated `dsh-collapse-long-user-messages`, and declared the `dsh.engines.dsh` floor for `dsh-git-operations` and `dsh-mermaid`. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "The release added `dsh-markdown-table-to-clipboard` 0.1.1, which decorates rendered Markdown tables in assistant replies with a copy button that preserves links and marked alignment, while leaving reasoning and tool-result tables undecorated. It also added `dsh-composer-draft-refine` 0.1.1, whose sparkle button asks the session model to rewrite a plain-text draft, replaces it in place with one-click undo, discards results if the draft changed during the call, refuses drafts with reference chips, and never sends the draft or touches attachments. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and places the Show more control under the bubble above the clock/copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 were manifest-only updates declaring `dsh.engines.dsh`."
+          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to rendered Markdown tables in assistant replies while preserving links and marked alignment, and `dsh-composer-draft-refine` 0.1.1, which rewrites plain-text drafts via the session model with one-click undo and discards results if the draft changed. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and repositions the Show more control above the clock and copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 were manifest-only updates declaring `dsh.engines.dsh`, naming Hosts below `0.3.0-rc.1` even though that floor is not enforced at install time."
         }
       ]
     },
     "zh": {
-      "headline": "13 次本人提交，另有 2 次自动提交",
-      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 完成 **13 次本人提交**，另有 2 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。改动新增了 `dsh-composer-draft-refine` 插件脚手架与宿主重写路由、输入框旁的星光按钮及一键撤销，并声明 `slots inject` 以便客户端应用。插件随后被写入 README、变更日志和待办清单，并在打包安装及重启后经用户验证后标记为已交付。另一项修复将折叠长用户消息的引导开关移到气泡下方、时钟行上方，相关变更已记录在变更日志中。变更日志还把 Markdown 表格复制插件记入 Unreleased，并补充了 `v0.7.2` 发布条目。当天没有拉取请求、issue 或评审记录。",
+      "headline": "37 次本人提交，另有 4 次自动提交",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 完成 **37** 次本人提交，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 4 次。提交内容包括同步版本与变更日志、让 `summary-command` 共用令牌匹配逻辑、移除 `style-switcher` 与 `markdown-table-to-clipboard` 的无效分支，以及统一 `model-favorites` 的收藏列表解析。文档方面修正了 `selection-tools` 中过时的路由与设置计数，补充 `large-text-paste` 安装说明、`mermaid` README 与安装步骤，并同步 `git-operations` README 版本。`files-show-hidden` 文档记录了用户在 `0.3.0-rc.1` 上的验证结果。`v0.7.2` 发布新增 `dsh-markdown-table-to-clipboard` 与 `dsh-composer-draft-refine` 两个捆绑包，更新 `dsh-collapse-long-user-messages`，并为 `dsh-git-operations` 与 `dsh-mermaid` 声明 `dsh.engines.dsh` 版本下限。当天没有拉取请求、issue 或评审记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，可保留链接和渲染器标记的对齐方式，且不装饰推理与工具结果表格。还新增 `dsh-composer-draft-refine` 0.1.1，其星光按钮会调用会话模型重写纯文本草稿并原地替换，支持一键撤销；若调用期间草稿发生变化则丢弃结果，带引用标签的草稿会被拒绝，且不会发送草稿或改动附件。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡，并将“显示更多”控件置于气泡下方、时钟与复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 仅更新清单，声明 `dsh.engines.dsh`。"
+          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，保留链接与标记的对齐；并新增 `dsh-composer-draft-refine` 0.1.1，通过当前会话模型改写纯文本草稿，支持一键撤销，若调用期间草稿变化则丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡，并将 Show more 控件重新置于时钟与复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 仅更新清单，声明 `dsh.engines.dsh`，标出低于 `0.3.0-rc.1` 的 Host，尽管安装时并不强制该下限。"
         }
       ]
     }
@@ -270,5 +390,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "b8817f94200455e12ecd163f8ffd8565fd0a75704ed7f98809e742f6edebe86c"
+  "dataHash": "0f7d2f38ca9c6dd3a4c80de426acfe75e14d27bfaa20dd085464cb0cbddbb117"
 }
