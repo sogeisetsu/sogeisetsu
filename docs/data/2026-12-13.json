@@ -3,10 +3,10 @@
   "windowStart": "2026-12-13T00:00:00+08:00",
   "windowEnd": "2026-12-14T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T13:36:19.725Z",
+  "generatedAt": "2026-12-13T14:51:19.901Z",
   "empty": false,
   "totals": {
-    "commits": 80,
+    "commits": 84,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,24 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 74,
+      "count": 77,
       "own": true,
       "messages": [
+        {
+          "sha": "0857ef250299c885da8048d63370d146c98fe993",
+          "message": "docs: list the committed Chinese changelog in the layout block",
+          "ts": "2026-12-13T13:44:01Z"
+        },
+        {
+          "sha": "7ba3c265a54b0d1e18840b7f43cbcc061dc37e0c",
+          "message": "docs: add the Chinese changelog, a fourth sync pair, and the mandatory-update rule",
+          "ts": "2026-12-13T13:42:50Z"
+        },
+        {
+          "sha": "8acbd9199a9eb1f6b1779b48fe29c964877a9d2c",
+          "message": "docs: add a repository CHANGELOG index of per-release bundle versions",
+          "ts": "2026-12-13T13:38:43Z"
+        },
         {
           "sha": "62591cf60173e28491647327961ca19b77628f8e",
           "message": "docs(git-operations): state only what the engine probe showed",
@@ -431,17 +446,31 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "e34746a9af3afb6fa84fa9624c894e1535994c0b",
+          "message": "docs(knowledge): 收录 DSH MCP 0.3.0 新写法、凭据传输与排障",
+          "ts": "2026-12-13T13:53:29Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 20,
+      "automated": 21,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 20,
+  "automatedCommits": 21,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -644,64 +673,64 @@
   ],
   "ai": {
     "en": {
-      "headline": "80 commits, 5 releases, 2 discussions",
-      "summary": "**80 commits** were recorded, with 74 own commits in `sogeisetsu/dsh-openchamber-plugins` and 6 in `sogeisetsu/subagent-preset-select`, plus 20 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The plugin work adopted `dsh-mermaid` and `dsh-git-operations`, renamed the git bundle, added read-only `check-ignore` and `branch --all` queries, and restored the model menu pane and long-message clamp for DSH 0.3.0. The preset work fixed `lead` loading by declaring both `tool-document` and `tool-office`, and moved preset grouping from the removed footer slot to a Session panel activity. Five releases were published: `v0.6.2`, `v0.6.3`, `v0.7.0`, and `v0.7.1` for `sogeisetsu/dsh-openchamber-plugins`, plus `v1.9.0` for `sogeisetsu/subagent-preset-select`. The user started discussion #15461, “Windows: hidden title-bar overlay leaves a visible colour block above the conversation header”, in `deepseek-ai/deepseek-harness`, and joined discussion #8831, “[Bug] Opening a large Markdown file in sidebar preview appears to freeze the UI”, which has 2 comments. No pull requests, issues, or reviews were recorded.",
+      "headline": "84 own commits plus 21 automated commits and five releases",
+      "summary": "**84 own commits** were recorded, plus 21 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. Work centered on `sogeisetsu/dsh-openchamber-plugins`, where 77 commits adopted `dsh-mermaid` and `dsh-git-operations`, added Chinese changelogs and release indexes, declared `engines.dsh`, and fixed model-menu and long-message folding compatibility. `sogeisetsu/subagent-preset-select` received 6 commits for the `v1.9.0` release, including the `lead` preset fix for renamed Office/document tools and a Session panel activity replacing the removed footer slot. `sogeisetsu/opencode-agent-sandbox` received 1 documentation commit covering DSH MCP 0.3.0 usage, credential transfer, and troubleshooting. Five releases were published: `v0.6.2`, `v0.6.3`, `v0.7.0`, and `v0.7.1` for `sogeisetsu/dsh-openchamber-plugins`, plus `v1.9.0` for `sogeisetsu/subagent-preset-select`. The user started discussion #15461, “Windows: hidden title-bar overlay leaves a visible colour block above the conversation header”, in `deepseek-ai/deepseek-harness`, and joined discussion #8831 about the sidebar Markdown preview appearing to freeze the UI.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.1",
-          "summary": "This compatibility release targets DSH `0.3.0-rc.1`. `dsh-model-favorites` 2.4.2 now declares and renders the `conversation.input.model.pane` child seat with `locked`, `dismiss`, and `reportFailure` controls, while `dsh-collapse-long-user-messages` 0.1.10 forces `display` with `!important` so the clamp works against the inline `display:contents` anchor and falls back to `data-slot-factory` for text lookup. Both bundles now require `engines.dsh` `>=0.3.0-rc.1`, and the notes document both failure modes in `docs/`."
+          "summary": "This DSH 0.3.0 compatibility release updates `dsh-model-favorites` to 2.4.2 by declaring and rendering the keyed `conversation.input.model.pane` with `locked`, `dismiss`, and `reportFailure` controls. It updates `dsh-collapse-long-user-messages` to 0.1.10 so the clamp and expanded reset use `display` with `!important`, with a fallback to the anchor's `data-slot-factory` attribute. Both bundles now require `engines.dsh` `>=0.3.0-rc.1`, and the failure modes are documented in `docs/`."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.9.0",
-          "summary": "The `lead` preset now declares both `tool-document` and `tool-office` and disables the absent package through a read-only probe, so a missing module no longer breaks preset loading. Preset grouping moved from the removed `conversation.session.header.actions.subagent.footer` slot to a Session panel activity listing each preset id with its subagent count and names on hover. The release adds `docs/Knowledge/dsh-session-panel-activities.md`, updates `README.md`, `AGENTS.md`, and `docs/Knowledge/`, and requires a full restart of DeepSeek Harness plus a new session to see the changes."
+          "summary": "This release fixes the `lead` preset after DSH renamed `@deepseek-ai/dsh-tool-office` to `@deepseek-ai/dsh-tool-document`; both rows are declared and the absent package is disabled through a read-only probe. It replaces the removed `conversation.session.header.actions.subagent.footer` slot with a Session panel activity listing each preset's ID, subagent count, and child-session names. The release also updates `README.md`, `AGENTS.md`, and `docs/Knowledge/`, including the new `docs/Knowledge/dsh-session-panel-activities.md`, and requires restarting DeepSeek Harness and opening a new session to see the changes."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.0",
-          "summary": "This release ships ten installable bundles and adopts `dsh-git-operations` 1.4.1, with workspace-write git operations and the `git-usage-report` skill, plus `dsh-mermaid` 1.0.0, which renders Mermaid fences with DSH-token themes, zoom, and SVG/PNG export. `dsh-selection-tools` 0.5.25 adds staged quote comments above the composer, file paths from Markdown preview comments, and an empty-input Enter that steers the running queue. Every plugin page gains a bilingual detail document, and the `dsh-selection-tools` icon was redrawn."
+          "summary": "This release ships ten bundles, including the renamed `dsh-selection-tools`, which adds staged quote comments above the composer, file-path context from Markdown previews, and Enter-based queue steering. It adopts `dsh-git-operations` for workspace-write Git operations and the `git-usage-report` skill, and `dsh-mermaid` for themed Mermaid diagrams with zoom and SVG/PNG export. Plugin pages now include bilingual detail documents, and the `dsh-selection-tools` icon was redrawn."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.3",
-          "summary": "The collection adds `dsh-style-switcher` 1.9.7, a Visual styles panel with eighteen looks, independent light and dark picks, twelve bundled SIL OFL 1.1 fonts, and five font roles that mirror into host font settings. Each bundle's current version also receives its own `dsh-<bundle>-v<version>` tag for individual checkout or reference. The other seven bundles keep their `v0.6.2` versions and behaviour, and all bundles were exercised on DSH `0.2.2-rc.5`."
+          "summary": "This snapshot adds `dsh-style-switcher` 1.9.7, a Visual styles panel with eighteen looks, independent light and dark choices, twelve bundled fonts, and five font roles that mirror into host settings. Each bundle's current version also receives its own `dsh-<bundle>-v<version>` tag for individual checkout or reference. The other seven bundles retain their `v0.6.2` versions and behavior."
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.2",
-          "summary": "All settings explanations now use a shared 16×16 ring info control with an `i` glyph, `cursor: help`, and a keyboard focus ring, documented in `AGENTS.md`. `dsh-model-favorites` 2.3.18 tints group names with `--dsw-alias-link` while keeping grips and chevrons neutral. `dsh-selection-reader` 0.4.10 marks the abort-path promise handled to stop an unhandled rejection, and `dsh-summary-command` 2.1.3 refuses attachments and inline file references with a localized message."
+          "summary": "This snapshot standardizes settings explanations on a shared 16×16 help control with a focus ring and documents the specification in `AGENTS.md`. `dsh-model-favorites` 2.3.18 tints group names with `--dsw-alias-link`, while `dsh-selection-reader` 0.4.10 handles the abort path so cancelled translations do not log an unhandled rejection. `dsh-summary-command` 2.1.3 rejects both attachments and inline file references with localized messages."
         }
       ]
     },
     "zh": {
-      "headline": "80 次提交，5 个版本发布，2 条讨论",
-      "summary": "当天记录 **80 次提交**，其中 `sogeisetsu/dsh-openchamber-plugins` 有 74 次本人提交，`sogeisetsu/subagent-preset-select` 有 6 次，另有 `sogeisetsu/sogeisetsu` 中由 `github-actions[bot]` 完成的 20 次自动提交。插件方面，仓库纳入了 `dsh-mermaid` 与 `dsh-git-operations`，重命名 git bundle，新增只读的 `check-ignore` 与 `branch --all` 查询，并针对 DSH 0.3.0 恢复模型菜单面板与长消息折叠。预设方面，`lead` 同时声明 `tool-document` 与 `tool-office` 以修复加载失败，并把预设分组从已移除的页脚槽迁移到会话面板活动。当天发布 5 个版本：`sogeisetsu/dsh-openchamber-plugins` 的 `v0.6.2`、`v0.6.3`、`v0.7.0`、`v0.7.1`，以及 `sogeisetsu/subagent-preset-select` 的 `v1.9.0`。用户在 `deepseek-ai/deepseek-harness` 发起了讨论 #15461“Windows: hidden title-bar overlay leaves a visible colour block above the conversation header”，并参与了有 2 条评论的讨论 #8831“[Bug] Opening a large Markdown file in sidebar preview appears to freeze the UI”。当天没有记录拉取请求、issue 或评审。",
+      "headline": "84 次本人提交，另有 21 次自动提交，并发布五个版本",
+      "summary": "当天记录了 **84 次本人提交**，另有 21 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。主要工作集中在 `sogeisetsu/dsh-openchamber-plugins`，77 次提交完成了 `dsh-mermaid` 与 `dsh-git-operations` 的收录、中文变更日志与版本索引、`engines.dsh` 声明，以及模型菜单和长消息折叠的兼容性修复。`sogeisetsu/subagent-preset-select` 有 6 次提交，发布 `v1.9.0`，修复 `lead` 预设对改名后 Office/document 工具的引用，并以会话面板活动替代已移除的页脚槽。`sogeisetsu/opencode-agent-sandbox` 有 1 次文档提交，介绍 DSH MCP 0.3.0 新写法、凭据传输与排障。当天发布五个版本：`sogeisetsu/dsh-openchamber-plugins` 的 `v0.6.2`、`v0.6.3`、`v0.7.0`、`v0.7.1`，以及 `sogeisetsu/subagent-preset-select` 的 `v1.9.0`。本人在 `deepseek-ai/deepseek-harness` 发起了讨论 #15461“Windows: hidden title-bar overlay leaves a visible colour block above the conversation header”，并参与了讨论 #8831 中侧边栏 Markdown 预览看似卡住的问题。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.1",
-          "summary": "该兼容版本面向 DSH `0.3.0-rc.1`。`dsh-model-favorites` 2.4.2 现在声明并渲染 `conversation.input.model.pane` 子席位，提供 `locked`、`dismiss` 与 `reportFailure` 控件；`dsh-collapse-long-user-messages` 0.1.10 用 `!important` 强制设置 `display`，使折叠在行内 `display:contents` 锚点下生效，并通过 `data-slot-factory` 回退查找文本。两个 bundle 的 `engines.dsh` 均改为 `>=0.3.0-rc.1`，发布说明还在 `docs/` 中记录了这两种失效模式。"
+          "summary": "该 DSH 0.3.0 兼容版本将 `dsh-model-favorites` 更新至 2.4.2，声明并渲染带 `locked`、`dismiss`、`reportFailure` 控件的键控 `conversation.input.model.pane`。`dsh-collapse-long-user-messages` 更新至 0.1.10，折叠与展开重置均使用带 `!important` 的 `display`，并回退读取锚点的 `data-slot-factory` 属性。两个 bundle 的 `engines.dsh` 下限均为 `>=0.3.0-rc.1`，相关失效模式已记录在 `docs/`。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.9.0",
-          "summary": "`lead` 预设现在同时声明 `tool-document` 与 `tool-office`，并通过只读探测禁用未安装的包，缺失模块不再导致预设加载失败。预设分组从已移除的 `conversation.session.header.actions.subagent.footer` 槽迁移到会话面板活动，逐行显示预设 id 与子智能体数量，悬停时列出该组子会话名称。该版本新增 `docs/Knowledge/dsh-session-panel-activities.md`，更新 `README.md`、`AGENTS.md` 与 `docs/Knowledge/`，并要求完全重启 DeepSeek Harness 并开启新会话才能看到变化。"
+          "summary": "该版本修复 DSH 将 `@deepseek-ai/dsh-tool-office` 改名为 `@deepseek-ai/dsh-tool-document` 后 `lead` 预设加载失败的问题；两行均被声明，并通过只读探测禁用本机缺失的包。它以会话面板活动替代已移除的 `conversation.session.header.actions.subagent.footer` 槽，展示各预设 ID、子智能体数量及子会话名称。`README.md`、`AGENTS.md` 与 `docs/Knowledge/` 也已同步，包括新增的 `docs/Knowledge/dsh-session-panel-activities.md`；需重启 DeepSeek Harness 并新建会话才能看到变更。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.0",
-          "summary": "该版本提供 10 个可安装 bundle，并纳入 `dsh-git-operations` 1.4.1，支持工作区写入的 git 操作与 `git-usage-report` 技能，以及 `dsh-mermaid` 1.0.0，可按 DSH 令牌主题渲染 Mermaid 图并支持缩放与 SVG/PNG 导出。`dsh-selection-tools` 0.5.25 新增在输入框上方暂存的引用评论、从 Markdown 预览评论带入文件路径，以及空输入 Enter 引导运行中队列。每个插件页面都新增双语详情文档，`dsh-selection-tools` 图标也已重绘。"
+          "summary": "该版本发布十个 bundle，其中更名后的 `dsh-selection-tools` 新增在输入框上方暂存的引用评论、Markdown 预览中的文件路径上下文，以及基于 Enter 的队列引导。它收录了提供工作区写入 Git 操作和 `git-usage-report` 技能的 `dsh-git-operations`，以及支持按 DSH token 着色、缩放和 SVG/PNG 导出的 `dsh-mermaid`。插件页面现附双语说明文档，`dsh-selection-tools` 图标也已重绘。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.3",
-          "summary": "插件集合新增 `dsh-style-switcher` 1.9.7，提供可视化样式面板，含 18 种外观、独立浅色与深色选择、12 个内置 SIL OFL 1.1 字体和 5 种字体角色，并同步到宿主字体设置。每个 bundle 的当前版本还获得独立的 `dsh-<bundle>-v<version>` 标签，便于单独检出或引用。其余 7 个 bundle 保持 `v0.6.2` 的版本与行为，全部 bundle 均在 DSH `0.2.2-rc.5` 上验证。"
+          "summary": "该快照新增 `dsh-style-switcher` 1.9.7，提供十八种外观、独立明暗选择、十二种内置字体和五种字体角色，并同步到宿主设置。每个 bundle 的当前版本还获得独立的 `dsh-<bundle>-v<version>` 标签，便于单独检出或引用。其余七个 bundle 保持 `v0.6.2` 的版本与行为。"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.6.2",
-          "summary": "所有设置说明统一使用 16×16 环形信息控件，含 `i` 字形、`cursor: help` 与键盘焦点环，并在 `AGENTS.md` 中记录。`dsh-model-favorites` 2.3.18 使用 `--dsw-alias-link` 为分组名称着色，手柄与箭头保持中性。`dsh-selection-reader` 0.4.10 在中止路径上标记 promise 已处理以消除未处理的拒绝，`dsh-summary-command` 2.1.3 则以本地化消息拒绝附件和内联文件引用。"
+          "summary": "该快照将设置说明统一为带焦点环的 16×16 帮助控件，并在 `AGENTS.md` 中记录规范。`dsh-model-favorites` 2.3.18 使用 `--dsw-alias-link` 为分组名称着色，`dsh-selection-reader` 0.4.10 处理中止路径，避免取消翻译时出现未处理的拒绝。`dsh-summary-command` 2.1.3 会以本地化消息拒绝附件和内联文件引用。"
         }
       ]
     }
@@ -709,5 +738,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "bf5e4807673b892ac6cbbc99592de1f87669c9b9e4190ceacdaf75c21846999a"
+  "dataHash": "86653360f6b9a03f7a26b7f2e4d65cecb88b9b86c023eb270cde28c3e73c79f6"
 }
