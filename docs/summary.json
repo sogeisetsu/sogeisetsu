@@ -1,22 +1,21 @@
 {
-  "windowStart": "2026-11-13",
-  "windowEnd": "2026-12-12",
+  "windowStart": "2026-11-14",
+  "windowEnd": "2026-12-13",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T05:35:32.810Z",
+  "generatedAt": "2026-12-13T16:52:09.741Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 298,
+    "commits": 384,
     "prs": 1,
     "issues": 0,
     "reviews": 0
   },
-  "automatedCommits": 528,
+  "automatedCommits": 534,
   "sources": {
-    "2026-11-13": "daily",
     "2026-11-14": "daily",
     "2026-11-15": "daily",
     "2026-11-16": "daily",
@@ -45,33 +44,34 @@
     "2026-12-09": "daily",
     "2026-12-10": "daily",
     "2026-12-11": "daily",
-    "2026-12-12": "daily"
+    "2026-12-12": "daily",
+    "2026-12-13": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "b10daf08ab57903c254882b437b203f4c054823a4f2025236775dd3fed28e30f",
+  "dataHash": "1c3ae7cdc82e9ad09660d9b84bf866b73aeebff3d343948c238842c203e4edf8",
   "repos": [
     {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "commits": 122,
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "commits": 192,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 13
+      "releases": 7
     },
     {
-      "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "commits": 110,
+      "repo": "sogeisetsu/subagent-preset-select",
+      "commits": 128,
       "automated": 0,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
-      "releases": 3
+      "releases": 14
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 52,
+      "commits": 50,
       "automated": 0,
       "prs": 1,
       "issues": 0,
@@ -81,7 +81,7 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 14,
-      "automated": 528,
+      "automated": 534,
       "prs": 0,
       "issues": 0,
       "reviews": 0,

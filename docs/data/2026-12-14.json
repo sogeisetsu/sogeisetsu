@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-14",
+  "windowStart": "2026-12-14T00:00:00+08:00",
+  "windowEnd": "2026-12-15T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-12-13T16:52:06.024Z",
+  "empty": false,
+  "totals": {
+    "commits": 4,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "7c55cfe7ec475d8f557eb4120ef1a8af28d15309",
+          "message": "docs(changelog): record markdown table copy plugin in Unreleased",
+          "ts": "2026-12-13T16:19:38Z"
+        },
+        {
+          "sha": "f29632065958abde23c67e5ce821e380b2708d63",
+          "message": "docs(markdown-table-to-clipboard): mark plugin delivered",
+          "ts": "2026-12-13T16:16:05Z"
+        },
+        {
+          "sha": "0e597acb898726ee3909b48053d2e57941a67800",
+          "message": "fix(markdown-table-to-clipboard): show copy hint on button hover",
+          "ts": "2026-12-13T16:13:59Z"
+        },
+        {
+          "sha": "1f7fcfbb39040d1e082d8929be23eccdfea30d4c",
+          "message": "feat(markdown-table-to-clipboard): add assistant table copy button plugin",
+          "ts": "2026-12-13T16:07:14Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [],
+  "ai": {
+    "en": {
+      "headline": "4 own commits added a markdown table copy plugin",
+      "summary": "**4 own commits** were made in `sogeisetsu/dsh-openchamber-plugins`, with no automated commits. The work added a `markdown-table-to-clipboard` assistant plugin that provides a table copy button. A follow-up change made the button show a copy hint on hover. The plugin was then marked as delivered, and the changelog recorded it under Unreleased. No pull requests, issues, reviews, releases, or discussions were recorded for the day.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "4 次本人提交新增 Markdown 表格复制插件",
+      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 完成 **4 次本人提交**，无自动提交。此次工作新增了 `markdown-table-to-clipboard` 助手插件，提供表格复制按钮。后续改动让按钮在悬停时显示复制提示。插件随后被标记为已交付，变更日志也将其记录在 Unreleased 项下。当天没有记录拉取请求、issue、评审、发布或讨论。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
+  "aiFailure": null,
+  "dataHash": "9e4a83ed9788703f5518a7dd1be90597530f39377f500be71d05ea76d45ac13e"
+}
