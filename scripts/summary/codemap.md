@@ -4,7 +4,7 @@
 「近 30 天 GitHub 活动 AI 总结」这条线：站在 `scripts/daily/` 引擎之上，把最近 30 个已定稿 +08 自然日的日报/回填数据聚合成一个窗口，产出三件产物 —— `docs/summary.json`（结构化真相源）、`docs/summary.html`（完整总结页）、`docs/index.html` 顶部的总结卡片片段。核心不变式：**确定数字（totals / automatedCommits / 每仓库数字）全部由代码求和，AI 只叙述、不计算**；模型输出经严格校验后才落盘，URL 一律由校验器从真实数据注入，模型永远写不出链接。
 
 文件分工：
-- `index.mjs` —— 编排器：聚合 → 去重判断 → AI（含校验重试）→ 写站点产物；含 `--force / --dry-run / --no-ai / --rerender / --sync` 五个开关（`--sync` 重算窗口数字、沿用旧叙述、不调 provider）
+- `index.mjs` —— 编排器：聚合 → 去重判断 → AI（含校验重试）→ 写站点产物；含 `--force / --dry-run / --no-ai / --rerender / --sync` 五个开关（`--sync` 只按已有 summary.json 自己的窗口重算数字、沿用同窗口旧叙述、不调 provider，绝不把窗口前移）
 - `collect.mjs` —— 窗口聚合 `collectSummaryData()` + 校验白名单构建 `buildItemIndex()`
 - `prompt.mjs` —— 英文 system prompt（含 JSON schema 与硬规则）、user prompt 压缩、按失败原因的纠正反馈 `summaryFeedback()`
 - `validate-summary.mjs` —— AI 输出同步校验器 `validateSummary()`：白名单命中 / 禁令 / 截断 / URL 注入
@@ -28,7 +28,7 @@
 ## Flow
 1. **进入**：`index.mjs main()` → `collectSummaryData({ username })` 逐日读 `docs/data/<date>.json`（缺失则试 `data/backfill/<date>.json`，再缺失记入 `missing`），`normalizeDay()` 补齐缺段，累加 totals、合并 commits/items、统计每仓库数字，产出 `{ windowStart/End, missing, totals, automatedCommits, sources, backfilled, backfillLimits, daily, aiPayload, dataHash }`。
 2. **去重判断**：读已存 `docs/summary.json`；`dataHash` 相同且非 `--force` 且已有叙述 → 跳过 AI 与写入（无变化跳过）。`missingAi`（hash 同但上一次没拿到叙述）例外：仍重试 AI，与日报 missingAi 逻辑对齐。
-3. **AI 前置门**：`--no-ai` / `--sync` 或 `hasAnyActivity()` 判定窗口无可叙述活动（空跑日）→ 跳过 AI；若窗口未变且已有叙述则沿用，**`--sync` 即使窗口变了也沿用旧叙述**（只重算数字，不调 provider）。日报线每轮补录定稿日后由 `.github/workflows/update-daily-report.yml` 调 `--sync`，否则「summary.totals = 逐日 Σ」门禁会因补录的新提交变红、把日报发布整个挡住（2026-11-28 实证）。
+3. **AI 前置门**：`--no-ai` / `--sync` 或 `hasAnyActivity()` 判定窗口无可叙述活动（空跑日）→ 跳过 AI；若窗口未变且已有叙述则沿用。**`--sync` 只对齐已有 summary.json 自己的窗口数字（`summaryJsonWindow(existing)`）、不随日期前移窗口，沿用旧叙述的前提是窗口相同**：旧行为在 +08 零点后把新窗口 + 旧叙述 + 新 dataHash 一起落盘，次日 summary cron 因 dataHash 相同永久早退，旧叙述（如 pixel-logo-toolkit / 12 个仓库）就一直留在页面上（2026-12 实证）。日报线每轮补录定稿日后由 `.github/workflows/update-daily-report.yml` 调 `--sync`，否则「summary.totals = 逐日 Σ」门禁会因补录的新提交变红、把日报发布整个挡住（2026-11-28 实证）。
 4. **AI 段**：`buildItemIndex(collected.daily)` 建白名单 → `buildSummaryPrompts({ collected })` 把 `aiPayload` 压成 user prompt → `generateStructured({ system, user, validate, providers: providersForLane("summary"), feedback: summaryFeedback })`（链 = `config/providers.json` 的 `lanes.summary`，现状只有 deepseek；商汤腿已下线，总结线不设 lane 预算）。校验失败经 `summaryFeedback` 转成纠正提示重试。
 5. **状态转移（AI 结果）**：
    - 成功 → `ai = res.value`

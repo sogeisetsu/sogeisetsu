@@ -72,7 +72,8 @@ jobs:
       # 日报每轮都会重取「昨天」定稿日：新仓库 / 历史漏采被补录时，那天的提交数会变，
       # 而 summary.json 只在自己的 cron 里重算 —— verify 的「summary.totals = 逐日 Σ」
       # 会因此变红，日报连续多轮不发布（2026-11-28 实证）。这里在生成后立刻按当前
-      # docs/data ∪ data/backfill 重算总结窗口与数字，沿用已有叙述、不调任何 provider。
+      # docs/data ∪ data/backfill 重算「已有总结自己的窗口」的数字，沿用同窗口叙述、不调任何 provider。
+      # 不随 +08 零点把窗口前移：窗口换了就等 update-summary.yml 重新生成叙述，避免旧叙述卡死。
       # 数字没变时 --sync 自行跳过，不会制造噪声提交。
       - name: 同步总结数字（定稿日补录后）
         run: node scripts/summary/index.mjs --sync
