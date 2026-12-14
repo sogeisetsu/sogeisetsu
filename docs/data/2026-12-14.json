@@ -3,7 +3,7 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-13T23:52:13.679Z",
+  "generatedAt": "2026-12-14T00:51:15.724Z",
   "empty": false,
   "totals": {
     "commits": 37,
@@ -211,13 +211,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 8,
+      "automated": 10,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 8,
+  "automatedCommits": 10,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -365,24 +365,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "37 own commits plus 8 automated commits",
-      "summary": "**37** own commits landed in `sogeisetsu/dsh-openchamber-plugins`, plus 8 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs, shared token matching and stored-list parsing, removed dead font-adjust and translation paths, and corrected documentation for selection tools, large-text paste, git operations, and hidden-file display. Fixes also shipped the Mermaid README in its package, completed install documentation, and corrected the Markdown table clipboard alignment comment. The release `v0.7.2` added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles, updated `dsh-collapse-long-user-messages`, and declared the `dsh.engines.dsh` manifest field for `dsh-git-operations` and `dsh-mermaid`. No pull requests, issues, or reviews were recorded.",
+      "headline": "37 own commits plus 10 automated commits",
+      "summary": "**37 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 10 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs for audit fixes, shared token matching in `summary-command`, and consolidated stored-list parsing for `model-favorites`. It also removed dead code from `style-switcher` and `markdown-table-to-clipboard`, corrected stale route and settings counts in `selection-tools`, and added installation guidance for `large-text-paste`. Packaging fixes shipped the `mermaid` README and install documentation, aligned `git-operations` README versions, and recorded user verification for `files-show-hidden` on `0.3.0-rc.1`. The `v0.7.2` release added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles and updated several existing bundles. No pull requests, issues, or reviews were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to rendered Markdown tables in assistant replies while preserving links and marked alignment, and `dsh-composer-draft-refine` 0.1.1, which rewrites plain-text drafts through the session model with one-click undo and discards results if the draft changed. `dsh-collapse-long-user-messages` 0.1.12 folds echoed question bubbles and repositions the Show more control above the clock and copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 added the `dsh.engines.dsh` manifest declaration naming Host versions below `0.3.0-rc.1`."
+          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to rendered Markdown tables in assistant replies while preserving links and marked alignment, and `dsh-composer-draft-refine` 0.1.1, which rewrites plain-text drafts through the session model with one-click undo and discards results if the draft changed. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answers and repositions the Show more control, while `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 declare the `dsh.engines.dsh` host floor in their manifests. The notes also list the twelve bundled plugins and their versions, plus `pnpm pack` installation via `dsh plugin --profile <profile> add <downloaded .tgz>`."
         }
       ]
     },
     "zh": {
-      "headline": "37 次本人提交，另有 8 次自动提交",
-      "summary": "`sogeisetsu/dsh-openchamber-plugins` 完成 **37** 次本人提交，`sogeisetsu/sogeisetsu` 另有 8 次由 `github-actions[bot]` 自动提交。改动包括同步版本与变更日志、复用令牌匹配器和存储列表解析器、移除无效的字体调整与翻译分支，并修正选择工具、大文本粘贴、Git 操作和隐藏文件显示的文档。修复内容还涵盖在 Mermaid 包中附带 README、补全安装说明，以及更正 Markdown 表格剪贴板的对齐注释。发布 `v0.7.2` 新增 `dsh-markdown-table-to-clipboard` 和 `dsh-composer-draft-refine` 两个插件包，更新 `dsh-collapse-long-user-messages`，并为 `dsh-git-operations` 与 `dsh-mermaid` 声明 `dsh.engines.dsh` 清单字段。当天没有拉取请求、issue 或评审记录。",
+      "headline": "37 次本人提交，另有 10 次自动提交",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 产生 **37 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 10 次。提交内容包括同步审计修复的版本与变更日志、让 `summary-command` 共用令牌匹配逻辑，以及合并 `model-favorites` 的存储列表解析。`style-switcher` 和 `markdown-table-to-clipboard` 移除了无效代码，`selection-tools` 修正了过时的路由与设置计数，`large-text-paste` 补充了安装说明。打包方面，`mermaid` 随包提供 README 并完善安装文档，`git-operations` 同步了 README 版本，`files-show-hidden` 则记录了用户在 `0.3.0-rc.1` 上的验证结果。`v0.7.2` 发布新增 `dsh-markdown-table-to-clipboard` 与 `dsh-composer-draft-refine` 两个插件包，并更新了多个现有插件包。当天没有 pull request、issue 或 review 记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，并保留链接与已标记的对齐方式；新增 `dsh-composer-draft-refine` 0.1.1，通过当前会话模型改写纯文本草稿，支持一键撤销，并在草稿发生变化时丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显问题的消息气泡，并将“显示更多”控件移回时钟与复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 增加 `dsh.engines.dsh` 清单声明，标明低于 `0.3.0-rc.1` 的 Host 版本。"
+          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，保留链接和已标记的对齐；新增 `dsh-composer-draft-refine` 0.1.1，通过当前会话模型改写纯文本草稿，支持一键撤销，并在草稿发生变化时丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显的 Question 回答并调整 Show more 控件位置，`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 在清单中声明 `dsh.engines.dsh` 主机版本下限。发布说明还列出十二个插件包及其版本，以及通过 `dsh plugin --profile <profile> add <downloaded .tgz>` 安装 `pnpm pack` 产物的方式。"
         }
       ]
     }
@@ -390,5 +390,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "19ea15904bd0151e57941e59b3860e61fecd031a7fd473a070a7614874d05840"
+  "dataHash": "fad1b714da2446b38d59b0f4f57762d74d4676652cde011586fd4d349ae959c1"
 }
