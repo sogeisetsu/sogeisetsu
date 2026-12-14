@@ -3,10 +3,10 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-14T12:51:18.606Z",
+  "generatedAt": "2026-12-14T14:21:45.085Z",
   "empty": false,
   "totals": {
-    "commits": 46,
+    "commits": 52,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,39 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 45,
+      "count": 51,
       "own": true,
       "messages": [
+        {
+          "sha": "2cad0cd335ad9348765f377445d5f291e2f0c5a6",
+          "message": "fix(style-switcher): terminal row says it follows the host, not a chain",
+          "ts": "2026-12-14T13:32:53Z"
+        },
+        {
+          "sha": "fcbb631a2afb2d2ac843eb9f95034d59029019f9",
+          "message": "fix(style-switcher): say when the chain line is the plugin's fallback",
+          "ts": "2026-12-14T13:29:16Z"
+        },
+        {
+          "sha": "f60e6693778745ccc2006da2be7a9ce76b6ede7d",
+          "message": "fix(style-switcher): paint the terminal preview with the terminal font",
+          "ts": "2026-12-14T13:25:47Z"
+        },
+        {
+          "sha": "93ff8c37314cd96a3933b5adfad89acaf15ee64f",
+          "message": "feat(style-switcher): one font picker per slot, and trust bundled families",
+          "ts": "2026-12-14T13:13:41Z"
+        },
+        {
+          "sha": "cf59e01ae2a071909179fe996b7fdc7d3561ee86",
+          "message": "fix(style-switcher): one label for \"the system decides\"",
+          "ts": "2026-12-14T13:05:13Z"
+        },
+        {
+          "sha": "a7f80806ae8ac28e98918bec9f82f96879b0a674",
+          "message": "feat(style-switcher): print the font chain instead of explaining it",
+          "ts": "2026-12-14T12:56:11Z"
+        },
         {
           "sha": "c83e8d769a0eae72d82294768a035c0fb2547fa9",
           "message": "fix(style-switcher): describe fonts as a fallback chain, not as an absence",
@@ -265,13 +295,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 21,
+      "automated": 23,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 21,
+  "automatedCommits": 23,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -419,24 +449,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "46 commits across two repositories, plus 21 automated commits",
-      "summary": "**46 commits** were recorded across two repositories, with 21 additional automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 45 own commits revised `dsh-style-switcher` font fallbacks, ligature handling, CJK family verification, and system-font routing, plus documentation and refactoring work for `dsh-composer-draft-refine` and `dsh-summary-command`. One own commit in `sogeisetsu/opencode-agent-sandbox` documented cumulative token and context-usage metrics and the per-turn replay mechanism for MCP and Skill. The release `v0.7.2` added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles, updated `dsh-collapse-long-user-messages`, and declared `dsh.engines.dsh` in the `dsh-git-operations` and `dsh-mermaid` manifests. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "52 commits across two repositories, plus 23 automated commits",
+      "summary": "**52 commits** were recorded across two repositories, with no pull requests, issues, or reviews. In `sogeisetsu/dsh-openchamber-plugins`, 51 own commits refined `style-switcher`: font selection now uses one picker per slot and trusts bundled families, the terminal preview uses the terminal font, and the font chain is printed instead of explained. The same work clarified fallback-chain wording, removed the ligature control where unsupported, made the ligature switch reflect actual font behavior, and added CJK family verification. In `sogeisetsu/opencode-agent-sandbox`, one documentation commit recorded cumulative token and context-usage definitions plus per-turn replay behavior for MCP and Skill. A further **23 automated commits** were made by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The `v0.7.2` release of `sogeisetsu/dsh-openchamber-plugins` added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles and updated several existing bundles.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to Markdown tables in assistant replies and copies a single table as Markdown while preserving links and marked alignment. It also added `dsh-composer-draft-refine` 0.1.1, whose sparkle button asks the session model to rewrite a plain-text draft, replaces it in place with one-click undo, and discards the result if the draft changed during the call. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answers and repositions the Show more control, while `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 declare `dsh.engines.dsh` in their manifests."
+          "summary": "The release added `dsh-markdown-table-to-clipboard` 0.1.1, which decorates rendered Markdown tables in assistant replies with a copy button that copies only that table as Markdown, preserving links and renderer-marked alignment, while leaving reasoning and tool-result tables undecorated. It also added `dsh-composer-draft-refine` 0.1.1, whose sparkle button asks the session model to rewrite a plain-text draft into a clearer prompt, replaces it in place with one-click undo, and discards the result if the draft changed during the call; drafts with reference chips are refused, attachments are untouched, and the draft is never sent. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and repositions the steering rows' Show more control above the clock/copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 were manifest-only updates declaring `dsh.engines.dsh` so hosts below `0.3.0-rc.1` are named."
         }
       ]
     },
     "zh": {
-      "headline": "两个仓库共 46 次提交，另有 21 次自动提交",
-      "summary": "当天在两个仓库记录了 **46 次提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 21 次。`sogeisetsu/dsh-openchamber-plugins` 的 45 次本人提交修正了 `dsh-style-switcher` 的字体回退链、连字处理、CJK 字体族验证和系统字体路由，并更新了 `dsh-composer-draft-refine` 与 `dsh-summary-command` 的文档和重构。`sogeisetsu/opencode-agent-sandbox` 的 1 次本人提交记录了累计 token、上下文占用口径，以及 MCP 与 Skill 的每轮重放机制。发布 `v0.7.2` 新增 `dsh-markdown-table-to-clipboard` 和 `dsh-composer-draft-refine` 两个 bundle，更新 `dsh-collapse-long-user-messages`，并在 `dsh-git-operations` 与 `dsh-mermaid` 的清单中声明 `dsh.engines.dsh`。当天没有 pull request、issue、review 或讨论记录。",
+      "headline": "两个仓库共 52 次提交，另有 23 次自动提交",
+      "summary": "当天共记录 **52 次提交**，涉及两个仓库，没有拉取请求、issue 或评审。在 `sogeisetsu/dsh-openchamber-plugins` 中，51 次本人提交集中完善 `style-switcher`：字体选择改为每个槽位一个选择器并信任内置字体族，终端预览使用终端字体，界面直接打印字体链而非解释其含义。相关提交还统一了回退链的表述，移除了无法生效的连字开关，使连字开关反映字体真实行为，并加入 CJK 字体族校验。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次文档提交记录了累计 token 与上下文占用口径，以及 MCP 和 Skill 的每轮重放机制。另有 **23 次自动提交**由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 完成。`sogeisetsu/dsh-openchamber-plugins` 的 `v0.7.2` 版本新增了 `dsh-markdown-table-to-clipboard` 和 `dsh-composer-draft-refine` 两个 bundle，并更新了多个既有 bundle。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中的 Markdown 表格添加复制按钮，可单独复制表格并保留链接与已标记的对齐方式。还新增 `dsh-composer-draft-refine` 0.1.1，其星标按钮会调用会话模型改写纯文本草稿并原地替换，支持一键撤销，若调用期间草稿发生变化则丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显的 Question 回答并调整 Show more 控件位置，`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 则在清单中声明 `dsh.engines.dsh`。"
+          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染后的 Markdown 表格添加复制按钮，仅以 Markdown 复制该表格并保留链接和渲染器标记的对齐方式，推理与工具结果表格不添加按钮。它还新增 `dsh-composer-draft-refine` 0.1.1，通过星标按钮让会话模型将纯文本草稿改写为更清晰的提示词，就地替换并支持一键撤销；若调用期间草稿发生变化则丢弃结果，带引用标签的草稿会被拒绝，附件不被改动，草稿也不会被发送。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡，并将引导行的 Show more 控件重新置于时钟/复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 仅更新清单，声明 `dsh.engines.dsh` 以标明低于 `0.3.0-rc.1` 的宿主版本。"
         }
       ]
     }
@@ -444,5 +474,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "aecca2217506dfec580d8b41384d096cdeee71ea5dcf16b599ae52cddf7bdca4"
+  "dataHash": "5bbbdb9e95b63827da696444b7f24660fb12b06620f57212921c93ba05d0b50c"
 }
