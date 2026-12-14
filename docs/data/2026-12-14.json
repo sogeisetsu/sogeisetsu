@@ -3,7 +3,7 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-14T00:51:15.724Z",
+  "generatedAt": "2026-12-14T02:51:14.106Z",
   "empty": false,
   "totals": {
     "commits": 37,
@@ -211,13 +211,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 10,
+      "automated": 12,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 10,
+  "automatedCommits": 12,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -365,24 +365,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "37 own commits plus 10 automated commits",
-      "summary": "**37 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 10 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs for audit fixes, shared token matching in `summary-command`, and consolidated stored-list parsing for `model-favorites`. It also removed dead code from `style-switcher` and `markdown-table-to-clipboard`, corrected stale route and settings counts in `selection-tools`, and added installation guidance for `large-text-paste`. Packaging fixes shipped the `mermaid` README and install documentation, aligned `git-operations` README versions, and recorded user verification for `files-show-hidden` on `0.3.0-rc.1`. The `v0.7.2` release added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles and updated several existing bundles. No pull requests, issues, or reviews were recorded.",
+      "headline": "37 own commits plus 12 automated commits",
+      "summary": "**37 own commits** landed in `sogeisetsu/dsh-openchamber-plugins`, plus 12 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The work synchronized versions and changelogs, shared token matching and stored-list parsing across the summary command and model favorites, and removed dead branches from the style switcher and Markdown table clipboard bundle. Documentation fixes covered selection-tool counts and routes, large-text-paste installation and engine floors, git-operations versioning, and user verification for `dsh-files-show-hidden` `0.3.0-rc.1`. The Mermaid bundle now ships its README with complete installation instructions, while the Markdown table clipboard bundle corrected its alignment comment and dropped an unused translation path. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "The release introduced `dsh-markdown-table-to-clipboard` 0.1.1, which adds a copy button to rendered Markdown tables in assistant replies while preserving links and marked alignment, and `dsh-composer-draft-refine` 0.1.1, which rewrites plain-text drafts through the session model with one-click undo and discards results if the draft changed. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answers and repositions the Show more control, while `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 declare the `dsh.engines.dsh` host floor in their manifests. The notes also list the twelve bundled plugins and their versions, plus `pnpm pack` installation via `dsh plugin --profile <profile> add <downloaded .tgz>`."
+          "summary": "This release added `dsh-markdown-table-to-clipboard` `0.1.1`, which adds a copy button to rendered Markdown tables in assistant replies and preserves links and marked alignment, and `dsh-composer-draft-refine` `0.1.1`, which rewrites plain-text drafts through the session model with one-click undo while refusing drafts with reference chips and never touching attachments or sending the draft. `dsh-collapse-long-user-messages` `0.1.12` now folds echoed Question answer bubbles and places the Show more control directly beneath them. `dsh-git-operations` `1.4.3` and `dsh-mermaid` `1.0.1` received manifest-only updates declaring the `dsh.engines.dsh` field."
         }
       ]
     },
     "zh": {
-      "headline": "37 次本人提交，另有 10 次自动提交",
-      "summary": "`sogeisetsu/dsh-openchamber-plugins` 产生 **37 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 10 次。提交内容包括同步审计修复的版本与变更日志、让 `summary-command` 共用令牌匹配逻辑，以及合并 `model-favorites` 的存储列表解析。`style-switcher` 和 `markdown-table-to-clipboard` 移除了无效代码，`selection-tools` 修正了过时的路由与设置计数，`large-text-paste` 补充了安装说明。打包方面，`mermaid` 随包提供 README 并完善安装文档，`git-operations` 同步了 README 版本，`files-show-hidden` 则记录了用户在 `0.3.0-rc.1` 上的验证结果。`v0.7.2` 发布新增 `dsh-markdown-table-to-clipboard` 与 `dsh-composer-draft-refine` 两个插件包，并更新了多个现有插件包。当天没有 pull request、issue 或 review 记录。",
+      "headline": "37 次本人提交，另有 12 次自动提交",
+      "summary": "`sogeisetsu/dsh-openchamber-plugins` 产生 **37 次本人提交**，`sogeisetsu/sogeisetsu` 另有 12 次由 `github-actions[bot]` 自动提交。改动包括同步版本与变更日志，让 summary 命令和模型收藏共用令牌匹配与存储列表解析逻辑，并移除样式切换器和 Markdown 表格剪贴板中的无效分支。文档方面修正了选择工具的数量与路由说明、大段文本粘贴的安装方式和引擎版本下限、git 操作版本信息，并记录了 `dsh-files-show-hidden` `0.3.0-rc.1` 的用户验证结果。Mermaid 插件现已随包提供 README 和完整安装说明，Markdown 表格剪贴板则修正了对齐注释并删除未使用的翻译路径。当天没有拉取请求、issue、评审或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染的 Markdown 表格添加复制按钮，保留链接和已标记的对齐；新增 `dsh-composer-draft-refine` 0.1.1，通过当前会话模型改写纯文本草稿，支持一键撤销，并在草稿发生变化时丢弃结果。`dsh-collapse-long-user-messages` 0.1.12 折叠回显的 Question 回答并调整 Show more 控件位置，`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 在清单中声明 `dsh.engines.dsh` 主机版本下限。发布说明还列出十二个插件包及其版本，以及通过 `dsh plugin --profile <profile> add <downloaded .tgz>` 安装 `pnpm pack` 产物的方式。"
+          "summary": "本次发布新增 `dsh-markdown-table-to-clipboard` `0.1.1`，为助手回复中渲染的 Markdown 表格添加复制按钮，并保留链接与已标记的对齐方式；新增 `dsh-composer-draft-refine` `0.1.1`，通过当前会话模型改写纯文本草稿并支持一键撤销，遇到带引用标签的草稿会拒绝处理，且不会修改附件或发送草稿。`dsh-collapse-long-user-messages` `0.1.12` 现在可折叠回显 Question 答案的气泡，并将 Show more 控件置于气泡正下方。`dsh-git-operations` `1.4.3` 与 `dsh-mermaid` `1.0.1` 仅更新清单，声明了 `dsh.engines.dsh` 字段。"
         }
       ]
     }
@@ -390,5 +390,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "fad1b714da2446b38d59b0f4f57762d74d4676652cde011586fd4d349ae959c1"
+  "dataHash": "912ad2a273c50b1ef08ff2fb51d70e0af5146e1258ce44fec2c4403cb2cf13b3"
 }
