@@ -26,7 +26,7 @@
 import { createHash } from "node:crypto";
 import path from "node:path";
 
-import { BACKFILL_DIR, DATA_DIR, cstDayMinus, dateRange, readJsonIfExists } from "../daily/lib/days.mjs";
+import { BACKFILL_DIR, DATA_DIR, DATE_RE, cstDayMinus, dateRange, readJsonIfExists } from "../daily/lib/days.mjs";
 
 // ---------------------------------------------------------------- 常量
 
@@ -71,6 +71,21 @@ const ARRAY_SECTIONS = [
  */
 export function summaryWindow() {
   return { start: cstDayMinus(30), end: cstDayMinus(1) };
+}
+
+/**
+ * 从已存 docs/summary.json 读它自己的窗口（--sync 专用）。
+ * --sync 只对齐这份总结已有窗口的数字，不随日期前移窗口：AI 叙述与窗口绑定，
+ * 窗口一换就不能沿用旧叙述（且不能把新窗口的 dataHash 写进旧叙述旁边，否则
+ * update-summary 的 cron 会因 dataHash 相同永久早退）。
+ * 合法性口径同 verify：两端都是 YYYY-MM-DD 且 start <= end；不合法返回 null。
+ */
+export function summaryJsonWindow(existing) {
+  const ws = existing?.windowStart;
+  const we = existing?.windowEnd;
+  if (typeof ws !== "string" || typeof we !== "string") return null;
+  if (!DATE_RE.test(ws) || !DATE_RE.test(we) || ws > we) return null;
+  return { start: ws, end: we };
 }
 
 // ---------------------------------------------------------------- 单日归一化

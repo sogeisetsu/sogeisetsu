@@ -33,7 +33,7 @@ import path from "node:path";
 
 import { generateStructured } from "../daily/lib/ai.mjs";
 import { dateRange } from "../daily/lib/days.mjs";
-import { buildItemIndex, collectSummaryData } from "./collect.mjs";
+import { buildItemIndex, collectSummaryData, summaryJsonWindow } from "./collect.mjs";
 import { SUMMARY_SYSTEM, buildSummaryPrompts, summaryFeedback } from "./prompt.mjs";
 import { renderSummaryPage, summaryCard } from "./render.mjs";
 import { validateSummary } from "./validate-summary.mjs";
@@ -359,6 +359,16 @@ await check("collect: dataHash 确定性", () => [
   ["mutatedDiffers", c3.dataHash !== c1.dataHash],
   ["hashNonEmpty", typeof c1.dataHash === "string" && c1.dataHash.length > 0],
 ]);
+
+await check("collect: --sync 的窗口从已有 summary.json 自身读取（不随日期前移）", () => {
+  const valid = summaryJsonWindow({ windowStart: "2026-01-01", windowEnd: "2026-01-30" });
+  return [
+    ["valid", Boolean(valid && valid.start === "2026-01-01" && valid.end === "2026-01-30")],
+    ["badDate", summaryJsonWindow({ windowStart: "2026/01/01", windowEnd: "2026-01-30" }) === null],
+    ["reversed", summaryJsonWindow({ windowStart: "2026-01-30", windowEnd: "2026-01-01" }) === null],
+    ["missing", summaryJsonWindow(null) === null],
+  ];
+});
 
 await check("collect: aiPayload.repos = 每仓库确定数字（代码统计）", () => {
   const want = new Map();
@@ -822,6 +832,23 @@ await check("接线: index.mjs 必须传 repoOrder 并落盘 repos（锁住生�
   ];
 });
 
+await check("接线: --sync 只对齐已有总结自己的窗口，且沿用 AI 必须同窗口（锁住 2026-12 旧叙述事故）", () => {
+  const src = fs.readFileSync(path.resolve("scripts", "summary", "index.mjs"), "utf8");
+  const code = src
+    .split("\n")
+    .filter((l) => !/^\s*(\/\/|\*|#)/.test(l))
+    .join("\n");
+  const collectSrc = fs.readFileSync(path.resolve("scripts", "summary", "collect.mjs"), "utf8");
+  return [
+    ["syncWindowFromExisting", /const syncWindow = SYNC \? summaryJsonWindow\(existing\) : null;/.test(code)],
+    ["collectUsesSyncWindow", /collectSummaryData\(\{ username: USERNAME, \.\.\.\(syncWindow \|\| \{\}\) \}\)/.test(code)],
+    ["sameWindowComputed", /const sameWindow = Boolean\(/.test(code)],
+    ["reuseRequiresSameWindow", /if \(sameWindow && existing && existing\.ai\)/.test(code)],
+    ["noSyncReuseBypass", !/sameHash \|\| SYNC/.test(code)],
+    ["helperExported", /export function summaryJsonWindow\(existing\)/.test(collectSrc)],
+  ];
+});
+
 await check("validate: byRepo 必须覆盖 repoOrder 里的每个仓库（漏一个就拒收）", () => {
   // 2026-11 事故回归：输入里排第 2 的仓库被模型漏写，页面「按仓库」静默少一节。
   const order = ["sogeisetsu/big-repo", "sogeisetsu/dropped-repo", "sogeisetsu/small-repo"];
@@ -884,8 +911,26 @@ await check("render: 「按仓库」的行由代码 repos 决定（AI 漏写也�
       { repo: "sogeisetsu/opencode-agent-sandbox", commits: 87, automated: 0, prs: 1, issues: 0, reviews: 0, releases: 0 },
     ],
     ai: {
-      en: { headline: "h", teaser: "t", overview: "o", highlights: [], byRepo: [{ repo: "sogeisetsu/opencode-agent-sandbox", text: "Sandbox work." }] },
-      zh: { headline: "h", teaser: "t", overview: "o", highlights: [], byRepo: [{ repo: "sogeisetsu/opencode-agent-sandbox", text: "沙箱工作。" }] },
+      en: {
+        headline: "h",
+        teaser: "t",
+        overview: "o",
+        highlights: [],
+        byRepo: [
+          { repo: "sogeisetsu/opencode-agent-sandbox", text: "Sandbox work." },
+          { repo: "sogeisetsu/pixel-logo-toolkit", text: "Old logo work." },
+        ],
+      },
+      zh: {
+        headline: "h",
+        teaser: "t",
+        overview: "o",
+        highlights: [],
+        byRepo: [
+          { repo: "sogeisetsu/opencode-agent-sandbox", text: "沙箱工作。" },
+          { repo: "sogeisetsu/pixel-logo-toolkit", text: "旧的 Logo 工作。" },
+        ],
+      },
     },
   };
   const html = renderSummaryPage({ summary: s });
@@ -896,6 +941,8 @@ await check("render: 「按仓库」的行由代码 repos 决定（AI 漏写也�
     ["aiTextAttached", html.includes("Sandbox work.") && html.includes("沙箱工作。")],
     ["pillUsesCodeCount", /<span class="pill">2<\/span>/.test(html)],
     ["noAiOnlyRepo", !html.includes("sogeisetsu/not-in-data")],
+    ["noStaleAiRepo", !html.includes("sogeisetsu/pixel-logo-toolkit")],
+    ["noStaleAiText", !html.includes("Old logo work.") && !html.includes("旧的 Logo 工作。")],
   ];
 });
 

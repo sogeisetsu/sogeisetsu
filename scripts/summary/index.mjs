@@ -19,9 +19,10 @@
  *   --dry-run   只打印摘要，不写任何文件
  *   --no-ai     跳过 AI 调用，只产出确定数字 + 空叙述（联调用）
  *   --rerender  只按已存的 docs/summary.json 重渲染 summary.html 与 index.html，不聚合、不调 AI
- *   --sync      按当前 docs/data ∪ data/backfill 重算窗口与数字，沿用上一次 AI 叙述，不调任何 provider。
- *               日报线补录定稿日（新仓库的漏采提交被追回）后会用它把 summary 对齐，
+ *   --sync      按已有 docs/summary.json 自己的窗口重算数字（不随日期前移窗口），沿用同窗口的 AI 叙述，
+ *               不调任何 provider。日报线补录定稿日（新仓库的漏采提交被追回）后会用它把 summary 对齐，
  *               否则 verify.mjs 的「summary.totals = 逐日 Σ」门禁会把日报发布整个挡住。
+ *               窗口前移由 update-summary.yml 的每日 cron 重新生成叙述，--sync 不抢跑这一步。
  *
  * 无变化跳过：窗口不含今天，「昨天」一旦定稿，一天之内窗口数据通常不再变化；
  * 聚合哈希与已存 summary.json 相同且非 --force 时不调 AI、不写文件，避免浪费 token。
@@ -54,7 +55,7 @@ import {
   writeAtomic,
 } from "../daily/lib/days.mjs";
 import { renderIndexPage } from "../site/indexPage.mjs";
-import { buildItemIndex, collectSummaryData } from "./collect.mjs";
+import { buildItemIndex, collectSummaryData, summaryJsonWindow } from "./collect.mjs";
 import { buildSummaryPrompts, summaryFeedback } from "./prompt.mjs";
 import { renderSummaryPage, summaryCard } from "./render.mjs";
 import { validateSummary } from "./validate-summary.mjs";
@@ -70,7 +71,7 @@ const NO_AI = args.includes("--no-ai");
 const FORCE = args.includes("--force");
 const RERENDER = args.includes("--rerender");
 const SYNC = args.includes("--sync");
-// --sync 与 --no-ai 都不调 provider；区别只在 --sync 即使窗口数据变了也沿用已有叙述。
+// --sync 与 --no-ai 都不调 provider；--sync 只对齐「已有总结自己的窗口」的数字并沿用同窗口叙述。
 const SKIP_AI = NO_AI || SYNC;
 
 // ---------------------------------------------------------------- 写站点产物
@@ -174,7 +175,12 @@ async function main() {
     return;
   }
 
-  const collected = collectSummaryData({ username: USERNAME });
+  const existing = readJsonIfExists(SUMMARY_JSON_PATH);
+  // --sync 只同步「已有总结自己的窗口」：AI 叙述与窗口绑定，不能跟着 +08 零点把窗口前移后仍沿用旧叙述。
+  // 旧行为会把新窗口 + 旧 AI + 新 dataHash 一起落盘，随后 update-summary.yml 的 cron 因 dataHash
+  // 相同早退，旧叙述再也没有机会重新生成（2026-12 事故：窗口已是 11-14..12-13，正文仍停在 11 月下旬）。
+  const syncWindow = SYNC ? summaryJsonWindow(existing) : null;
+  const collected = collectSummaryData({ username: USERNAME, ...(syncWindow || {}) });
   console.log(
     `${LOG} 窗口 ${collected.windowStart} ~ ${collected.windowEnd}（UTC+8，${collected.days} 天）· ${totalsLine(collected)}`
   );
@@ -182,7 +188,11 @@ async function main() {
     console.warn(`${LOG} 窗口内缺 ${collected.missing.days} 天数据：${collected.missing.dates.join(", ")}`);
   }
 
-  const existing = readJsonIfExists(SUMMARY_JSON_PATH);
+  const sameWindow = Boolean(
+    existing &&
+      existing.windowStart === collected.windowStart &&
+      existing.windowEnd === collected.windowEnd
+  );
   const sameHash = Boolean(existing && existing.dataHash === collected.dataHash);
   // 数据没变但上一次没拿到叙述时，仍要重试 AI（同日报的 missingAi 逻辑）
   const missingAi = !SKIP_AI && !(existing && existing.ai);
@@ -222,7 +232,7 @@ async function main() {
     if (emptyWindow) console.log(`${LOG} 窗口内没有任何可叙述的活动，跳过 AI（只出确定数字）`);
     else if (SYNC) console.log(`${LOG} 重算窗口数字（--sync），沿用上一次 AI 叙述`);
     else console.log(`${LOG} 跳过 AI（--no-ai）`);
-    if ((sameHash || SYNC) && existing && existing.ai) {
+    if (sameWindow && existing && existing.ai) {
       ai = existing.ai;
       aiProvider = existing.aiProvider ?? null;
       aiModel = existing.aiModel ?? null;

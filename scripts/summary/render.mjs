@@ -383,21 +383,21 @@ function byRepoTextIndex(list) {
  * byRepo 列表体：**行由 summary.repos（代码统计）决定**，AI 文本按仓库名挂上去。
  * `.repo` 标题 + 代码数字行 + （有的话）双语 AI 叙述。
  *
+ * summary.repos 非空时只渲染这些行，绝不追加 AI 里多出来的仓库：它可能是过期叙述
+ * （2026-12 事故：--sync 沿用旧 AI，页面「按仓库」多出 8 个近 30 天没有活动的仓库）。
  * 兼容：summary.repos 缺失（旧 summary.json / --rerender 旧产物）时退回
  * 「只渲染 AI 列表」的老行为，避免旧文件渲染成空段。
- * AI 写了但 repos 里没有的仓库仍会渲染（防御性：宁可多一条，也不丢 AI 已写的正文）。
  */
 function byRepoBody(ai, repos) {
   const listEn = A(O(ai.en).byRepo);
   const listZh = A(O(ai.zh).byRepo);
-  const enText = byRepoTextIndex(listEn);
-  const zhText = byRepoTextIndex(listZh);
   const codeRows = A(repos).filter((r) => S(O(r).repo).trim());
 
-  const rows = [];
-  const seen = new Set();
-
   if (codeRows.length > 0) {
+    const enText = byRepoTextIndex(listEn);
+    const zhText = byRepoTextIndex(listZh);
+    const rows = [];
+    const seen = new Set();
     for (const row of codeRows) {
       const r = O(row);
       const repo = S(r.repo).trim();
@@ -412,9 +412,12 @@ function byRepoBody(ai, repos) {
           `${text}</li>`
       );
     }
+    return rows.length ? `<ul class="list">${rows.join('')}</ul>` : '';
   }
 
-  // AI 里出现、但代码 repos 没有的仓库（旧产物 / 防御）：照旧渲染，别丢正文
+  // summary.repos 缺失（旧产物 / 旧文件 --rerender）：退回只渲染 AI 列表的老行为
+  const rows = [];
+  const seen = new Set();
   const count = Math.max(listEn.length, listZh.length);
   for (let i = 0; i < count; i += 1) {
     const a = O(listEn[i]);
