@@ -3,10 +3,10 @@
   "windowStart": "2026-12-14T00:00:00+08:00",
   "windowEnd": "2026-12-15T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-14T14:21:45.085Z",
+  "generatedAt": "2026-12-14T15:47:21.777Z",
   "empty": false,
   "totals": {
-    "commits": 52,
+    "commits": 67,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,69 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 51,
+      "count": 63,
       "own": true,
       "messages": [
+        {
+          "sha": "68a5a8205807a2d2c89384308f8f9a63ab10d6c7",
+          "message": "fix(style-switcher): turn the neon thinking title into a glass strip",
+          "ts": "2026-12-14T15:16:44Z"
+        },
+        {
+          "sha": "00b6b78b46d27e57fc44541aae63414bc531e900",
+          "message": "fix(style-switcher): keep the thinking title from overlapping scrolled text",
+          "ts": "2026-12-14T15:14:20Z"
+        },
+        {
+          "sha": "0c94eabfdb33523cc1a72d7685f690ff74f66d3b",
+          "message": "fix(style-switcher): remove the black band behind the thinking title",
+          "ts": "2026-12-14T15:11:30Z"
+        },
+        {
+          "sha": "4dcc14540b91c48a33493e43d59a396983f199e7",
+          "message": "fix(style-switcher): stop the send flash, colour the thinking fold, randomise the neon path",
+          "ts": "2026-12-14T15:02:36Z"
+        },
+        {
+          "sha": "9b4f4fcaf842a908a3f837b37342342d6ae47249",
+          "message": "fix(style-switcher): confine the neon drift to the upper half and drop the frosted header",
+          "ts": "2026-12-14T14:49:35Z"
+        },
+        {
+          "sha": "13406f06f4784462924c9f6fbb64b93a60775118",
+          "message": "feat(style-switcher): make the neon glows cross the pane, and frost the header strip",
+          "ts": "2026-12-14T14:43:58Z"
+        },
+        {
+          "sha": "890ee72d4dc88257c479d998a889a85450b78ffc",
+          "message": "fix(style-switcher): make the neon drift actually visible, and stop gating it off",
+          "ts": "2026-12-14T14:34:40Z"
+        },
+        {
+          "sha": "4f8c224b3135c3fa228201fdd01eafa1a243ba3f",
+          "message": "feat(style-switcher): let the neon glow drift and give its light mode a readable palette",
+          "ts": "2026-12-14T14:26:44Z"
+        },
+        {
+          "sha": "75ee137c3ba2577d0a2484346f947bb4cbff2de7",
+          "message": "fix(style-switcher): give the IBM look text-safe status colours",
+          "ts": "2026-12-14T14:14:03Z"
+        },
+        {
+          "sha": "feceb0eb5d7dd30c35e11463e47dda3f252097e9",
+          "message": "fix(style-switcher): stop advertising a per-slot CJK companion picker",
+          "ts": "2026-12-14T14:09:20Z"
+        },
+        {
+          "sha": "d2c5fd256543674d93d516f39efe6517cfd0cf26",
+          "message": "docs: index dsh-style-switcher 1.10.0",
+          "ts": "2026-12-14T14:01:05Z"
+        },
+        {
+          "sha": "54213f21b5ee7d4cfcfa8a2bd91271e27109c1ce",
+          "message": "feat(style-switcher): replace the Terminal look with IBM and redesign the panel in a Fluent idiom",
+          "ts": "2026-12-14T14:00:57Z"
+        },
         {
           "sha": "2cad0cd335ad9348765f377445d5f291e2f0c5a6",
           "message": "fix(style-switcher): terminal row says it follows the host, not a chain",
@@ -277,6 +337,32 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "05deb645c6a86728d089ab5ca10fa6416c2ac498",
+          "message": "chore(summary): 按代码统计仓库重渲染「按仓库」段",
+          "ts": "2026-12-14T15:42:10Z"
+        },
+        {
+          "sha": "b60cf68f692260d4b2ad7f4e43ede8d94c18b3eb",
+          "message": "docs(summary): 写明 --sync 只同步已有窗口，不随日期前移",
+          "ts": "2026-12-14T15:41:49Z"
+        },
+        {
+          "sha": "80b42c17185cd739b3897fab80fdcc5c6551e7ff",
+          "message": "fix(summary): --sync 不再把旧叙述带进新窗口，按仓库只列代码统计仓库",
+          "ts": "2026-12-14T15:41:49Z"
+        }
+      ],
+      "automated": 25,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
+    },
+    {
       "repo": "sogeisetsu/opencode-agent-sandbox",
       "count": 1,
       "own": true,
@@ -289,19 +375,9 @@
       ],
       "automated": 0,
       "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/sogeisetsu",
-      "count": 0,
-      "own": true,
-      "messages": [],
-      "automated": 23,
-      "automatedBots": [
-        "github-actions[bot]"
-      ]
     }
   ],
-  "automatedCommits": 23,
+  "automatedCommits": 25,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -339,6 +415,10 @@
     },
     {
       "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
       "total": 1
     },
     {
@@ -406,10 +486,6 @@
       "total": 0
     },
     {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "total": 0
-    },
-    {
       "repo": "sogeisetsu/testhello",
       "total": 0
     },
@@ -449,24 +525,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "52 commits across two repositories, plus 23 automated commits",
-      "summary": "**52 commits** were recorded across two repositories, with no pull requests, issues, or reviews. In `sogeisetsu/dsh-openchamber-plugins`, 51 own commits refined `style-switcher`: font selection now uses one picker per slot and trusts bundled families, the terminal preview uses the terminal font, and the font chain is printed instead of explained. The same work clarified fallback-chain wording, removed the ligature control where unsupported, made the ligature switch reflect actual font behavior, and added CJK family verification. In `sogeisetsu/opencode-agent-sandbox`, one documentation commit recorded cumulative token and context-usage definitions plus per-turn replay behavior for MCP and Skill. A further **23 automated commits** were made by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The `v0.7.2` release of `sogeisetsu/dsh-openchamber-plugins` added the `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine` bundles and updated several existing bundles.",
+      "headline": "67 commits across three repositories, plus 25 automated commits",
+      "summary": "**67 commits** were recorded across three repositories, with no pull requests, issues, or reviews. In `sogeisetsu/dsh-openchamber-plugins`, 63 own commits refined `dsh-style-switcher`: the neon thinking title became a glass strip, scrolling overlap and the black band were removed, send flashes were stopped, the thinking fold was coloured, and the neon path was randomised and confined to the upper half. The same work made neon glows cross the pane, added a frosted header strip, improved visibility and light-mode readability, gave the IBM look text-safe status colours, and removed advertising for a per-slot CJK companion picker. In `sogeisetsu/sogeisetsu`, 3 own commits re-rendered the summary's repository section from code statistics, documented that `--sync` only synchronises existing windows, and prevented old narrative from carrying into a new window; there were also 25 automated commits by `github-actions[bot]`. In `sogeisetsu/opencode-agent-sandbox`, 1 own commit documented cumulative token and context-occupancy measurement plus per-turn replay of MCP and Skill mechanisms.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "The release added `dsh-markdown-table-to-clipboard` 0.1.1, which decorates rendered Markdown tables in assistant replies with a copy button that copies only that table as Markdown, preserving links and renderer-marked alignment, while leaving reasoning and tool-result tables undecorated. It also added `dsh-composer-draft-refine` 0.1.1, whose sparkle button asks the session model to rewrite a plain-text draft into a clearer prompt, replaces it in place with one-click undo, and discards the result if the draft changed during the call; drafts with reference chips are refused, attachments are untouched, and the draft is never sent. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and repositions the steering rows' Show more control above the clock/copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 were manifest-only updates declaring `dsh.engines.dsh` so hosts below `0.3.0-rc.1` are named."
+          "summary": "This release added `dsh-markdown-table-to-clipboard` 0.1.1, which decorates rendered Markdown tables in assistant replies with a copy button that preserves links and alignment while leaving reasoning and tool-result tables untouched. It also added `dsh-composer-draft-refine` 0.1.1, whose sparkle button asks the session model to rewrite a plain-text draft, replaces it in place with one-click undo, and discards the result if the draft changed during the call; reference-chip drafts are refused and attachments are never touched. `dsh-collapse-long-user-messages` 0.1.12 folds echoed Question answer bubbles and places the steering rows' Show more control above the clock/copy row. `dsh-git-operations` 1.4.3 and `dsh-mermaid` 1.0.1 were manifest-only updates declaring the `dsh.engines.dsh` field."
         }
       ]
     },
     "zh": {
-      "headline": "两个仓库共 52 次提交，另有 23 次自动提交",
-      "summary": "当天共记录 **52 次提交**，涉及两个仓库，没有拉取请求、issue 或评审。在 `sogeisetsu/dsh-openchamber-plugins` 中，51 次本人提交集中完善 `style-switcher`：字体选择改为每个槽位一个选择器并信任内置字体族，终端预览使用终端字体，界面直接打印字体链而非解释其含义。相关提交还统一了回退链的表述，移除了无法生效的连字开关，使连字开关反映字体真实行为，并加入 CJK 字体族校验。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次文档提交记录了累计 token 与上下文占用口径，以及 MCP 和 Skill 的每轮重放机制。另有 **23 次自动提交**由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 完成。`sogeisetsu/dsh-openchamber-plugins` 的 `v0.7.2` 版本新增了 `dsh-markdown-table-to-clipboard` 和 `dsh-composer-draft-refine` 两个 bundle，并更新了多个既有 bundle。",
+      "headline": "三个仓库共 67 次提交，另有 25 次自动提交",
+      "summary": "当天共记录 **67 次提交**，涉及三个仓库，没有拉取请求、issue 或评审。在 `sogeisetsu/dsh-openchamber-plugins` 的 63 次本人提交中，`dsh-style-switcher` 持续调整：霓虹思考标题改为玻璃条带，修复滚动文字重叠并移除黑色背景，停止发送闪烁，为思考折叠区着色，霓虹路径随机化并限制在上半区。相关改动还让霓虹光晕横跨面板、加入磨砂标题栏，改善光效可见性与浅色模式可读性，为 IBM 风格提供文本安全的状态色，并移除按槽位提供 CJK 伴随选择器的宣传。在 `sogeisetsu/sogeisetsu` 的 3 次本人提交中，按代码统计重渲染摘要的仓库段落，注明 `--sync` 只同步已有窗口，并阻止旧叙述带入新窗口；另有 25 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/opencode-agent-sandbox` 的 1 次本人提交中，文档补充了累计 token 与上下文占用口径，以及 MCP 和 Skill 的每轮重放机制。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.7.2",
-          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中渲染后的 Markdown 表格添加复制按钮，仅以 Markdown 复制该表格并保留链接和渲染器标记的对齐方式，推理与工具结果表格不添加按钮。它还新增 `dsh-composer-draft-refine` 0.1.1，通过星标按钮让会话模型将纯文本草稿改写为更清晰的提示词，就地替换并支持一键撤销；若调用期间草稿发生变化则丢弃结果，带引用标签的草稿会被拒绝，附件不被改动，草稿也不会被发送。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡，并将引导行的 Show more 控件重新置于时钟/复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 仅更新清单，声明 `dsh.engines.dsh` 以标明低于 `0.3.0-rc.1` 的宿主版本。"
+          "summary": "该版本新增 `dsh-markdown-table-to-clipboard` 0.1.1，为助手回复中已渲染的 Markdown 表格添加复制按钮，复制时保留链接与对齐信息，且不处理推理和工具结果表格。还新增 `dsh-composer-draft-refine` 0.1.1，其星标按钮调用当前会话模型重写纯文本草稿并原位替换，提供一键撤销；若调用期间草稿发生变化则丢弃结果，带引用标签的草稿会被拒绝，附件不会被改动。`dsh-collapse-long-user-messages` 0.1.12 折叠回显 Question 答案的气泡，并将转向行的 Show more 控件放回时钟/复制行上方。`dsh-git-operations` 1.4.3 与 `dsh-mermaid` 1.0.1 仅更新清单，声明 `dsh.engines.dsh` 字段。"
         }
       ]
     }
@@ -474,5 +550,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "5bbbdb9e95b63827da696444b7f24660fb12b06620f57212921c93ba05d0b50c"
+  "dataHash": "c7d8f74be0a9d5de76eda5b7d1ab60b67479684c63c83cc29ea38907577c9a2b"
 }
