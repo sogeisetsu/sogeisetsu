@@ -3,7 +3,7 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-16T10:51:40.633Z",
+  "generatedAt": "2026-12-16T12:51:08.659Z",
   "empty": false,
   "totals": {
     "commits": 9,
@@ -80,13 +80,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 17,
+      "automated": 18,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 17,
+  "automatedCommits": 18,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -234,24 +234,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "9 own commits plus 17 automated commits across three repositories",
-      "summary": "**9 own commits** were recorded across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, alongside **17 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, seven commits released `selection-tools` 0.5.27, clarified comment staging and preview documentation, rewrote plugin descriptions for quote comments, and changed model-favorites group labels to semibold. The same repository added Inter 500/600 fallback weights to `style-switcher`, decoupled fonts, tuned the Claude dark canvas, and documented the v1.14 font scope. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version in agent documentation and prepared release `v1.10.0`. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "9 own commits plus 18 automated commits across three repositories",
+      "summary": "**9 own commits** were made across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **18 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work covered the `selection-tools` 0.5.27 release, rewritten quote-comment documentation, semibold model-favorite group labels, and `style-switcher` changes including Inter 500/600 fallback weights, decoupled fonts, and a tuned Claude dark canvas. In `sogeisetsu/subagent-preset-select`, documentation now requires an accurate adapted DSH version, followed by the `v1.10.0` release commit. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, expanded the session-panel subagent preset grouping, and disabled Lead Office detection when package availability is inconclusive. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "The release unified `lead-presets.json` rules so duplicate IDs use their first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool list` now reports the effective pool and fallback reasons, while `preset_pool set` validates declared presets, requires `tool-subagent-control`, and requests confirmation before writing. The session panel now groups all reachable descendant subagents, and the Lead Office probe disables both compatibility rows when it cannot determine package availability."
+          "summary": "The release unified `lead-presets.json` handling so duplicate IDs use their first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared, intact presets with the enabled `@deepseek-ai/dsh-tool-subagent-control` and requires user confirmation, while `preset_pool list` reports the effective pool and fallback reasons. The session panel now groups all reachable descendant subagents with consistent fallback labels, and Lead Office detection disables both compatibility rows when package presence cannot be determined."
         }
       ]
     },
     "zh": {
-      "headline": "9 次本人提交，另有 17 次自动提交，分布在三个仓库",
-      "summary": "当天在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select` 完成 **9 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生 **17 次自动提交**。`sogeisetsu/dsh-openchamber-plugins` 的七次提交发布了 `selection-tools` 0.5.27，补充了评论暂存与预览说明，重写了引用评论的插件描述，并将模型收藏分组标签改为半粗体。该仓库还为 `style-switcher` 增加 Inter 500/600 回退字重，解耦字体并调整 Claude 深色画布，同时记录 v1.14 字体范围。`sogeisetsu/subagent-preset-select` 的两次提交要求智能体文档注明准确的适配 DSH 版本，并准备发布 `v1.10.0`。当天没有拉取请求、issue、评审或讨论记录。",
+      "headline": "9 次本人提交，另有 18 次自动提交，涉及三个仓库",
+      "summary": "**9 次本人提交**分布在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select`，另有 **18 次由 `github-actions[bot]` 自动提交**的记录位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 中，工作涵盖 `selection-tools` 0.5.27 发布、引用评论文档重写、模型收藏分组的半粗体标签，以及 `style-switcher` 的 Inter 500/600 回退字重、字体解耦和 Claude 深色画布调整。在 `sogeisetsu/subagent-preset-select` 中，先更新文档以要求准确标注适配的 DSH 版本，随后完成 `v1.10.0` 发布提交。`v1.10.0` 统一了预设池规则，为 `preset_pool set` 增加校验与确认，扩展会话面板的子智能体预设分组，并在包存在性无法确认时关闭 Lead Office 探测。当天没有拉取请求、issue、评审或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "该版本统一了 `lead-presets.json` 规则：重复 ID 始终采用首次出现的条目，note 截断为 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool list` 现在报告实际生效的预设池及回退原因，`preset_pool set` 则校验已声明预设、要求具备 `tool-subagent-control` 并在写入前请求确认。会话面板新增所有可达后代子智能体的预设分组，Lead 的 Office 探测在无法确定包是否存在时会同时禁用两行兼容配置。"
+          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 始终采用首次出现项，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool set` 现在会校验已声明、未损坏且挂载启用的 `@deepseek-ai/dsh-tool-subagent-control` 的预设，并要求用户确认；`preset_pool list` 会报告实际生效的池及回退原因。会话面板现可分组显示所有可达后代子智能体并使用一致的回退标签；当无法判断包是否存在时，Lead 的两行 Office 兼容配置都会禁用。"
         }
       ]
     }
@@ -259,5 +259,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "9b8e0f6f6dfd8fac0cd6384d38bc8bd3a196b970becc6e12af5c59ab18054763"
+  "dataHash": "7877361b51fc064d27631da88a63851f2140d8d55243c3c25b7aa4eaefaca7b7"
 }
