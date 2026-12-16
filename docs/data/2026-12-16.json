@@ -3,7 +3,7 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-16T00:51:18.719Z",
+  "generatedAt": "2026-12-16T02:51:17.842Z",
   "empty": false,
   "totals": {
     "commits": 6,
@@ -65,13 +65,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 9,
+      "automated": 11,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 9,
+  "automatedCommits": 11,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -219,24 +219,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "6 own commits plus 9 automated commits across three repositories",
-      "summary": "**6 own commits** were made across two repositories, plus 9 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, four commits updated model-favorites group labels to semibold, documented the style-switcher v1.14 font scope and release notes, added Inter 500/600 fallback weights, and decoupled fonts while tuning the Claude dark canvas. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version in agent documentation and prepared the `v1.10.0` release. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, grouped reachable descendant subagents in the session panel, and disabled Lead Office detection when package availability was inconclusive. No pull requests, issues, or reviews were recorded.",
+      "headline": "6 own commits plus 11 automated commits across three repositories",
+      "summary": "**6 own commits** were made across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, with no pull requests, issues, or reviews recorded. In `sogeisetsu/dsh-openchamber-plugins`, four commits updated model-favorite group labels to semibold, documented the style-switcher v1.14 font scope and release notes, added Inter 500/600 fallback weights, and decoupled fonts while tuning the Claude dark canvas. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version in agent documentation and prepared the `v1.10.0` release. The release unified preset-pool rules, added validation and confirmation to `preset_pool set`, grouped reachable descendant subagents in the session panel, and disabled Lead Office detection when package availability was uncertain. It also updated plugin descriptions and README material, and required a full restart of DeepSeek Harness for browser artifacts to take effect. In `sogeisetsu/sogeisetsu`, **11 automated commits** by `github-actions[bot]` were recorded separately from the user's own commits.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "The release unified `lead-presets.json` handling so duplicate IDs use their first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared presets and their `tool-subagent-control` dependency and requests confirmation before writing, while `preset_pool list` reports the effective pool and fallback reasons. The session panel now groups all reachable descendant subagents with consistent fallback labels, and Lead Office detection disables both compatibility rows when package presence cannot be determined."
+          "summary": "The release unified `lead-presets.json` handling so duplicate IDs resolve to the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool list` now reports the effective pool and fallback reasons, while `preset_pool set` validates declared presets, requires the enabled `@deepseek-ai/dsh-tool-subagent-control`, and requests confirmation before writing. The session panel now groups all reachable descendant subagents, and Lead Office detection is disabled when package presence cannot be confirmed. Documentation and plugin descriptions were updated, and the browser artifacts require a full DeepSeek Harness restart before the new panel behavior appears."
         }
       ]
     },
     "zh": {
-      "headline": "6 次本人提交，另有 9 次自动提交，涉及三个仓库",
-      "summary": "当天在两个仓库完成 **6 次本人提交**，另有 9 次由 `github-actions[bot]` 自动提交，记录位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 的四次提交中，将 model-favorites 分组标签改为半粗体，补充 style-switcher v1.14 字体范围与发布说明，新增 Inter 500/600 回退字重，并解耦字体配置、调整 Claude 深色画布。在 `sogeisetsu/subagent-preset-select` 的两次提交中，要求 agent 文档注明准确的适配 DSH 版本，并完成 `v1.10.0` 发布准备。该版本统一预设池规则，为 `preset_pool set` 增加校验与确认，在会话面板中分组所有可达后代子智能体，并在无法确认包是否存在时关闭 Lead Office 探测。当天没有拉取请求、issue 或评审记录。",
+      "headline": "6 次本人提交，另有 11 次自动提交，涉及三个仓库",
+      "summary": "**6 次本人提交**分布在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select`，当天没有记录到拉取请求、issue 或评审。在 `sogeisetsu/dsh-openchamber-plugins` 的四次提交中，将模型收藏分组标签改为半粗体，记录样式切换器 v1.14 的字体范围与发布说明，增加 Inter 500/600 回退字重，并解耦字体配置、调整 Claude 深色画布。在 `sogeisetsu/subagent-preset-select` 的两次提交中，要求代理文档注明准确的适配 DSH 版本，并完成 `v1.10.0` 发布准备。该版本统一了预设池规则，为 `preset_pool set` 增加校验与确认，在会话面板中分组所有可达后代子智能体，并在无法确认包是否存在时禁用 Lead 的 Office 探测。插件描述和 README 也已更新，浏览器产物需完全重启 DeepSeek Harness 后才会生效。`sogeisetsu/sogeisetsu` 另有 **11 次由 `github-actions[bot]` 自动提交**，与本人提交分开计数。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 始终采用首次出现的条目，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool set` 现在会校验预设是否已声明且挂载 `tool-subagent-control`，并在写入前请求确认；`preset_pool list` 会报告实际生效的池及回退原因。会话面板现可分组所有可达后代子智能体并使用一致的回退标签；当无法判断相关包是否存在时，Lead 的两行 Office 兼容配置都会禁用。"
+          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 以首次出现为准，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool list` 现在报告实际生效的池及回退原因，`preset_pool set` 会校验已声明预设、要求启用 `@deepseek-ai/dsh-tool-subagent-control`，并在写入前请求确认。会话面板现在会分组所有可达的后代子智能体；当无法确认相关包是否存在时，Lead 的 Office 探测行会被禁用。插件描述和文档同步更新，浏览器产物需完全重启 DeepSeek Harness 后才会呈现新的面板行为。"
         }
       ]
     }
@@ -244,5 +244,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "117d0f818a6cfe0ca9ab5d1cb66d2c1520626136e1e75b88de4649a09c343af2"
+  "dataHash": "248ad2cf48d5fdb44f2f368cc0c048d796178ec7e9e8e95318aef2354709941e"
 }
