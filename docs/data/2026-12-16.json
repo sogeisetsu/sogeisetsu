@@ -3,7 +3,7 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-16T04:51:08.511Z",
+  "generatedAt": "2026-12-16T06:51:08.195Z",
   "empty": false,
   "totals": {
     "commits": 9,
@@ -80,13 +80,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 12,
+      "automated": 14,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 12,
+  "automatedCommits": 14,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -234,24 +234,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "9 own commits plus 12 automated commits across three repositories",
-      "summary": "The day recorded **9 own commits** plus 12 automated commits by `github-actions[bot]` across three repositories. In `sogeisetsu/dsh-openchamber-plugins`, seven commits released `selection-tools` 0.5.27, clarified comment staging and preview documentation, rewrote plugin descriptions for quote comments, and changed model-favorite group labels to semibold. The same repository added Inter 500/600 fallback weights to `style-switcher`, decoupled fonts, tuned the Claude dark canvas, and documented the v1.14 font scope. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version in agent documentation and prepared release `v1.10.0`. The `sogeisetsu/sogeisetsu` repository had no own commits, while `github-actions[bot]` produced 12 automated commits there. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "9 own commits plus 14 automated commits across three repositories",
+      "summary": "**9 own commits** were made across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **14 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work covered the `selection-tools` 0.5.27 release, clarified comment staging and preview documentation, rewrote plugin descriptions for quote comments, and switched model-favorites group labels to semibold. The same repository added Inter 500/600 fallback weights to `style-switcher`, decoupled fonts, tuned the Claude dark canvas, and documented the v1.14 font scope and release notes. In `sogeisetsu/subagent-preset-select`, documentation now requires an accurate adapted DSH version, followed by the `v1.10.0` release commit. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "`v1.10.0` unified `lead-presets.json` pool rules: duplicate IDs resolve to the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool list` now reports the effective pool and fallback reasons, while `preset_pool set` validates declared presets, requires `tool-subagent-control`, and requests confirmation before writing. The session panel gained a subagent-preset grouping covering all reachable descendants, and Lead Office detection now disables both compatibility rows when the probe is inconclusive. The release also updated bilingual plugin descriptions and README guidance, and requires DSH `0.2.2-rc.5` or newer."
+          "summary": "The release unified `lead-presets.json` pool rules: duplicate ids resolve to the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool list` now reports the effective pool and fallback reasons, while `preset_pool set` validates declared presets, requires the enabled `@deepseek-ai/dsh-tool-subagent-control` mount, and asks for confirmation before writing. The session panel now groups all reachable descendant subagents, and the Lead Office compatibility row is enabled only when package detection is conclusive. Upgrading requires fully restarting DeepSeek Harness for browser artifacts to load, and new sessions are needed to use the updated Lead preset."
         }
       ]
     },
     "zh": {
-      "headline": "9 次本人提交，另有 12 次自动提交，涉及三个仓库",
-      "summary": "当天在三个仓库共记录 **9 次本人提交**，另有 12 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的七次提交中，发布了 `selection-tools` 0.5.27，补充了评论暂存与预览说明，重写了引用评论的插件描述，并将模型收藏分组标签改为半粗体。同一仓库还为 `style-switcher` 增加 Inter 500/600 回退字重，解耦字体并调整 Claude 深色画布，同时记录了 v1.14 的字体范围。在 `sogeisetsu/subagent-preset-select` 的两次提交中，要求智能体文档注明准确的适配 DSH 版本，并准备发布 `v1.10.0`。`sogeisetsu/sogeisetsu` 没有本人提交，但 `github-actions[bot]` 在该仓库产生了 12 次自动提交。当天没有拉取请求、issue、评审或讨论记录。",
+      "headline": "9 次本人提交，另有 14 次自动提交，分布在三个仓库",
+      "summary": "当天在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select` 完成 **9 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生 **14 次自动提交**。在 `sogeisetsu/dsh-openchamber-plugins` 中，工作涵盖 `selection-tools` 0.5.27 发布、澄清评论暂存与预览说明、重写引用评论的插件描述，并将模型收藏分组标签改为半粗体。该仓库还为 `style-switcher` 增加 Inter 500/600 回退字重、解耦字体、调整 Claude 深色画布，并记录 v1.14 字体范围与发布说明。在 `sogeisetsu/subagent-preset-select` 中，先更新文档以要求准确的适配 DSH 版本，随后完成 `v1.10.0` 发布提交。当天没有拉取请求、issue、评审或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "`v1.10.0` 统一了 `lead-presets.json` 的预设池规则：重复 ID 以首次出现为准，note 截断至 160 个字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool list` 现在报告实际生效的池及回退原因，`preset_pool set` 则校验已声明预设、要求挂载 `tool-subagent-control`，并在写入前请求确认。会话面板新增子智能体预设分组，覆盖所有可达后代；Lead 的 Office 探测无法得出结论时会同时禁用两行兼容配置。此次发布还更新了双语插件描述与 README，并要求使用 DSH `0.2.2-rc.5` 或更高版本。"
+          "summary": "该版本统一了 `lead-presets.json` 的预设池规则：重复 id 以首次出现为准，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool list` 现在报告实际生效的池及回退原因，`preset_pool set` 会校验已声明预设、要求挂载启用的 `@deepseek-ai/dsh-tool-subagent-control`，并在写入前请求确认。会话面板现在会统计所有可达后代子智能体，Lead 的 Office 兼容行仅在包探测结论明确时启用。升级后需完全退出并重开 DeepSeek Harness 才会加载浏览器产物，使用更新后的 Lead 预设需新建会话。"
         }
       ]
     }
@@ -259,5 +259,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "6c742744ef6104b8007bf4e41f7a01210c9cabf1dfa7378aae39d80ca3d69981"
+  "dataHash": "30e591cd5a2657125439d67957d90d228a553e8b89dee758718b87c22bbe0785"
 }
