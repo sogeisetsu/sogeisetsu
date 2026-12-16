@@ -3,15 +3,39 @@
   "windowStart": "2026-12-15T00:00:00+08:00",
   "windowEnd": "2026-12-16T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-15T16:51:05.889Z",
+  "generatedAt": "2026-12-16T00:51:02.669Z",
   "empty": false,
   "totals": {
-    "commits": 1,
+    "commits": 4,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6f3ede387be21943a7b0e1fe3c883d669b8fe910",
+          "message": "docs(metadata): sync descriptions and docs with hardened behavior",
+          "ts": "2026-12-15T15:50:53Z"
+        },
+        {
+          "sha": "e51e1ecbb1ad9f41a065ee1f73605969396eb7a4",
+          "message": "fix(preset-label): group all descendants with shipped label fallback",
+          "ts": "2026-12-15T15:50:36Z"
+        },
+        {
+          "sha": "063dc96c63ec816a1fedca4466b2b299be831801",
+          "message": "fix(lead-pool): unify pool rules and harden preset_pool",
+          "ts": "2026-12-15T15:50:20Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
       "count": 1,
@@ -176,18 +200,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "1 own commit plus 21 automated commits",
-      "summary": "**1 own commit** was made in `sogeisetsu/dsh-openchamber-plugins`, addressing audit fixes in model favorites and smoothing sticky-group wheel scrolling. The same repository recorded no additional automated commits. In `sogeisetsu/sogeisetsu`, there were **21 automated commits** by `github-actions[bot]` and no own commits. No pull requests, issues, reviews, releases, stars, replies, state changes, or discussions were recorded for the day.",
+      "headline": "4 own commits plus 21 automated commits",
+      "summary": "**4 own commits** were made across two repositories, plus 21 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/subagent-preset-select`, three commits synchronized metadata and documentation with hardened behavior, grouped all descendants using a shipped-label fallback, and unified pool rules while hardening `preset_pool`. In `sogeisetsu/dsh-openchamber-plugins`, one commit applied audit fixes to model favorites and smoothed sticky-group wheel scrolling. No pull requests, issues, reviews, releases, discussions, replies, or state changes were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "1 次本人提交，另有 21 次自动提交",
-      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 完成 **1 次本人提交**，处理模型收藏的审计修复，并优化粘性分组滚轮的滚动体验。该仓库没有其他自动提交。`sogeisetsu/sogeisetsu` 有 **21 次自动提交**，均由 `github-actions[bot]` 创建，没有本人提交。当天没有记录拉取请求、issue、评审、发布、star、回复、状态变更或讨论。",
+      "headline": "4 次本人提交，另有 21 次自动提交",
+      "summary": "**4 次本人提交**分布在两个仓库，另有 21 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/subagent-preset-select` 的三次提交中，同步了元数据与文档以匹配加固后的行为，将所有后代分组并采用已发布标签作为回退方案，同时统一了池规则并加固 `preset_pool`。在 `sogeisetsu/dsh-openchamber-plugins` 的一次提交中，修复了模型收藏的审计问题，并优化了粘性分组滚轮的滚动体验。当天没有拉取请求、issue、评审、发布、讨论、回复或状态变更记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "22652058fa59c718c33c581de195689deed93e8d7ef0519c0bf9d2cb3efaf35d"
+  "dataHash": "5afc006a7c37c893348303c727c4a62d90c950481905ca0e9e8f4f1a322a71ed"
 }

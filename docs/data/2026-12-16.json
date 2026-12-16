@@ -3,31 +3,88 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-15T22:51:19.448Z",
-  "empty": true,
+  "generatedAt": "2026-12-16T00:51:18.719Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 6,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6137962c31f3986116e6af1f810cf5219350e264",
+          "message": "fix(model-favorites): use semibold group labels",
+          "ts": "2026-12-16T00:12:24Z"
+        },
+        {
+          "sha": "05f82a4035a3575ee6a72a669702843731f84605",
+          "message": "docs(style-switcher): document v1.14 font scope and release notes",
+          "ts": "2026-12-15T23:52:55Z"
+        },
+        {
+          "sha": "d67215ea22650f6ddc0635aab0771739cde7a211",
+          "message": "feat(style-switcher): add Inter 500/600 fallback weights",
+          "ts": "2026-12-15T23:52:42Z"
+        },
+        {
+          "sha": "58d7c1bf8aa2afb7231a6f5e7bbaa88ca691ccc2",
+          "message": "feat(style-switcher): decouple fonts and tune Claude dark canvas",
+          "ts": "2026-12-15T23:52:24Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "81707f022d57c2c0a47e7e42772e1aa630912367",
+          "message": "docs(agents): require accurate adapted DSH version",
+          "ts": "2026-12-16T00:04:01Z"
+        },
+        {
+          "sha": "b6d593fca2b739d3059839d34c88554f71507564",
+          "message": "chore(release): 1.10.0",
+          "ts": "2026-12-15T23:53:37Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 7,
+      "automated": 9,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 7,
+  "automatedCommits": 9,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.10.0",
+      "name": "v1.10.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.10.0",
+      "publishedAt": "2026-12-15T23:55:00Z",
+      "notes": "# v1.10.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **预设池规则统一**：`lead-presets.json` 中重复 id 一律以第一次出现为准（即使首条没有 note）；手写的超长 note 在所有读取路径都截断到 160 字符，只有前 12 条 note 注入 Lead 系统提示；人设文本明确说明 note 是用户提供的路由提示、不是指令。`preset_pool list` 现在报告实际生效的池：文件缺失、JSON 损坏、非数组或没有可用 id 时显示内置回退 `worker`、`reader`、`cordis` 并列出原因与 issues（重复/非法/未声明/损坏/缺少 `tool-subagent-control` 等）。\n- **`preset_pool set` 校验并请求确认**：写入前校验每个 id 是已声明且未损坏的预设，并且其组成挂载了启用的 `@deepseek-ai/dsh-tool-subagent-control`；写入前会请求用户确认（没有可用审批通道时拒绝），因为池里的 note 会进入之后 Lead 会话的系统提示。工具参数同时接受 id 字符串和 `{ id, note }` 对象，输出附带 issues。\n- **会话面板的「子智能体预设」分组**：现在统计所有可达后代子智能体（包括孙辈），标签回退与官方子智能体面板一致（`label` → 会话标题 → 名称或 id），不会因缺少名称字段漏掉子智能体；`external` 条目不计入；打开面板时会刷新当前会话投影。\n- **Lead 的 Office 探测失败关闭**：只有确认对应包存在且另一个包名不存在时才启用那一行，探测无法下结论时两行都禁用，避免旧版 DSH 因缺包拖垮整个 Lead 预设挂载。\n- **描述与文档**：插件卡片、安装包描述与 README 改为会话面板中的子智能体预设分区；README 说明 Lead 与 `standard` 的实际差异（不含 `tool-cordis`、关闭 `apply_patch`、Office 兼容行）以及整份复制 `standard` 的升级注意。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.10.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + office/document 兼容行 + allowedAgentPresets + persona + 池工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # 会话面板里的预设分组（浏览器产物）\n│ ├── index.js, client.js, cordis.patch.yml\n└── pool/ # 池文件单元：播种 + Agent 编辑工具\n ├── index.js # 首次挂载播种与升级判断\n ├── tool.js # `preset_pool` 工具（list / set）\n ├── format.js # 共享的 id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 直接升级即可，不需要改配置，已有的 `<profile>/lead-presets.json` 原样保留。\n- 浏览器产物只在页面加载时进入模块图：升级后**完全退出并重开 DeepSeek Harness**，会话面板分区与刷新行为才会更新。\n- `preset_pool set` 现在会先请求用户确认；如果池里的自定义 preset 没有挂载 `@deepseek-ai/dsh-tool-subagent-control`，`set` 会拒绝它——在该 preset 的声明里补上 `tool-subagent-control` 行即可。手动编辑池文件不受 `set` 校验影响。\n- 已打开的会话不会切换预设；要使用更新后的 Lead 请开一个**新会话**。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@1.10.0`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@1.10.0`\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.10.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v1.10.0`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json`（用户状态不归插件清理）。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Unified pool rules.** In `lead-presets.json` a duplicated id now always resolves to its first occurrence (even when that first entry has no note); hand-edited notes longer than 160 characters are cut on every read path, and only the first 12 notes are injected into the Lead prompt. The persona text now marks notes as user-provided routing hints, not instructions. `preset_pool list` reports the effective pool: when the file is missing, invalid JSON, not an array, or has no usable id, it shows the built-in `worker`, `reader`, `cordis` fallback with the reason and issues (duplicates, invalid entries, undeclared/broken presets, missing `tool-subagent-control`).\n- **`preset_pool set` validates and asks for confirmation.** Before writing, every id is checked against the declared, mountable presets and must mount an enabled `@deepseek-ai/dsh-tool-subagent-control` row; the write also asks the user for approval (and is denied when no approval channel exists), because pool notes become part of later Lead prompts. The tool arguments accept both id strings and `{ id, note }` objects, and the output includes issues.\n- **Session panel preset grouping.** The **Subagent presets** section now counts all reachable descendant subagents (including grandchildren), uses the shipped label fallback (`label` → Session title → entry name/id) so children without a name field are no longer dropped, skips `external` entries, and refreshes the observed Session's projections once when the panel subscribes.\n- **Fail-closed Office probe in Lead.** A compatibility row is enabled only when its own package is positively found and the other package name is absent; an inconclusive probe disables both rows, so an older DSH can no longer fail the whole preset mount on a missing package.\n- **Metadata and docs.** The plugin card, package description, and READMEs now describe the Session panel's child-preset section; the READMEs state the actual differences between Lead and `standard` (no `tool-cordis`, `apply_patch` disabled, the Office compatibility row) and the copy caveat when upgrading DSH.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.10.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + office/document compatibility rows + allowedAgentPresets + persona + pool tool row…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -160,9 +217,32 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "6 own commits plus 9 automated commits across three repositories",
+      "summary": "**6 own commits** were made across two repositories, plus 9 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, four commits updated model-favorites group labels to semibold, documented the style-switcher v1.14 font scope and release notes, added Inter 500/600 fallback weights, and decoupled fonts while tuning the Claude dark canvas. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version in agent documentation and prepared the `v1.10.0` release. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, grouped reachable descendant subagents in the session panel, and disabled Lead Office detection when package availability was inconclusive. No pull requests, issues, or reviews were recorded.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.10.0",
+          "summary": "The release unified `lead-presets.json` handling so duplicate IDs use their first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared presets and their `tool-subagent-control` dependency and requests confirmation before writing, while `preset_pool list` reports the effective pool and fallback reasons. The session panel now groups all reachable descendant subagents with consistent fallback labels, and Lead Office detection disables both compatibility rows when package presence cannot be determined."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "6 次本人提交，另有 9 次自动提交，涉及三个仓库",
+      "summary": "当天在两个仓库完成 **6 次本人提交**，另有 9 次由 `github-actions[bot]` 自动提交，记录位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 的四次提交中，将 model-favorites 分组标签改为半粗体，补充 style-switcher v1.14 字体范围与发布说明，新增 Inter 500/600 回退字重，并解耦字体配置、调整 Claude 深色画布。在 `sogeisetsu/subagent-preset-select` 的两次提交中，要求 agent 文档注明准确的适配 DSH 版本，并完成 `v1.10.0` 发布准备。该版本统一预设池规则，为 `preset_pool set` 增加校验与确认，在会话面板中分组所有可达后代子智能体，并在无法确认包是否存在时关闭 Lead Office 探测。当天没有拉取请求、issue 或评审记录。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.10.0",
+          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 始终采用首次出现的条目，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool set` 现在会校验预设是否已声明且挂载 `tool-subagent-control`，并在写入前请求确认；`preset_pool list` 会报告实际生效的池及回退原因。会话面板现可分组所有可达后代子智能体并使用一致的回退标签；当无法判断相关包是否存在时，Lead 的两行 Office 兼容配置都会禁用。"
+        }
+      ]
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "047ea8a018b59f7bc988d394d82b3ec27d85dc31f10a40d1407a407d9e463cee"
+  "dataHash": "117d0f818a6cfe0ca9ab5d1cb66d2c1520626136e1e75b88de4649a09c343af2"
 }
