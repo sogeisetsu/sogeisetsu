@@ -3,10 +3,10 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-16T14:51:16.823Z",
+  "generatedAt": "2026-12-16T16:51:03.559Z",
   "empty": false,
   "totals": {
-    "commits": 17,
+    "commits": 27,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,59 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 15,
+      "count": 25,
       "own": true,
       "messages": [
+        {
+          "sha": "459f984e316067896f72104d9ac7fff9c32d24ce",
+          "message": "docs: sync stale plugin versions in readme and changelog",
+          "ts": "2026-12-16T15:15:11Z"
+        },
+        {
+          "sha": "e1f36045924192fd3332546ea788433731dbf017",
+          "message": "fix(ai-rename,files-show-hidden): fix fenced titles and effect re-arm (0.2.10/0.1.7)",
+          "ts": "2026-12-16T15:13:57Z"
+        },
+        {
+          "sha": "34cb4b7d476050cce013c49c9010fa53f60c5e14",
+          "message": "fix(selection-tools): fix ghost comment dismissal and deduplicate route helpers (0.5.28)",
+          "ts": "2026-12-16T15:12:39Z"
+        },
+        {
+          "sha": "0078f3d1e241e6fcc238dcccd2787b0de89a9d40",
+          "message": "fix(git-operations): close batch file-read escapes and normalize aborts (1.5.1)",
+          "ts": "2026-12-16T15:10:17Z"
+        },
+        {
+          "sha": "ead816a999eaa3a55aa1c10bfa619deca65d310f",
+          "message": "refactor(style-switcher): simplify phase guards, token derivation and state normalization",
+          "ts": "2026-12-16T15:07:29Z"
+        },
+        {
+          "sha": "f973a46fa565230afe174bbd3b91c41da8d9ee15",
+          "message": "fix(collapse-long-user-messages): stop measuring the ellipsis and bump 0.1.14",
+          "ts": "2026-12-16T15:06:54Z"
+        },
+        {
+          "sha": "94f593069feab18272d2951f9ea763d91f74f72d",
+          "message": "refactor(markdown-table-to-clipboard): drop redundant rewrites and unused layout fields",
+          "ts": "2026-12-16T15:06:26Z"
+        },
+        {
+          "sha": "e612413821d43a6d68311fab9f32dcfa0eeb4d39",
+          "message": "refactor(model-favorites): deduplicate storage, listeners and pane key handling",
+          "ts": "2026-12-16T15:05:50Z"
+        },
+        {
+          "sha": "7d645fe43ee91dc024074e7aa3c7bd8f9a815c0d",
+          "message": "fix(mermaid): harden preview updates and bump 1.0.4",
+          "ts": "2026-12-16T15:05:07Z"
+        },
+        {
+          "sha": "64f644bc39fa43d31c744e0010992e4d91d3de29",
+          "message": "refactor(composer-draft-refine,large-text-paste): simplify redundant conditions and render helpers",
+          "ts": "2026-12-16T15:03:38Z"
+        },
         {
           "sha": "fd49d5c62c75deff9bbd836d4f7b5aa345fa748e",
           "message": "docs(dsh): record direct argv git execution mechanism",
@@ -120,13 +170,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 19,
+      "automated": 21,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 19,
+  "automatedCommits": 21,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -274,30 +324,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "17 own commits plus 19 automated commits",
-      "summary": "**17 own commits** were recorded across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **19 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work expanded `git-operations` batch queries, branch deletion in chains, remote URL caching, proxy fallback, and direct argv execution through the sandbox on Windows. The same repository added image copying for rendered Markdown tables, released `selection-tools` 0.5.27, and updated changelogs and documentation for the git and table-copy changes. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version and prepared release 1.10.0. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, expanded the session-panel subagent preset grouping, and disabled Lead Office detection when package availability was inconclusive. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "27 own commits plus 21 automated by github-actions[bot] across 3 repos",
+      "summary": "The day produced **27** own commits and 21 automated commits by `github-actions[bot]` across three repositories. In `sogeisetsu/dsh-openchamber-plugins`, 25 commits addressed multiple plugins: documentation sync for stale versions, fixes for fenced titles and effect re-arm in `ai-rename` and `files-show-hidden` (0.2.10/0.1.7), ghost comment dismissal and route helper deduplication in `selection-tools` (0.5.28), batch file-read escape handling and abort normalization in `git-operations` (1.5.1), simplification of phase guards, token derivation and state normalization in `style-switcher`, ellipsis measurement removal in `collapse-long-user-messages` (0.1.14), redundant rewrite removal in `markdown-table-to-clipboard`, storage and listener deduplication in `model-favorites`, preview hardening in `mermaid` (1.0.4), and condition simplification in `composer-draft-refine` and `large-text-paste`. In `sogeisetsu/subagent-preset-select`, 2 commits updated agent documentation to require accurate adapted DSH version and cut a `chore(release): 1.10.0` tag. The `sogeisetsu/sogeisetsu` repo received only the 21 automated commits. A release `v1.10.0` was published for `sogeisetsu/subagent-preset-select`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "The release unified `lead-presets.json` handling so duplicate IDs use the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared presets and their `tool-subagent-control` mount and requests confirmation before writing, while `preset_pool list` reports the effective pool and fallback reasons. The session panel now groups all reachable descendant subagents, and Lead Office detection disables both compatibility rows when package presence cannot be determined."
+          "summary": "Unifies pool rules so duplicate IDs resolve to first occurrence, notes are truncated to 160 characters on all read paths, and only the first 12 notes are injected into the Lead prompt. Adds validation and confirmation prompt to `preset_pool set`, requiring each ID to be a declared, undamaged preset with enabled `@deepseek-ai/dsh-tool-subagent-control`. Session panel now counts all reachable descendant sub-agents with label fallback matching the official panel, excludes `external` entries, and refreshes the session projection on open. Lead Office detection fails closed: a line enables only when its package exists and the other does not; inconclusive detection disables both."
         }
       ]
     },
     "zh": {
-      "headline": "17 次本人提交，另有 19 次自动提交",
-      "summary": "当天在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select` 完成 **17 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生 **19 次自动提交**。`sogeisetsu/dsh-openchamber-plugins` 扩展了 `git-operations` 的批量查询、链式分支删除、远程 URL 缓存和代理回退，并支持在 Windows 上通过沙箱直接执行 argv。该仓库还新增了将渲染后的 Markdown 表格复制为图片的功能，发布 `selection-tools` 0.5.27，并更新了 git 与表格复制相关的变更日志和文档。`sogeisetsu/subagent-preset-select` 的两次提交要求准确标注适配的 DSH 版本，并完成 1.10.0 发布准备。`v1.10.0` 统一了预设池规则，为 `preset_pool set` 增加校验与确认，扩展会话面板的子智能体预设分组，并在无法确认包是否存在时关闭 Lead Office 探测。当天没有记录拉取请求、issue、评审或讨论。",
+      "headline": "3 个仓库共 27 次本人提交，另有 21 次由 github-actions[bot] 自动提交",
+      "summary": "当天在三个仓库共产生 **27** 次本人提交，另有 21 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，25 次提交覆盖多个插件：同步过时插件版本的文档，修复 `ai-rename` 与 `files-show-hidden` 的围栏标题与效果重新激活（0.2.10/0.1.7），修复 `selection-tools` 的幽灵评论关闭与路由助手去重（0.5.28），处理 `git-operations` 的批量文件读取转义与中止规范化（1.5.1），简化 `style-switcher` 的阶段守卫、令牌派生与状态归一化，移除 `collapse-long-user-messages` 的省略号测量（0.1.14），清理 `markdown-table-to-clipboard` 的冗余重写，去重 `model-favorites` 的存储、监听器与面板键处理，强化 `mermaid` 预览更新（1.0.4），以及简化 `composer-draft-refine` 与 `large-text-paste` 的冗余条件与渲染助手。在 `sogeisetsu/subagent-preset-select` 中，2 次提交更新代理文档要求准确的适配 DSH 版本，并打 `chore(release): 1.10.0` 标签。`sogeisetsu/sogeisetsu` 仅收到 21 次自动提交。`sogeisetsu/subagent-preset-select` 发布了 `v1.10.0` 版本。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 采用首次出现项，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 提示词。`preset_pool set` 现在会校验已声明的预设及其 `tool-subagent-control` 挂载，并在写入前请求确认；`preset_pool list` 会报告实际生效的池及回退原因。会话面板现可归组所有可达后代子智能体；当无法判断包是否存在时，Lead Office 探测会同时禁用两行兼容配置。"
+          "summary": "统一预设池规则：重复 ID 以首次出现为准，所有读取路径将手写超长 note 截断至 160 字符，仅前 12 条 note 注入 Lead 提示词。`preset_pool set` 新增校验与确认提示，要求每个 ID 为已声明且未损坏的预设，且挂载了启用的 `@deepseek-ai/dsh-tool-subagent-control`。会话面板的「子智能体预设」分组现统计所有可达后代子智能体（含孙辈），标签回退与官方面板一致，不计入 `external` 条目，打开面板时刷新当前会话投影。Lead 的 Office 探测采用失败关闭策略：仅当对应包存在且另一包名不存在时启用该行，无法下结论时两行均禁用。"
         }
       ]
     }
   },
-  "aiProvider": "nvidia-minimax-flash",
-  "aiModel": "minimaxai/minimax-m3.1-flash",
+  "aiProvider": "nvidia-nemotron-ultra",
+  "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "ca1be06c2db24ffeafcb44766e5f98830f8edc86d32a2b15accd8ed0d2f6a5f3"
+  "dataHash": "b6b14506384eaa413e9704d92870e77766921d641ee53d5ff129ae461460adfb"
 }
