@@ -3,7 +3,7 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-16T06:59:44.101Z",
+  "generatedAt": "2026-12-16T08:51:13.554Z",
   "empty": false,
   "totals": {
     "commits": 9,
@@ -80,13 +80,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 15,
+      "automated": 16,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 15,
+  "automatedCommits": 16,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -234,24 +234,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "9 own commits plus 15 automated commits across three repositories",
-      "summary": "**9 own commits** were made across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **15 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work covered the `selection-tools` 0.5.27 release, clarified comment staging and preview documentation, rewrote plugin descriptions for quote comments, and changed model-favorites group labels to semibold. The same repository added Inter 500/600 fallback weights to `style-switcher`, decoupled fonts, tuned the Claude dark canvas, and documented the v1.14 font scope. In `sogeisetsu/subagent-preset-select`, documentation now requires an accurate adapted DSH version, followed by the `v1.10.0` release. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, grouped reachable descendant subagents in the session panel, and disabled Lead Office detection when package probing is inconclusive. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "9 own commits plus 16 automated commits across three repositories",
+      "summary": "**9 own commits** were recorded across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, alongside **16 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work covered the `0.5.27` selection-tools release, rewritten plugin descriptions and documentation for quote comments, semibold model-favorite group labels, and `style-switcher` changes including Inter 500/600 fallback weights, decoupled fonts, and a tuned Claude dark canvas. The `style-switcher` documentation also records the `v1.14` font scope and release notes. In `sogeisetsu/subagent-preset-select`, documentation now requires an accurate adapted DSH version, followed by the `1.10.0` release commit. The release unified preset-pool rules, added validation and confirmation to `preset_pool set`, expanded the session-panel subagent preset grouping, and disabled Lead Office detection when package probing is inconclusive. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "The release unified `lead-presets.json` handling so duplicate IDs resolve to the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared presets and their `tool-subagent-control` mount, requests confirmation, and reports issues, while `preset_pool list` exposes the effective pool or built-in fallback with reasons. The session panel now groups all reachable descendant subagents with consistent label fallback, and Lead Office detection disables both rows when package probing is inconclusive."
+          "summary": "The release unified `lead-presets.json` handling so duplicate IDs resolve to the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool list` now reports the effective pool and fallback reasons, while `preset_pool set` validates declared presets, requires the enabled `@deepseek-ai/dsh-tool-subagent-control` mount, and requests confirmation before writing. The session panel now groups all reachable descendant subagents with consistent fallback labels, and Lead Office detection is disabled when package probing cannot confirm the required package state."
         }
       ]
     },
     "zh": {
-      "headline": "9 次本人提交，另有 15 次自动提交，覆盖三个仓库",
-      "summary": "**9 次本人提交**分布在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select`，另有 **15 次由 `github-actions[bot]` 自动提交**的记录位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 中，工作涉及 `selection-tools` 0.5.27 发布、补充评论暂存与预览说明、重写引用评论的插件描述，并将模型收藏分组标签改为半粗体。该仓库还为 `style-switcher` 增加 Inter 500/600 回退字重、解耦字体、调整 Claude 深色画布，并记录 v1.14 字体范围。在 `sogeisetsu/subagent-preset-select` 中，先更新文档以要求准确标注适配的 DSH 版本，随后发布 `v1.10.0`。`v1.10.0` 统一了预设池规则，为 `preset_pool set` 增加校验与确认，在会话面板中归组所有可达后代子智能体，并在包探测无法得出结论时关闭 Lead Office 探测。当天没有拉取请求、issue、评审或讨论记录。",
+      "headline": "9 次本人提交，另有 16 次自动提交，分布于三个仓库",
+      "summary": "当天在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select` 完成 **9 次本人提交**，并在 `sogeisetsu/sogeisetsu` 记录 **16 次由 `github-actions[bot]` 自动提交的提交**。`sogeisetsu/dsh-openchamber-plugins` 的工作涵盖 `0.5.27` selection-tools 发布、重写引用评论相关插件描述与文档、将模型收藏分组标签改为半粗体，以及为 `style-switcher` 增加 Inter 500/600 回退字重、解耦字体并调整 Claude 深色画布。其文档还补充了 `v1.14` 字体范围与发布说明。`sogeisetsu/subagent-preset-select` 先更新文档，要求准确标注适配的 DSH 版本，随后完成 `1.10.0` 发布提交。该版本统一了预设池规则，为 `preset_pool set` 加入校验与确认，扩展会话面板的子智能体预设分组，并在包探测无法得出结论时关闭 Lead Office 探测。当天没有 pull request、issue、review 或讨论记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 始终采用首次出现的条目，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool set` 现在会校验已声明的预设及其 `tool-subagent-control` 挂载、请求确认并报告 issues，`preset_pool list` 则展示实际生效的池或内置回退及原因。会话面板新增所有可达后代子智能体的分组，并统一标签回退逻辑；当包探测无法确定时，Lead 的 Office 探测两行都会禁用。"
+          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 以首次出现为准，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool list` 现在报告实际生效的池及回退原因，`preset_pool set` 则校验已声明预设、要求启用 `@deepseek-ai/dsh-tool-subagent-control` 挂载，并在写入前请求确认。会话面板现可分组显示所有可达后代子智能体并使用一致的回退标签；当包探测无法确认所需包状态时，Lead Office 探测会被禁用。"
         }
       ]
     }
@@ -259,5 +259,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "d9291408d77d4bef11e354d63ba8468885ecf874a1fde3ac9774ebd05016151b"
+  "dataHash": "89541099c0ebb4be7f86257b11ae080950a1c1d37c94ff587c6695aa54a56e25"
 }
