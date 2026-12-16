@@ -3,10 +3,10 @@
   "windowStart": "2026-12-16T00:00:00+08:00",
   "windowEnd": "2026-12-17T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-16T12:51:08.659Z",
+  "generatedAt": "2026-12-16T14:51:16.823Z",
   "empty": false,
   "totals": {
-    "commits": 9,
+    "commits": 17,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,49 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 7,
+      "count": 15,
       "own": true,
       "messages": [
+        {
+          "sha": "fd49d5c62c75deff9bbd836d4f7b5aa345fa748e",
+          "message": "docs(dsh): record direct argv git execution mechanism",
+          "ts": "2026-12-16T14:20:31Z"
+        },
+        {
+          "sha": "41660d9a16537cf41e30b9472fda0edb4c169e2b",
+          "message": "docs(git-operations): release 1.5.0 with direct argv and network batching notes",
+          "ts": "2026-12-16T14:10:32Z"
+        },
+        {
+          "sha": "c939e2b4066c1bd136971f004ba3eb75a46daf81",
+          "message": "feat(git-operations): expand batch queries and allow branch deletion in chains",
+          "ts": "2026-12-16T14:04:21Z"
+        },
+        {
+          "sha": "1b257b7897cd87eac1e645efb758309cd1621336",
+          "message": "perf(git-operations): cache remote URLs and add proxy fallback",
+          "ts": "2026-12-16T14:00:34Z"
+        },
+        {
+          "sha": "d437a3cf5167dfc5e73f916ce9e61ebe7c171a84",
+          "message": "feat(git-operations): run args directly through the sandbox on Windows",
+          "ts": "2026-12-16T13:56:41Z"
+        },
+        {
+          "sha": "517bfff0fb12abf01bb4364b2ecf91d1c3a27d3c",
+          "message": "docs: record table-copy image release in changelog and backlog",
+          "ts": "2026-12-16T13:49:52Z"
+        },
+        {
+          "sha": "a081a170e8616d981bacc89d91a67743576ca340",
+          "message": "docs(markdown-table-to-clipboard): document image copy and bump 0.1.3",
+          "ts": "2026-12-16T13:49:41Z"
+        },
+        {
+          "sha": "a47d5da19d07e9cf4fc772e1a15476ea1ddeba45",
+          "message": "feat(markdown-table-to-clipboard): copy rendered tables as images",
+          "ts": "2026-12-16T13:49:31Z"
+        },
         {
           "sha": "c4eba1f25ff644624b92a3b7502c708a3efb0510",
           "message": "chore(selection-tools): release 0.5.27",
@@ -80,13 +120,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 18,
+      "automated": 19,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 19,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -234,24 +274,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "9 own commits plus 18 automated commits across three repositories",
-      "summary": "**9 own commits** were made across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **18 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work covered the `selection-tools` 0.5.27 release, rewritten quote-comment documentation, semibold model-favorite group labels, and `style-switcher` changes including Inter 500/600 fallback weights, decoupled fonts, and a tuned Claude dark canvas. In `sogeisetsu/subagent-preset-select`, documentation now requires an accurate adapted DSH version, followed by the `v1.10.0` release commit. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, expanded the session-panel subagent preset grouping, and disabled Lead Office detection when package availability is inconclusive. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "17 own commits plus 19 automated commits",
+      "summary": "**17 own commits** were recorded across `sogeisetsu/dsh-openchamber-plugins` and `sogeisetsu/subagent-preset-select`, plus **19 automated commits** by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, work expanded `git-operations` batch queries, branch deletion in chains, remote URL caching, proxy fallback, and direct argv execution through the sandbox on Windows. The same repository added image copying for rendered Markdown tables, released `selection-tools` 0.5.27, and updated changelogs and documentation for the git and table-copy changes. In `sogeisetsu/subagent-preset-select`, two commits required an accurate adapted DSH version and prepared release 1.10.0. The `v1.10.0` release unified preset-pool rules, added validation and confirmation to `preset_pool set`, expanded the session-panel subagent preset grouping, and disabled Lead Office detection when package availability was inconclusive. No pull requests, issues, reviews, or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "The release unified `lead-presets.json` handling so duplicate IDs use their first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared, intact presets with the enabled `@deepseek-ai/dsh-tool-subagent-control` and requires user confirmation, while `preset_pool list` reports the effective pool and fallback reasons. The session panel now groups all reachable descendant subagents with consistent fallback labels, and Lead Office detection disables both compatibility rows when package presence cannot be determined."
+          "summary": "The release unified `lead-presets.json` handling so duplicate IDs use the first occurrence, notes are truncated to 160 characters, and only the first 12 notes enter the Lead prompt. `preset_pool set` now validates declared presets and their `tool-subagent-control` mount and requests confirmation before writing, while `preset_pool list` reports the effective pool and fallback reasons. The session panel now groups all reachable descendant subagents, and Lead Office detection disables both compatibility rows when package presence cannot be determined."
         }
       ]
     },
     "zh": {
-      "headline": "9 次本人提交，另有 18 次自动提交，涉及三个仓库",
-      "summary": "**9 次本人提交**分布在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select`，另有 **18 次由 `github-actions[bot]` 自动提交**的记录位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 中，工作涵盖 `selection-tools` 0.5.27 发布、引用评论文档重写、模型收藏分组的半粗体标签，以及 `style-switcher` 的 Inter 500/600 回退字重、字体解耦和 Claude 深色画布调整。在 `sogeisetsu/subagent-preset-select` 中，先更新文档以要求准确标注适配的 DSH 版本，随后完成 `v1.10.0` 发布提交。`v1.10.0` 统一了预设池规则，为 `preset_pool set` 增加校验与确认，扩展会话面板的子智能体预设分组，并在包存在性无法确认时关闭 Lead Office 探测。当天没有拉取请求、issue、评审或讨论记录。",
+      "headline": "17 次本人提交，另有 19 次自动提交",
+      "summary": "当天在 `sogeisetsu/dsh-openchamber-plugins` 和 `sogeisetsu/subagent-preset-select` 完成 **17 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生 **19 次自动提交**。`sogeisetsu/dsh-openchamber-plugins` 扩展了 `git-operations` 的批量查询、链式分支删除、远程 URL 缓存和代理回退，并支持在 Windows 上通过沙箱直接执行 argv。该仓库还新增了将渲染后的 Markdown 表格复制为图片的功能，发布 `selection-tools` 0.5.27，并更新了 git 与表格复制相关的变更日志和文档。`sogeisetsu/subagent-preset-select` 的两次提交要求准确标注适配的 DSH 版本，并完成 1.10.0 发布准备。`v1.10.0` 统一了预设池规则，为 `preset_pool set` 增加校验与确认，扩展会话面板的子智能体预设分组，并在无法确认包是否存在时关闭 Lead Office 探测。当天没有记录拉取请求、issue、评审或讨论。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.10.0",
-          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 始终采用首次出现项，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 系统提示。`preset_pool set` 现在会校验已声明、未损坏且挂载启用的 `@deepseek-ai/dsh-tool-subagent-control` 的预设，并要求用户确认；`preset_pool list` 会报告实际生效的池及回退原因。会话面板现可分组显示所有可达后代子智能体并使用一致的回退标签；当无法判断包是否存在时，Lead 的两行 Office 兼容配置都会禁用。"
+          "summary": "该版本统一了 `lead-presets.json` 的处理规则：重复 ID 采用首次出现项，note 截断至 160 字符，且只有前 12 条 note 会进入 Lead 提示词。`preset_pool set` 现在会校验已声明的预设及其 `tool-subagent-control` 挂载，并在写入前请求确认；`preset_pool list` 会报告实际生效的池及回退原因。会话面板现可归组所有可达后代子智能体；当无法判断包是否存在时，Lead Office 探测会同时禁用两行兼容配置。"
         }
       ]
     }
@@ -259,5 +299,5 @@
   "aiProvider": "nvidia-minimax-flash",
   "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "7877361b51fc064d27631da88a63851f2140d8d55243c3c25b7aa4eaefaca7b7"
+  "dataHash": "ca1be06c2db24ffeafcb44766e5f98830f8edc86d32a2b15accd8ed0d2f6a5f3"
 }
