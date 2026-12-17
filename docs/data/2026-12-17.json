@@ -3,27 +3,51 @@
   "windowStart": "2026-12-17T00:00:00+08:00",
   "windowEnd": "2026-12-18T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-17T02:51:06.606Z",
-  "empty": true,
+  "generatedAt": "2026-12-17T04:51:11.041Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 3,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "9f4d2e903200330c360c11fbafb40608b16da2c6",
+          "message": "chore(model-favorites): release 2.4.12",
+          "ts": "2026-12-17T03:39:01Z"
+        },
+        {
+          "sha": "6297878fdc01c2bb8908e3a446408f0ee2f1b4a0",
+          "message": "fix(model-favorites): require literal word matches in search",
+          "ts": "2026-12-17T03:38:44Z"
+        },
+        {
+          "sha": "62bd19f74555e2fe3b83b129de5367af1d9c0f76",
+          "message": "fix(model-favorites): keep models visible during warm catalog refresh",
+          "ts": "2026-12-17T03:38:17Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 9,
+      "automated": 10,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 9,
+  "automatedCommits": 10,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -160,9 +184,20 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "3 own commits in dsh-openchamber-plugins",
+      "summary": "**3 own commits** were made in `sogeisetsu/dsh-openchamber-plugins`. The work released `model-favorites` version `2.4.12`, changed search to require literal word matches, and kept models visible while the catalog warms during refresh. In `sogeisetsu/sogeisetsu`, there were 10 automated commits by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "dsh-openchamber-plugins 中有 3 次本人提交",
+      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 中完成了 **3 次本人提交**。相关工作发布了 `model-favorites` 版本 `2.4.12`，将搜索改为要求字面词语匹配，并在目录预热刷新期间保持模型可见。在 `sogeisetsu/sogeisetsu` 中，有 10 次由 `github-actions[bot]` 自动提交的记录。当天没有拉取请求、issue、评审、发布或讨论记录。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "becc4c1f6f79288c877f63302edff81cfa1850d6d3fe210c8e968ce05978f27b"
+  "dataHash": "295332cb30c863c8d55385d82db858c1621cd07bc0bd0df26e0c9d9499a7f292"
 }
