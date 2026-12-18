@@ -3,7 +3,7 @@
   "windowStart": "2026-12-18T00:00:00+08:00",
   "windowEnd": "2026-12-19T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-18T12:51:07.881Z",
+  "generatedAt": "2026-12-18T14:51:57.079Z",
   "empty": true,
   "totals": {
     "commits": 0,
@@ -17,13 +17,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 16,
+      "automated": 17,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 16,
+  "automatedCommits": 17,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -43,10 +43,6 @@
       "total": 3
     },
     {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "total": 2
-    },
-    {
       "repo": "sogeisetsu/lianxi",
       "total": 1
     },
@@ -60,6 +56,10 @@
     },
     {
       "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
       "total": 1
     },
     {
@@ -164,5 +164,5 @@
   "aiProvider": null,
   "aiModel": null,
   "aiFailure": null,
-  "dataHash": "01f8180c3f7e4972bf9fb6fb8a485873bcbbfcc5bd27d30e87b86c69beda909c"
+  "dataHash": "43722dd8271fdcc23741c612680d11f7c373287561a873fde022b99d8cc3e04a"
 }

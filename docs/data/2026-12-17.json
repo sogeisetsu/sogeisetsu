@@ -3,7 +3,7 @@
   "windowStart": "2026-12-17T00:00:00+08:00",
   "windowEnd": "2026-12-18T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-17T16:39:38.106Z",
+  "generatedAt": "2026-12-18T14:51:07.861Z",
   "empty": false,
   "totals": {
     "commits": 5,
@@ -62,7 +62,13 @@
   "reviews": [],
   "issues": [],
   "releases": [],
-  "stars": [],
+  "stars": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "delta": -1,
+      "total": 1
+    }
+  ],
   "starInventory": [
     {
       "repo": "sogeisetsu/WOW-Csharp",
@@ -75,10 +81,6 @@
     {
       "repo": "sogeisetsu/OGFont",
       "total": 3
-    },
-    {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "total": 2
     },
     {
       "repo": "sogeisetsu/lianxi",
@@ -94,6 +96,10 @@
     },
     {
       "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
       "total": 1
     },
     {
@@ -196,18 +202,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "5 own commits in dsh-openchamber-plugins plus 18 automated",
-      "summary": "On 2026-12-17, `sogeisetsu` made **5 own commits**, all in `sogeisetsu/dsh-openchamber-plugins`, with no pull requests, reviews, issues, or releases recorded. The commits condensed repository guidance for agents and separated license facts from moral judgment in the agent docs. They also prepared the `2.4.12` release of the model-favorites plugin and fixed two behaviors: search now requires literal word matches, and models stay visible during a warm catalog refresh. In `sogeisetsu/sogeisetsu`, **18 automated commits** were made by `github-actions[bot]`, separate from the 5 own commits.",
+      "headline": "5 own commits plus 18 automated commits across two repositories",
+      "summary": "**5 own commits** were made in `sogeisetsu/dsh-openchamber-plugins`, covering repository guidance, license wording, and `model-favorites` behavior. The documentation work condensed agent guidance and separated license facts from moral judgment. The `model-favorites` work released version `2.4.12`, required literal word matches in search, and kept models visible during warm catalog refreshes. A further **18 automated commits** were created by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. No pull requests, issues, or reviews were recorded, and no releases were published.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 5 次本人提交，另有 18 次自动提交",
-      "summary": "2026-12-17，`sogeisetsu` 共完成 **5 次本人提交**，全部位于 `sogeisetsu/dsh-openchamber-plugins`，当天没有 pull request、review、issue 或发布记录。这些提交精简了面向 agent 的仓库指引，并在 agent 文档中把许可证事实与道德判断分开。提交还准备了 model-favorites 插件的 `2.4.12` 发布，并修复了两处行为：搜索现在要求字面词匹配，模型在目录热刷新期间保持可见。在 `sogeisetsu/sogeisetsu` 中，`github-actions[bot]` 另有 **18 次自动提交**，与 5 次本人提交相互独立。",
+      "headline": "5 次本人提交，另有 18 次自动提交，涉及两个仓库",
+      "summary": "在 `sogeisetsu/dsh-openchamber-plugins` 完成 **5 次本人提交**，涉及仓库指引、许可表述和 `model-favorites` 行为。文档工作精简了代理指引，并将许可事实与道德评判分开。`model-favorites` 相关工作发布了 `2.4.12` 版本，要求搜索使用字面词匹配，并在目录预热刷新期间保持模型可见。另有 **18 次自动提交**由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 创建。当天没有记录拉取请求、issue 或评审，也没有发布版本。",
       "releaseNotes": []
     }
   },
-  "aiProvider": "opencode-go-deepseek",
-  "aiModel": "deepseek-v4.1-flash",
+  "aiProvider": "nvidia-minimax-flash",
+  "aiModel": "minimaxai/minimax-m3.1-flash",
   "aiFailure": null,
-  "dataHash": "91ffb37f8d419294c9e86e379f8718ba392ce2ff111c41f13c3ea87b870fc0ca"
+  "dataHash": "2c1ce8fb18a201a99127d3b5a000e31467d7eec381c7e706bba662344b6390bd"
 }
