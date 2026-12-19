@@ -3,10 +3,10 @@
   "windowStart": "2026-12-19T00:00:00+08:00",
   "windowEnd": "2026-12-20T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-19T02:51:11.455Z",
+  "generatedAt": "2026-12-19T04:51:22.100Z",
   "empty": false,
   "totals": {
-    "commits": 3,
+    "commits": 18,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,69 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 2,
+      "count": 14,
       "own": true,
       "messages": [
+        {
+          "sha": "a02c5a8df41651402a70c8871527fec6276f53c4",
+          "message": "docs(dsh-git-operations): document review fixes, bump 2.1.2",
+          "ts": "2026-12-19T03:58:27Z"
+        },
+        {
+          "sha": "090af7fdf63a1812c8c60674eba181463c5a5e46",
+          "message": "fix(dsh-git-operations): make usage analyzer testable and ignore rejected calls",
+          "ts": "2026-12-19T03:58:22Z"
+        },
+        {
+          "sha": "46965c80e52288f5cdc0859162b93407f1777b60",
+          "message": "fix(dsh-git-operations): harden compaction and chain push after review",
+          "ts": "2026-12-19T03:58:17Z"
+        },
+        {
+          "sha": "9eaace172f54f092fab0914609df1e74e88a99da",
+          "message": "docs(dsh-git-operations): document log --stat compaction fix, bump 2.1.1",
+          "ts": "2026-12-19T03:11:37Z"
+        },
+        {
+          "sha": "58da9dba9ed46e8f5ea758a5bb1fb0fd540b1a43",
+          "message": "fix(dsh-git-operations): keep stat and patch lines in compacted log output",
+          "ts": "2026-12-19T03:11:08Z"
+        },
+        {
+          "sha": "4b7daed81449967133136a1233ceca3cf0339e0d",
+          "message": "docs(dsh-git-operations): document refreshed usage-report skill, bump 2.1.0",
+          "ts": "2026-12-19T02:49:02Z"
+        },
+        {
+          "sha": "b273b4eb47c66bfe836ecabd093eb921760f2a8d",
+          "message": "feat(dsh-git-operations): refresh git-usage-report skill for compaction and chain push",
+          "ts": "2026-12-19T02:48:57Z"
+        },
+        {
+          "sha": "b6c50884518fce9f0e54e2dd7fb9af9f7af4dc9c",
+          "message": "docs(dsh-git-operations): document compact param and default-on compaction, bump 2.0.0",
+          "ts": "2026-12-19T02:45:02Z"
+        },
+        {
+          "sha": "0b70cfad505fdd1a343e892ef39d7707cef32d84",
+          "message": "feat(dsh-git-operations): add per-call compact parameter, default compaction on",
+          "ts": "2026-12-19T02:43:42Z"
+        },
+        {
+          "sha": "24960d36c98f27439c204ae953d225e4dd357e5a",
+          "message": "docs(dsh-git-operations): document compaction and chain push, bump 1.6.0",
+          "ts": "2026-12-19T02:32:49Z"
+        },
+        {
+          "sha": "c7e0831cd578881302815edf43b9f72fec9be244",
+          "message": "feat(dsh-git-operations): allow a trailing push in a fail-fast chain",
+          "ts": "2026-12-19T02:29:04Z"
+        },
+        {
+          "sha": "ac727bdfb1852f85a8bdedfefab17619a8ad8e0e",
+          "message": "feat(dsh-git-operations): add optional compact output with spill",
+          "ts": "2026-12-19T02:23:54Z"
+        },
         {
           "sha": "c9c8c04f7411edf4b88941043d95e8bcb54be987",
           "message": "docs(verification-planning): sync skill wording in READMEs",
@@ -26,6 +86,30 @@
           "sha": "b8db989b39954f6a6322c3616cf342d2ff85a355",
           "message": "docs(verification-planning): make the trigger decidable",
           "ts": "2026-12-19T00:59:59Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "36e6c948fce77f79cfead8bf374e5c46ee9d30b3",
+          "message": "chore(release): 1.11.0",
+          "ts": "2026-12-19T04:06:45Z"
+        },
+        {
+          "sha": "4eaeceef3ef330771dce9471cc72432f6667a68d",
+          "message": "docs(readme): add screenshot of the subagent row preset hover card",
+          "ts": "2026-12-19T04:02:01Z"
+        },
+        {
+          "sha": "23fdd3b3388272e59f26041bd04feedb1ba82057",
+          "message": "feat(preset-label): show child preset in subagent row hover card",
+          "ts": "2026-12-19T03:38:05Z"
         }
       ],
       "automated": 0,
@@ -50,17 +134,26 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 11,
+      "automated": 12,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 11,
+  "automatedCommits": 12,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.11.0",
+      "name": "v1.11.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.11.0",
+      "publishedAt": "2026-12-19T04:10:47Z",
+      "notes": "# v1.11.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **子智能体行的悬浮卡显示预设**：在会话面板的「子智能体」分区里，把鼠标移到任意一行上，悬浮卡会显示这个子智能体启动时使用的预设（中文 `预设：<preset>`，英文 `Preset: <preset>`）。它通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换官方 UI；独立的「子智能体预设」分组分区保持不变，没有记录预设的子会话与 `external` 条目不会多出这一行。\n- **README 与插件详情页加入实际效果截图**：`README.md` / `README.zh.md` 展示悬停子智能体行看到预设的界面截图（`assets/subagent-row-preset-hover.png`）；图片随安装包发布，插件详情页由 `meta.detail` 指向这两份 README，因此详情页也会显示同一张图。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.11.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── assets/ # README 图片（插件详情页在 README 旁解析并显示）\n│ └── subagent-row-preset-hover.png # 子智能体行悬浮卡显示预设的界面截图\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + office/document 兼容行 + allowedAgentPresets + persona + 池工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # 客户端单元：会话面板预设分区与子智能体行悬浮卡预设\n│ ├── index.js # 包根行的宿主半边\n│ ├── client.js # 浏览器产物：注册预设分区与 subagents 键的 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种 + Agent 编辑工具\n ├── index.js # 首次挂载播种与升级判断\n ├── tool.js # `preset_pool` 工具（list / set）\n ├── format.js # 共享的 id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 直接升级即可，无需改配置；已有的 `<profile>/lead-presets.json` 原样保留。\n- 浏览器产物只在页面加载时进入模块图：升级后**完全退出并重开 DeepSeek Harness**，子智能体行悬浮卡里的预设与详情页截图才会更新。\n- 已打开的会话不会切换预设；要使用更新后的 Lead 请开一个**新会话**。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@1.11.0`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@1.11.0`\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.11.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v1.11.0`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json`（用户状态不归插件清理）。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **A subagent row's hover card shows its preset.** In the Session panel's **Subagents** section, hovering any row now shows the preset that subagent was started with in the hover card (`Preset: <preset>` in English, `预设：<preset>` in Chinese). It registers under the `subagents` key of the shipped `conversation.session.panel.activity.item.details` slot, replaces no shipped UI, and leaves the separate **Subagent presets** section unchanged; a child without a recorded preset and `external` entries get no extra line.\n- **A real screenshot in the README and plugin detail page.** `README.md` / `README.zh.md` now show the hover card naming a subagent row's preset (`assets/subagent-row-preset-hover.png`). The image ships in the package, and the plugin detail page — whose `meta.detail` points at these READMEs — resolves and shows the same image.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.11.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines\n├── README.md / README.zh.md # bilingual user docs; also the plugin detail page\n├── assets/ # README images (the plugin detail page resolves them beside the README)\n│ └── subagent-row-preset-hover.png # screenshot of the subagent row hover card showing its preset\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + office/document compatibility rows + allowedAgentPresets + persona + pool tool row\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── preset-label/ # the client unit: the Session panel preset section and the subagent row hover-card preset\n│ ├── index.js # host half of the package-root row\n│ ├── client.js # browser artifact: registers the preset section and the subagents-keyed details slot\n│ └── cordis.patch.yml # package-root row declaration (name equals package name)\n└── pool/ # the pool unit: seeding + the agent editor\n ├── index.js # seeding and the upgrade decision\n ├── tool.js # the `preset_pool` tool (list / set)\n ├── format.js # shared id/note normalization rules\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### Upgrade notes\n\n- Upgrade in place: no configuration has to change, and an existing `<profile>/lead-presets.json` is kept as is.\n- A browser artifact enters the page's module graph at page load: **quit DeepSeek Harness completely and reopen it** after upgrading so the subagent row hover-card preset and the detail-page screenshot update.\n- A Session keeps the preset it started with; start a **new** Session to use the updated Lead.\n\n### Install\n\n**Install through the DeepSeek Harness UI (recommended):**\n\n1. Open **Plugins** in the sidebar.…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -195,18 +288,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "3 own commits plus 11 automated by github-actions[bot]",
-      "summary": "The day produced **3** own commits across two repositories and **11** automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, two commits updated README wording: one synced skill terminology and another made the trigger decidable. In `sogeisetsu/opencode-agent-sandbox`, one commit added documentation about WeChat local encryption library reading mechanisms and the tool ecosystem. No pull requests, issues, reviews, releases, or discussions were recorded.",
-      "releaseNotes": []
+      "headline": "18 own commits plus 12 automated by github-actions[bot] across 4 repos",
+      "summary": "The day produced **18** own commits plus 12 automated commits by `github-actions[bot]` across four repositories. In `sogeisetsu/dsh-openchamber-plugins`, 14 commits advanced the `dsh-git-operations` plugin: a new per-call `compact` parameter with compaction on by default, hardened compaction logic and chain-push behavior, refreshed the `git-usage-report` skill for compaction and chain push, made the usage analyzer testable while ignoring rejected calls, and kept stat and patch lines in compacted log output; version bumps went from 1.6.0 through 2.1.2. In `sogeisetsu/subagent-preset-select`, 3 commits added a hover card that shows a subagent row's preset in the session panel, added a screenshot of that hover card to the README, and cut the v1.11.0 release. In `sogeisetsu/opencode-agent-sandbox`, 1 commit documented the WeChat local encryption library reading mechanism and tool ecosystem. The `sogeisetsu/sogeisetsu` repo received only the 12 automated commits. A release was published for `sogeisetsu/subagent-preset-select` at v1.11.0.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.11.0",
+          "summary": "Adds a hover card on subagent rows in the session panel that displays the preset used to start that subagent (Chinese `预设：<preset>`, English `Preset: <preset>`), registered via the `conversation.session.panel.activity.item.details` slot's `subagents` key without replacing built-in UI. Includes a real screenshot (`assets/subagent-row-preset-hover.png`) in both `README.md` and `README.zh.md`; the image ships in the package so the plugin detail page also shows it. The bundle structure covers lead/worker/reader/preset-label/pool units with locale files, icons, and patch manifests. Requires DSH >=0.2.2-rc.5; upgrade needs a full restart of DeepSeek Harness and a new session to take effect."
+        }
+      ]
     },
     "zh": {
-      "headline": "3 次本人提交，另有 11 次由 github-actions[bot] 自动提交",
-      "summary": "当天共产生 **3** 次本人提交，分布在两个仓库，以及 **11** 次由 `github-actions[bot]` 自动提交到 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 中，两次提交更新了 README 措辞：一次同步了技能术语，另一次使触发条件可判定。在 `sogeisetsu/opencode-agent-sandbox` 中，一次提交新增了关于微信本地加密库读取机制与工具生态的文档。当天无拉取请求、Issue、代码审查、发布或讨论记录。",
-      "releaseNotes": []
+      "headline": "4 个仓库共 18 次本人提交，另有 12 次由 github-actions[bot] 自动提交",
+      "summary": "全天产出 **18** 次本人提交，另有 12 次由 `github-actions[bot]` 自动提交，分布在四个仓库。在 `sogeisetsu/dsh-openchamber-plugins` 中，14 次提交推进 `dsh-git-operations` 插件：新增单次调用的 `compact` 参数并默认开启压缩、强化压缩逻辑与链式推送行为、刷新 `git-usage-report` 技能以支持压缩与链式推送、让使用分析器可测试并忽略被拒绝的调用、在压缩后的日志输出中保留 stat 与 patch 行；版本从 1.6.0 连续升至 2.1.2。在 `sogeisetsu/subagent-preset-select` 中，3 次提交为会话面板的子智能体行增加显示预设的悬浮卡、在 README 增加该悬浮卡的截图、并发布 v1.11.0 版本。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交记录微信本地加密库读取机制与工具生态。`sogeisetsu/sogeisetsu` 仅收到 12 次自动提交。`sogeisetsu/subagent-preset-select` 发布了 v1.11.0 版本。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.11.0",
+          "summary": "在会话面板的子智能体行上新增悬浮卡，显示该子智能体启动时使用的预设（中文 `预设：<preset>`，英文 `Preset: <preset>`），通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换内置 UI。在 `README.md` 与 `README.zh.md` 中加入真实截图（`assets/subagent-row-preset-hover.png`），随安装包发布，插件详情页也会解析并显示同一张图。打包结构包含 lead/worker/reader/preset-label/pool 等单元，附带多语言文案、图标与补丁清单。要求 DSH >=0.2.2-rc.5；升级后需完全退出并重启 DeepSeek Harness，并在新会话中才会生效。"
+        }
+      ]
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "b76b3ac6caba2d79c0c1b7e1e567724f4d5442a38199952135ef10c07a4d355d"
+  "dataHash": "8c541275315887ac6545003bca52e50c87ffe205f34aa40035b8ecc08314c387"
 }
