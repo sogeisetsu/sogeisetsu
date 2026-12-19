@@ -3,10 +3,10 @@
   "windowStart": "2026-12-19T00:00:00+08:00",
   "windowEnd": "2026-12-20T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-19T06:51:11.075Z",
+  "generatedAt": "2026-12-19T07:59:35.016Z",
   "empty": false,
   "totals": {
-    "commits": 27,
+    "commits": 32,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,34 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 23,
+      "count": 28,
       "own": true,
       "messages": [
+        {
+          "sha": "176803d532f5ac649e67c7c365ec8dfb986b4196",
+          "message": "fix(dsh-git-operations): accept branch listing filters in read-only batches",
+          "ts": "2026-12-19T07:29:15Z"
+        },
+        {
+          "sha": "9fb6b5fa0d593dda90fcd1a60906f2313777b521",
+          "message": "docs: add MIT license footer to paired plugin DETAIL docs",
+          "ts": "2026-12-19T07:10:15Z"
+        },
+        {
+          "sha": "38ff589cf94f75188977f4557185f5db6c78a3d2",
+          "message": "chore(plugins): bump patch versions for README license footers",
+          "ts": "2026-12-19T07:08:08Z"
+        },
+        {
+          "sha": "e766a083da5857c99ef9f9635b33d28edd1a69c4",
+          "message": "docs: add MIT license link to all plugin READMEs",
+          "ts": "2026-12-19T07:00:42Z"
+        },
+        {
+          "sha": "0c62a25b06f9b789867b40bd05629b68b96e3f37",
+          "message": "docs(dsh-git-operations): streamline README and bump 2.2.4",
+          "ts": "2026-12-19T06:53:01Z"
+        },
         {
           "sha": "7b3ae80253dd62e49efd9945b84165142e1ebba8",
           "message": "docs(dsh-git-operations): lead README with installed effects, bump 2.2.3",
@@ -179,13 +204,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 14,
+      "automated": 16,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 14,
+  "automatedCommits": 16,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -333,24 +358,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "27 own commits plus 14 automated by github-actions[bot] across 4 repos",
-      "summary": "The day produced **27** own commits and 14 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 23 commits updated the `dsh-git-operations` plugin: documentation now leads with installed effects, generic proxy examples were added, a hardcoded proxy was removed from the network hint, component naming docs were refreshed, the usage-report provider was renamed and plugin copy simplified, workspace repair skill and config were documented, and a new workspace label repair engine with a Windows repair skill was implemented. In `sogeisetsu/subagent-preset-select`, 3 commits shipped v1.11.0 — a hover card now shows the preset for each subagent row in the session panel, and a screenshot of that hover card was added to the README and plugin detail page. In `sogeisetsu/opencode-agent-sandbox`, 1 commit added knowledge about WeChat local encryption library reading mechanisms and tooling. The `sogeisetsu/sogeisetsu` repo received only the 14 automated commits. One release was published: `sogeisetsu/subagent-preset-select` v1.11.0.",
+      "headline": "32 own commits plus 16 automated across 4 repos",
+      "summary": "The day produced **32** own commits and 16 automated commits by `github-actions[bot]` across four repositories. In `sogeisetsu/dsh-openchamber-plugins`, 28 commits touched the `dsh-git-operations` plugin: they added branch-listing filters for read-only batches, removed a hardcoded proxy from the network hint, streamlined the README through several iterations (bumping versions 2.2.1 → 2.2.4), added MIT license links and footers to all plugin READMEs, and required descriptive tag messages for plugin releases. `sogeisetsu/subagent-preset-select` received 3 commits: a `chore(release): 1.11.0`, a screenshot added to the README showing the subagent-row preset hover card, and the feature that displays the child preset inside that hover card. `sogeisetsu/opencode-agent-sandbox` got 1 commit documenting WeChat local encryption library reading mechanisms and tooling in Chinese. The `sogeisetsu/sogeisetsu` repo had no user commits; all 16 automated commits came from `github-actions[bot]`. A release `v1.11.0` was published for `sogeisetsu/subagent-preset-select`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "Adds a hover card on each subagent row in the session panel that displays the preset the subagent started with (Chinese `预设：<preset>`, English `Preset: <preset>`), registered via the `subagents` key of the `conversation.session.panel.activity.item.details` slot without replacing built-in UI. Includes a real screenshot (`assets/subagent-row-preset-hover.png`) in both `README.md` and `README.zh.md`; the image ships in the package and appears on the plugin detail page through `meta.detail`. No config changes required; users must fully restart DeepSeek Harness and start a new session to see the updated hover card and detail-page screenshot."
+          "summary": "The release adds a hover card on each subagent row in the Session panel that shows the preset the subagent was started with (\"Preset: <preset>\" / \"预设：<preset>\"), registered via the `conversation.session.panel.activity.item.details` slot's `subagents` key without replacing built-in UI. A real screenshot (`assets/subagent-row-preset-hover.png`) is now included in both `README.md` and `README.zh.md`, and because the plugin detail page points at these READMEs, the same image appears there. The bundle structure is documented in full, covering lead/worker/reader/preset-label/pool units, locale files, and the Cordis patch manifests. Upgrade notes: restart DeepSeek Harness completely for the new browser bundle to load; existing sessions keep their presets, new sessions pick up the updated Lead preset."
         }
       ]
     },
     "zh": {
-      "headline": "27 次本人提交，另有 14 次由 github-actions[bot] 自动提交，涉及 4 个仓库",
-      "summary": "当天共产生 **27** 次本人提交和 14 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，23 次提交更新了 `dsh-git-operations` 插件：文档现在以已安装效果开篇，新增通用代理示例，从网络提示中移除硬编码代理，刷新组件命名文档，重命名 usage-report 提供者并简化插件复制，记录工作区修复技能与配置，并实现工作区标签修复引擎及 Windows 修复技能。在 `sogeisetsu/subagent-preset-select` 中，3 次提交发布了 v1.11.0 —— 会话面板的子智能体行悬浮卡现可显示该子智能体启动时使用的预设，并在 README 与插件详情页加入了该悬浮卡的截图。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交收录了微信本地加密库读取机制与工具生态的知识。`sogeisetsu/sogeisetsu` 仅收到 14 次自动提交。共发布 1 个版本：`sogeisetsu/subagent-preset-select` v1.11.0。",
+      "headline": "4 个仓库共 32 次本人提交，另有 16 次自动提交",
+      "summary": "当天共产生 **32** 次本人提交与 16 次由 `github-actions[bot]` 产生的自动提交，分布在四个仓库。`sogeisetsu/dsh-openchamber-plugins` 有 28 次提交，围绕 `dsh-git-operations` 插件：新增只读批次的分支列表过滤器、移除网络提示中的硬编码代理、多轮精简 README 并将版本从 2.2.1 推至 2.2.4、为所有插件 README 增加 MIT 许可证链接与页脚、要求插件发布标签必须包含描述性信息。`sogeisetsu/subagent-preset-select` 有 3 次提交：`chore(release): 1.11.0`、在 README 增加子智能体行预设悬浮卡截图、实现悬浮卡显示子预设的功能。`sogeisetsu/opencode-agent-sandbox` 有 1 次提交，以中文记录微信本地加密库读取机制与工具生态。`sogeisetsu/sogeisetsu` 无本人提交，全部 16 次为 `github-actions[bot]` 自动提交。`sogeisetsu/subagent-preset-select` 发布了 `v1.11.0` 版本。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "在会话面板的子智能体行上新增悬浮卡，显示该子智能体启动时使用的预设（中文 `预设：<preset>`，英文 `Preset: <preset>`），通过 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换官方 UI。在 `README.md` 与 `README.zh.md` 中加入真实截图（`assets/subagent-row-preset-hover.png`），随安装包发布，插件详情页通过 `meta.detail` 解析并显示同一张图。无需改配置；升级后需完全退出并重开 DeepSeek Harness 并新建会话，悬浮卡预设与详情页截图才会更新。"
+          "summary": "本版本在会话面板的「子智能体」分区为每一行增加悬浮卡，显示该子智能体启动时使用的预设（中文「预设：<preset>」，英文「Preset: <preset>”），通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换原生 UI，独立的「子智能体预设」分区保持不变。`README.md` 与 `README.zh.md` 新增实测截图 `assets/subagent-row-preset-hover.png`，随安装包发布，插件详情页因 `meta.detail` 指向这两份 README 而同步显示该图。发布说明完整列出了安装包结构：lead/worker/reader/preset-label/pool 五大单元、双语 locale、Cordis 补丁清单等。升级提示：需完全退出并重启 DeepSeek Harness 以加载新的浏览器产物；已有会话保持原预设，新会话才会绑定更新后的 Lead 预设。"
         }
       ]
     }
@@ -358,5 +383,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "51c46193ab86fecef342afcd580088c5bd1711e3d15636bd65f13e3b052d08d4"
+  "dataHash": "70c8b20618c3e03d05582d3059d2d188809ea2330ef2b97651fb020acfa04a99"
 }
