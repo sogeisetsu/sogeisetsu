@@ -3,10 +3,10 @@
   "windowStart": "2026-12-19T00:00:00+08:00",
   "windowEnd": "2026-12-20T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-19T10:51:24.194Z",
+  "generatedAt": "2026-12-19T10:59:28.851Z",
   "empty": false,
   "totals": {
-    "commits": 51,
+    "commits": 53,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -281,6 +281,27 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "3cd8cefa28c704da73e2a54cbc46144a7a46c339",
+          "message": "chore(docs): 按星标变化量修复重渲染日报页",
+          "ts": "2026-12-19T10:57:53Z"
+        },
+        {
+          "sha": "fff84b17ded6023220ad344408d2e9ae3697cfab",
+          "message": "fix(stars): 负的星标变化量不再被拼成 \"+-1\"",
+          "ts": "2026-12-19T10:57:42Z"
+        }
+      ],
+      "automated": 21,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
+    },
+    {
       "repo": "sogeisetsu/opencode-agent-sandbox",
       "count": 1,
       "own": true,
@@ -293,19 +314,9 @@
       ],
       "automated": 0,
       "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/sogeisetsu",
-      "count": 0,
-      "own": true,
-      "messages": [],
-      "automated": 20,
-      "automatedBots": [
-        "github-actions[bot]"
-      ]
     }
   ],
-  "automatedCommits": 20,
+  "automatedCommits": 21,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -453,24 +464,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "51 own commits plus 20 automated by github-actions[bot] across 4 repos",
-      "summary": "The day produced **51** own commits and 20 automated commits by `github-actions[bot]` across four repositories. In `sogeisetsu/dsh-openchamber-plugins`, 47 commits refactored client code into ordered source slices for `dsh-mermaid`, `markdown-table`, `model-favorites`, and `dsh-git-operations`; added duration breakdown and three-component split to `markdown-table-to-clipboard`; and documented proxy detection with mode-independent hints in `dsh-git-operations` (bumped to 2.3.0). In `sogeisetsu/subagent-preset-select`, 3 commits added a hover card showing child presets on subagent rows, included a screenshot in the README, and cut release `v1.11.0`. In `sogeisetsu/opencode-agent-sandbox`, 1 commit documented WeChat local encryption library reading mechanisms and tooling. The `sogeisetsu/sogeisetsu` repo received only the 20 automated commits. Release `v1.11.0` of `subagent-preset-select` introduces a hover card in the Session panel's Subagents section that displays the preset each subagent started with, adds a real screenshot to the README and plugin detail page, bundles the image in the package, and requires DSH `>=0.2.2-rc.5` with no breaking config changes.",
+      "headline": "53 own commits plus 21 automated across 4 repos",
+      "summary": "The day produced **53** own commits plus 21 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` (47 commits), work focused on refactoring client code into ordered source slices across `dsh-mermaid`, `markdown-table`, `model-favorites`, and `dsh-git-operations`, adding duration breakdowns to the markdown table clipboard feature, fixing proxy detection to show network hints in every mode, and documenting the three client source splits with version bumps to 2.3.0 and 0.5.0. In `sogeisetsu/subagent-preset-select` (3 commits), a `v1.11.0` release added a hover card showing the preset for each subagent row in the session panel, plus a screenshot in the README and plugin detail page. In `sogeisetsu/sogeisetsu` (2 own commits), fixes addressed a negative star-change rendering bug and a re-render issue on the daily page. In `sogeisetsu/opencode-agent-sandbox` (1 commit), documentation was added for the WeChat local encryption library reading mechanism and tooling ecosystem.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "Release v1.11.0 adds a hover card on subagent rows in the Session panel that shows the preset each subagent was started with, using the official `conversation.session.panel.activity.item.details` slot under the `subagents` key without replacing shipped UI. A screenshot of the hover card (`assets/subagent-row-preset-hover.png`) is now included in both `README.md` and `README.zh.md` and ships in the package so the plugin detail page also displays it. The release bundles lead, worker, reader, preset-label, and pool units with their patches, locale files, and icons. It requires DSH `>=0.2.2-rc.5`, has no breaking config changes, and existing `lead-presets.json` is preserved on upgrade."
+          "summary": "Adds a hover card on each subagent row in the session panel that displays the preset the subagent started with, using the `conversation.session.panel.activity.item.details` slot's `subagents` key without replacing built-in UI. Includes a screenshot (`assets/subagent-row-preset-hover.png`) in both `README.md` and `README.zh.md`, which also appears on the plugin detail page via `meta.detail`. The package bundles lead, worker, reader, preset-label, and pool units with locale files, icons, and patch manifests. Requires DSH `>=0.2.2-rc.5`; upgrade needs a full restart of DeepSeek Harness and a new session to take effect."
         }
       ]
     },
     "zh": {
-      "headline": "4 个仓库共 51 次本人提交，另有 20 次由 github-actions[bot] 自动提交",
-      "summary": "当天共产生 **51** 次本人提交和 20 次由 `github-actions[bot]` 自动提交，分布在四个仓库。在 `sogeisetsu/dsh-openchamber-plugins` 中，47 次提交将 `dsh-mermaid`、`markdown-table`、`model-favorites` 与 `dsh-git-operations` 的客户端代码拆分为有序源码切片；为 `markdown-table-to-clipboard` 增加了三组件拆分与耗时明细；在 `dsh-git-operations` 中记录了代理检测与模式无关提示并将版本升至 2.3.0。在 `sogeisetsu/subagent-preset-select` 中，3 次提交新增子智能体行悬浮卡显示预设、在 README 加入截图并发布 `v1.11.0`。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交记录了微信本地加密库读取机制与工具生态。`sogeisetsu/sogeisetsu` 仅收到 20 次自动提交。`subagent-preset-select` 的 `v1.11.0` 版本在会话面板的「子智能体」分区为每行增加悬浮卡显示启动时的预设，通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册且不替换原生 UI；README 与插件详情页新增实测截图并随安装包发布；要求 DSH `>=0.2.2-rc.5`，无破坏性配置变更，升级保留现有 `lead-presets.json`。",
+      "headline": "53 次本人提交，另有 21 次由 github-actions[bot] 自动提交，涉及 4 个仓库",
+      "summary": "当天共产生 **53** 次本人提交，另有 21 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins`（47 次提交）中，重构将 `dsh-mermaid`、`markdown-table`、`model-favorites`、`dsh-git-operations` 的客户端代码拆分为有序源码切片，为 markdown 表格剪贴板功能增加耗时明细，修复代理检测以在所有模式下显示网络提示并惰性解析代理，并记录三大客户端来源拆分并将版本分别提升至 2.3.0 与 0.5.0。在 `sogeisetsu/subagent-preset-select`（3 次提交）中，发布 `v1.11.0`，新增会话面板子智能体行悬浮卡显示预设，并在 README 与插件详情页加入实测截图。在 `sogeisetsu/sogeisetsu`（2 次本人提交）中，修复负星标变化不再拼成 \"+-1\" 以及日报页重渲染问题。在 `sogeisetsu/opencode-agent-sandbox`（1 次提交）中，补充微信本地加密库读取机制与工具生态的文档。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "v1.11.0 在会话面板的「子智能体」分区为每行增加悬浮卡，显示该子智能体启动时使用的预设（中文 `预设：<preset>`，英文 `Preset: <preset>`），通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换原生 UI，独立的「子智能体预设」分区保持不变。`README.md` 与 `README.zh.md` 新增悬浮卡实测截图（`assets/subagent-row-preset-hover.png`），图片随安装包发布，插件详情页亦会显示同一张图。发布包含 lead、worker、reader、preset-label 与 pool 五个单元及其补丁、多语言文案与图标。要求 DSH `>=0.2.2-rc.5`，无破坏性配置变更，升级保留现有 `lead-presets.json`。"
+          "summary": "在会话面板的子智能体分区，鼠标悬停任意行时悬浮卡会显示该子智能体启动时使用的预设（中文 `预设：<preset>`，英文 `Preset: <preset>`），通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换原生 UI；独立的「子智能体预设」分区保持不变。`README.md` 与 `README.zh.md` 新增悬浮卡效果截图（`assets/subagent-row-preset-hover.png`），随安装包发布，插件详情页亦同步显示。安装包包含 lead、worker、reader、preset-label、pool 五大单元及其语言包、图标、补丁清单。要求 DSH `>=0.2.2-rc.5`；升级后需完全退出并重开 DeepSeek Harness 并新建会话方可生效。"
         }
       ]
     }
@@ -478,5 +489,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "7b1606b044249dde72f37f0680339acace19e100638cf41fb35f7a0c10205dca"
+  "dataHash": "66d97f7b270689d9d9d7be07cea92ea9d7561848e48df9cd7602d0385dcf28c3"
 }
