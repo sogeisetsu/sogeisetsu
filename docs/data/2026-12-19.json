@@ -3,7 +3,7 @@
   "windowStart": "2026-12-19T00:00:00+08:00",
   "windowEnd": "2026-12-20T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-19T14:16:21.792Z",
+  "generatedAt": "2026-12-19T14:51:15.737Z",
   "empty": false,
   "totals": {
     "commits": 53,
@@ -296,7 +296,7 @@
           "ts": "2026-12-19T10:57:42Z"
         }
       ],
-      "automated": 24,
+      "automated": 25,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -316,7 +316,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 24,
+  "automatedCommits": 25,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -464,24 +464,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "53 own commits plus 24 automated by github-actions[bot] across 4 repos",
-      "summary": "The day produced **53** own commits plus 24 automated commits by `github-actions[bot]` across four repositories. In `sogeisetsu/dsh-openchamber-plugins`, 47 commits refactored multiple plugins: split `client.js` into ordered source slices for `markdown-table`, `dsh-mermaid`, and `model-favorites`; split `index.js` into focused lib modules for `dsh-git-operations`; fixed proxy detection to show network hints in every mode and resolve proxy lazily; and added duration breakdown with match-header timing for `markdown-table-to-clipboard` (bumped to 0.5.0). In `sogeisetsu/subagent-preset-select`, 3 commits added a hover card showing the preset on subagent rows, included a screenshot in `README.md`/`README.zh.md`, and cut release `v1.11.0`. In `sogeisetsu/sogeisetsu`, 2 own commits fixed daily-page re-render on star-count changes and prevented negative star deltas from rendering as \"+-1\"; 24 automated commits by `github-actions[bot]` were also recorded. In `sogeisetsu/opencode-agent-sandbox`, 1 commit documented WeChat local encryption library reading mechanisms and tooling.",
+      "headline": "53 own commits plus 25 automated by github-actions[bot] across 4 repos",
+      "summary": "The day produced **53** own commits plus 25 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 47 commits refactored multiple client modules into ordered source slices, fixed markdown-table duration breakdowns, documented proxy detection and network hints in `dsh-git-operations`, and added component splits with timing breakdowns to `markdown-table-to-clipboard`. In `sogeisetsu/subagent-preset-select`, 3 commits shipped v1.11.0 with a hover card showing child presets on subagent rows and added a README screenshot. In `sogeisetsu/sogeisetsu`, 2 commits fixed daily page re-renders on star-count changes and prevented negative star deltas from rendering as \"+-1\". In `sogeisetsu/opencode-agent-sandbox`, 1 commit documented WeChat local encryption library reading mechanisms and tooling. A release `v1.11.0` was published for `sogeisetsu/subagent-preset-select`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "Adds a hover card on each subagent row in the Session panel that displays the preset the subagent started with (\"Preset: <preset>\" / \"预设：<preset>\"), registered via the `subagents` key of the `conversation.session.panel.activity.item.details` slot without replacing built-in UI. Includes a real screenshot (`assets/subagent-row-preset-hover.png`) in both `README.md` and `README.zh.md`; the image ships in the package so the plugin detail page also shows it. No config changes required; upgrade and fully restart DeepSeek Harness, then start a new session to see the hover card and updated detail page."
+          "summary": "Adds a hover card on each subagent row in the Session panel that displays the preset the subagent was started with, using the official `conversation.session.panel.activity.item.details` slot under the `subagents` key without replacing shipped UI. Includes a real screenshot (`assets/subagent-row-preset-hover.png`) in both `README.md` and `README.zh.md` so the plugin detail page also shows the hover card in action. Bundles lead, worker, reader, preset-label, and pool units with locale files, icons, and patch manifests; requires DSH `>=0.2.2-rc.5`. Upgrade needs a full restart of DeepSeek Harness and a new session to pick up the updated browser bundle."
         }
       ]
     },
     "zh": {
-      "headline": "4 个仓库共 53 次本人提交，另有 24 次由 github-actions[bot] 自动提交",
-      "summary": "全天共产生 **53** 次本人提交，另有 24 次由 `github-actions[bot]` 自动提交，分布在四个仓库。在 `sogeisetsu/dsh-openchamber-plugins` 中，47 次提交重构了多个插件：将 `markdown-table`、`dsh-mermaid`、`model-favorites` 的 `client.js` 拆分为有序源码切片；将 `dsh-git-operations` 的 `index.js` 拆分为聚焦的库模块；修复代理检测，使其在所有模式下显示网络提示并惰性解析代理；为 `markdown-table-to-clipboard` 增加耗时拆解与表头匹配计时（版本升至 0.5.0）。在 `sogeisetsu/subagent-preset-select` 中，3 次提交新增子智能体行悬浮卡显示预设、在 `README.md`/`README.zh.md` 加入截图，并发布 `v1.11.0`。在 `sogeisetsu/sogeisetsu` 中，2 次本人提交修复星标变化触发的日报页重渲染，并阻止负星标变化渲染为 \"+-1\"；另有 24 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交记录微信本地加密库读取机制与工具生态。",
+      "headline": "4 个仓库共 53 次本人提交，另有 25 次由 github-actions[bot] 自动提交",
+      "summary": "全天产生 **53** 次本人提交，另有 25 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，47 次提交将多个客户端模块重构为有序源码切片，修复 markdown-table 时长拆解，在 `dsh-git-operations` 记录代理检测与网络提示，并在 `markdown-table-to-clipboard` 增加组件拆分与时长明细。在 `sogeisetsu/subagent-preset-select` 中，3 次提交发布 v1.11.0，新增子智能体行悬浮卡显示预设并补充 README 截图。在 `sogeisetsu/sogeisetsu` 中，2 次提交修复星标变化触发的日报页重渲染，并避免负数星标变化渲染为 \"+-1\"。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交记录微信本地加密库读取机制与工具生态。发布了 `sogeisetsu/subagent-preset-select` 的 `v1.11.0` 版本。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "在会话面板的子智能体分区，鼠标悬停任意行会显示该子智能体启动时使用的预设（中文 \"预设：<preset>\"，英文 \"Preset: <preset>\"），通过 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换官方 UI。`README.md` 与 `README.zh.md` 新增实测截图 `assets/subagent-row-preset-hover.png`，随安装包发布，插件详情页亦会显示同一张图。无需改配置；升级后完全退出并重开 DeepSeek Harness，再新建会话即可看到悬浮卡预设与更新后的详情页截图。"
+          "summary": "在会话面板的子智能体分区为每一行新增悬浮卡，显示该子智能体启动时使用的预设，通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换原有 UI。在 `README.md` 与 `README.zh.md` 均加入实测截图 `assets/subagent-row-preset-hover.png`，插件详情页也会同步显示。打包包含 lead、worker、reader、preset-label、pool 五大单元及其语言包、图标、补丁清单；要求 DSH `>=0.2.2-rc.5`。升级后需完全退出并重启 DeepSeek Harness，并在新会话中才会生效更新后的浏览器产物。"
         }
       ]
     }
@@ -489,5 +489,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "b0afd4eca8fff0d65ce91e344cddb980c3655713218c8a12a004a259f40b849c"
+  "dataHash": "99e5ae6e450e0c709979a2cfbf356c96a9d413982a87ad9d499e25ec2cddbfff"
 }
