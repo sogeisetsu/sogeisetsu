@@ -3,10 +3,10 @@
   "windowStart": "2026-12-19T00:00:00+08:00",
   "windowEnd": "2026-12-20T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-19T08:51:12.514Z",
+  "generatedAt": "2026-12-19T10:51:24.194Z",
   "empty": false,
   "totals": {
-    "commits": 36,
+    "commits": 51,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,84 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 32,
+      "count": 47,
       "own": true,
       "messages": [
+        {
+          "sha": "66b81c905b1ed404c9510af2f71aa32fbfa76748",
+          "message": "fix(markdown-table): keep duration breakdown additive and hide unrecorded rows",
+          "ts": "2026-12-19T10:36:45Z"
+        },
+        {
+          "sha": "55debfd875ad54b7a8a5243f5706dcaa94810c99",
+          "message": "docs: record the three client source splits and bump versions",
+          "ts": "2026-12-19T10:25:41Z"
+        },
+        {
+          "sha": "84bd51692a2dde1a4a4c7d9677972434d51d92b3",
+          "message": "refactor(dsh-mermaid): split client body into ordered src slices",
+          "ts": "2026-12-19T10:25:20Z"
+        },
+        {
+          "sha": "c3dca1d546980816994c4df1cad362cb41a9378a",
+          "message": "refactor(markdown-table): split client.js into ordered src slices",
+          "ts": "2026-12-19T10:25:14Z"
+        },
+        {
+          "sha": "8013d9f4b1ac690ab583b1bca33763d5ddb83982",
+          "message": "refactor(model-favorites): split client.js into ordered src slices",
+          "ts": "2026-12-19T10:25:08Z"
+        },
+        {
+          "sha": "0d9a5e171c1051e99e271efe6f1146bdb96421f4",
+          "message": "refactor(dsh-git-operations): split index.js into focused lib modules",
+          "ts": "2026-12-19T10:02:35Z"
+        },
+        {
+          "sha": "9c61133438de72d8f699f4c2c69badab289c7ba7",
+          "message": "docs(dsh-git-operations): document proxy detection and mode-independent hints; bump 2.3.0",
+          "ts": "2026-12-19T09:49:24Z"
+        },
+        {
+          "sha": "3fb32d1c129918fb5e89d1a1275c8878fb3bfdb7",
+          "message": "fix(dsh-git-operations): show network hints in every mode and resolve proxy lazily",
+          "ts": "2026-12-19T09:49:24Z"
+        },
+        {
+          "sha": "030abc56b41ecbfa495db58118c40cdadfdb4dda",
+          "message": "docs(markdown-table-to-clipboard): document three components and timing breakdown; bump 0.5.0",
+          "ts": "2026-12-19T09:32:07Z"
+        },
+        {
+          "sha": "e9eca1e3076cdbc9d857497b5f1dd5549c571b21",
+          "message": "feat(markdown-table-to-clipboard): split components, add duration breakdown and match header timing",
+          "ts": "2026-12-19T09:31:12Z"
+        },
+        {
+          "sha": "6d3912b3f1992a7b68c43909236d335721b8efe4",
+          "message": "docs(markdown-table-to-clipboard): document image fix and hide-feedback component; bump 0.4.0",
+          "ts": "2026-12-19T09:13:14Z"
+        },
+        {
+          "sha": "d6b44f18e61f3a75c9b422bee54c8e94121d1c49",
+          "message": "fix(markdown-table-to-clipboard): use data URL for answer raster and add hide-feedback component",
+          "ts": "2026-12-19T09:13:06Z"
+        },
+        {
+          "sha": "f078a83990209a2358999d16b7db48510ef8894a",
+          "message": "fix(markdown-table-to-clipboard): attach image load handlers before src",
+          "ts": "2026-12-19T08:57:05Z"
+        },
+        {
+          "sha": "83f8ffc700ada851fddefaca101580b213ee8727",
+          "message": "docs(markdown-table-to-clipboard): document answer duration and image copy",
+          "ts": "2026-12-19T08:57:04Z"
+        },
+        {
+          "sha": "f6b18ffe3310ba5584d694652a3c1b3af6949e0e",
+          "message": "feat(markdown-table-to-clipboard): add answer duration and copy-as-image footer actions",
+          "ts": "2026-12-19T08:54:45Z"
+        },
         {
           "sha": "ffa7ea46e2566c688222af813ea449a032d38dff",
           "message": "docs(markdown-table-to-clipboard): refresh DETAIL scope wording",
@@ -224,13 +299,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 18,
+      "automated": 20,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 20,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -378,24 +453,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "36 own commits plus 18 automated by github-actions[bot] across 4 repos",
-      "summary": "The day produced **36** own commits and 18 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 32 commits refreshed DETAIL scope wording for `markdown-table-to-clipboard`, removed an outdated restart requirement, documented sidebar preview copy and bumped to 0.2.0, decorated tables in the sidebar Markdown preview, fixed `dsh-git-operations` to accept branch listing filters in read-only batches, added MIT license footers to paired plugin DETAIL docs, bumped patch versions for README license footers, added MIT license links to all plugin READMEs, and streamlined the `dsh-git-operations` README with installed effects leading (2.2.4 then 2.2.3). In `sogeisetsu/subagent-preset-select`, 3 commits cut the v1.11.0 release, added a screenshot of the subagent row preset hover card to the README, and implemented showing the child preset in the subagent row hover card. In `sogeisetsu/opencode-agent-sandbox`, 1 commit added knowledge about WeChat local encryption library reading mechanisms and tooling ecosystem. The `sogeisetsu/sogeisetsu` repo received only the 18 automated commits. A release `v1.11.0` was published for `sogeisetsu/subagent-preset-select`.",
+      "headline": "51 own commits plus 20 automated by github-actions[bot] across 4 repos",
+      "summary": "The day produced **51** own commits and 20 automated commits by `github-actions[bot]` across four repositories. In `sogeisetsu/dsh-openchamber-plugins`, 47 commits refactored client code into ordered source slices for `dsh-mermaid`, `markdown-table`, `model-favorites`, and `dsh-git-operations`; added duration breakdown and three-component split to `markdown-table-to-clipboard`; and documented proxy detection with mode-independent hints in `dsh-git-operations` (bumped to 2.3.0). In `sogeisetsu/subagent-preset-select`, 3 commits added a hover card showing child presets on subagent rows, included a screenshot in the README, and cut release `v1.11.0`. In `sogeisetsu/opencode-agent-sandbox`, 1 commit documented WeChat local encryption library reading mechanisms and tooling. The `sogeisetsu/sogeisetsu` repo received only the 20 automated commits. Release `v1.11.0` of `subagent-preset-select` introduces a hover card in the Session panel's Subagents section that displays the preset each subagent started with, adds a real screenshot to the README and plugin detail page, bundles the image in the package, and requires DSH `>=0.2.2-rc.5` with no breaking config changes.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "Adds a hover card on each subagent row in the Session panel's Subagents section that displays the preset the subagent started with (\"Preset: <preset>\" / \"预设：<preset>\"), registered via the `conversation.session.panel.activity.item.details` slot's `subagents` key without replacing shipped UI. Includes a real screenshot (`assets/subagent-row-preset-hover.png`) in the bilingual READMEs and plugin detail page. Bundles lead/worker/reader/preset-label/pool units with locale files, icons, and patch manifests. Requires DSH >=0.2.2-rc.5; upgrade needs a full restart and new session to activate the hover card and updated Lead preset."
+          "summary": "Release v1.11.0 adds a hover card on subagent rows in the Session panel that shows the preset each subagent was started with, using the official `conversation.session.panel.activity.item.details` slot under the `subagents` key without replacing shipped UI. A screenshot of the hover card (`assets/subagent-row-preset-hover.png`) is now included in both `README.md` and `README.zh.md` and ships in the package so the plugin detail page also displays it. The release bundles lead, worker, reader, preset-label, and pool units with their patches, locale files, and icons. It requires DSH `>=0.2.2-rc.5`, has no breaking config changes, and existing `lead-presets.json` is preserved on upgrade."
         }
       ]
     },
     "zh": {
-      "headline": "4 个仓库共 36 次本人提交，另有 18 次由 github-actions[bot] 自动提交",
-      "summary": "当天产出 **36** 次本人提交与 18 次 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 仓库的 32 次提交中：刷新 `markdown-table-to-clipboard` 的 DETAIL 范围措辞、移除过时的重启要求、记录侧边栏预览复制并升至 0.2.0、在侧边栏 Markdown 预览中装饰表格、修复 `dsh-git-operations` 使其在只读批次中接受分支列表筛选器、为成对插件的 DETAIL 文档添加 MIT 许可证页脚、为 README 许可证页脚统一升补丁版本、为所有插件 README 添加 MIT 许可证链接、精简 `dsh-git-operations` README 并以安装效果开头（先 2.2.4 再 2.2.3）。`sogeisetsu/subagent-preset-select` 的 3 次提交：发布 v1.11.0、在 README 增加子智能体行预设悬浮卡截图、实现子智能体行悬浮卡显示子预设。`sogeisetsu/opencode-agent-sandbox` 的 1 次提交：收录微信本地加密库读取机制与工具生态。`sogeisetsu/sogeisetsu` 仅收到 18 次自动提交。`sogeisetsu/subagent-preset-select` 发布了 v1.11.0 版本。",
+      "headline": "4 个仓库共 51 次本人提交，另有 20 次由 github-actions[bot] 自动提交",
+      "summary": "当天共产生 **51** 次本人提交和 20 次由 `github-actions[bot]` 自动提交，分布在四个仓库。在 `sogeisetsu/dsh-openchamber-plugins` 中，47 次提交将 `dsh-mermaid`、`markdown-table`、`model-favorites` 与 `dsh-git-operations` 的客户端代码拆分为有序源码切片；为 `markdown-table-to-clipboard` 增加了三组件拆分与耗时明细；在 `dsh-git-operations` 中记录了代理检测与模式无关提示并将版本升至 2.3.0。在 `sogeisetsu/subagent-preset-select` 中，3 次提交新增子智能体行悬浮卡显示预设、在 README 加入截图并发布 `v1.11.0`。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交记录了微信本地加密库读取机制与工具生态。`sogeisetsu/sogeisetsu` 仅收到 20 次自动提交。`subagent-preset-select` 的 `v1.11.0` 版本在会话面板的「子智能体」分区为每行增加悬浮卡显示启动时的预设，通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册且不替换原生 UI；README 与插件详情页新增实测截图并随安装包发布；要求 DSH `>=0.2.2-rc.5`，无破坏性配置变更，升级保留现有 `lead-presets.json`。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.11.0",
-          "summary": "在会话面板「子智能体」分区的每一行上悬停时，悬浮卡会显示该子智能体启动时使用的预设（中文「预设：<preset>」，英文「Preset: <preset>”），通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换原生 UI；独立的「子智能体预设」分区保持不变。README 与插件详情页新增实机截图 `assets/subagent-row-preset-hover.png`。打包包含 lead/worker/reader/preset-label/pool 等单元及其语言包、图标、补丁清单。要求 DSH >=0.2.2-rc.5；升级后需完全退出并重开 DeepSeek Harness、并新建会话才能生效悬浮卡预设与更新后的 Lead 预设。"
+          "summary": "v1.11.0 在会话面板的「子智能体」分区为每行增加悬浮卡，显示该子智能体启动时使用的预设（中文 `预设：<preset>`，英文 `Preset: <preset>`），通过官方 `conversation.session.panel.activity.item.details` 槽位的 `subagents` 键注册，不替换原生 UI，独立的「子智能体预设」分区保持不变。`README.md` 与 `README.zh.md` 新增悬浮卡实测截图（`assets/subagent-row-preset-hover.png`），图片随安装包发布，插件详情页亦会显示同一张图。发布包含 lead、worker、reader、preset-label 与 pool 五个单元及其补丁、多语言文案与图标。要求 DSH `>=0.2.2-rc.5`，无破坏性配置变更，升级保留现有 `lead-presets.json`。"
         }
       ]
     }
@@ -403,5 +478,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "a7359f87e88a5d8a91a5782b844f4a400e98c4b58f147bb0f30b5f6d857abfc1"
+  "dataHash": "7b1606b044249dde72f37f0680339acace19e100638cf41fb35f7a0c10205dca"
 }
