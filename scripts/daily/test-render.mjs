@@ -1056,6 +1056,40 @@ check("repos: 私有 / internal / 窗口外仓库都不进提交扫描队列", (
 });
 
 // ---------------------------------------------------------------- 汇总
+check("renderReportPage/renderMarkdown: stars 负 delta 显示 -1，不出现 +-1", () => {
+  const data = {
+    date: "2026-12-17",
+    username: "sogeisetsu",
+    generatedAt: "2026-12-18T14:51:00.000Z",
+    empty: false,
+    totals: { commits: 0, prs: 0, issues: 0, reviews: 0 },
+    commits: [],
+    pullRequests: [],
+    reviews: [],
+    issues: [],
+    stateChanges: [],
+    discussions: [],
+    stars: [
+      { repo: "sogeisetsu/subagent-preset-select", delta: -1, total: 1 },
+      { repo: "sogeisetsu/opencode-skill-management", delta: 2, total: 5 },
+      { repo: "sogeisetsu/legacy", delta: null, total: 3 },
+    ],
+    replies: [],
+  };
+  const html = renderReportPage({ data, ai: null });
+  const md = renderMarkdown({ data, ai: null });
+  const htmlDeltas = [...html.matchAll(/<span class="delta[^"]*">([^<]*)<\/span>/g)].map((m) => m[1]);
+  return [
+    ["htmlNegative", htmlDeltas.includes("-1")],
+    ["htmlPositive", htmlDeltas.includes("+2")],
+    ["htmlNone", htmlDeltas.includes("—")],
+    ["htmlNoPlusMinus", !html.includes("+-")],
+    ["mdNegative", md.includes("`sogeisetsu/subagent-preset-select` — -1 (1 total)")],
+    ["mdPositive", md.includes("`sogeisetsu/opencode-skill-management` — +2 (5 total)")],
+    ["mdNoPlusMinus", !md.includes("+-")],
+  ];
+});
+
 await Promise.all(pending); // 等异步用例收口，保证汇总数字正确
 console.log(`\n${passed}/${cases.length} cases passed`);
 process.exit(passed === cases.length ? 0 : 1);

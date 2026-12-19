@@ -471,11 +471,17 @@ function releasesSection(items, ai) {
   return section('release', 'Releases', '发布', pill(items.length, items.length), `<ul class="list">${rows}</ul>`);
 }
 
+/** 星标变化量：正数带 +，负数保留 num() 自带的 -（否则 -1 会变成 "+-1"）。 */
+function starDelta(delta) {
+  const n = num(delta);
+  return n > 0 ? `+${n}` : `${n}`;
+}
+
 function starsSection(items) {
   const rows = items
     .map((it) => {
       const hasDelta = it.delta !== null && it.delta !== undefined;
-      const delta = hasDelta ? `+${esc(num(it.delta))}` : '—';
+      const delta = hasDelta ? esc(starDelta(it.delta)) : '—';
       const deltaCls = hasDelta ? 'delta' : 'delta delta-none';
       return (
         `<li class="row">` +
@@ -902,8 +908,7 @@ export function renderMarkdown({ data, ai } = {}) {
     out.push('## Stars');
     out.push('');
     for (const s of stars) {
-      const delta =
-        s.delta === null || s.delta === undefined ? '—' : `+${num(s.delta)}`;
+      const delta = s.delta === null || s.delta === undefined ? '—' : starDelta(s.delta);
       out.push(`- \`${mdInline(s.repo)}\` — ${delta} (${num(s.total)} total)`);
     }
     out.push('');
