@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T05:12:28.784Z",
+  "generatedAt": "2026-12-20T06:51:15.108Z",
   "empty": false,
   "totals": {
-    "commits": 21,
+    "commits": 23,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,19 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 21,
+      "count": 23,
       "own": true,
       "messages": [
+        {
+          "sha": "98a5892f915a6a034377b093e76c21f9fb7cf1cf",
+          "message": "docs: record icon unification in Unreleased",
+          "ts": "2026-12-20T06:13:00Z"
+        },
+        {
+          "sha": "c5ce47d315940ad365efc5049be8c5d2ec1d2dad",
+          "message": "style(plugins): unify icon visual language across all bundles",
+          "ts": "2026-12-20T06:12:59Z"
+        },
         {
           "sha": "4d4cda662095fd1f8f8db576b714c7e36d95dccd",
           "message": "docs: record dsh-git-operations 2.5.3 in Unreleased",
@@ -131,13 +141,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 14,
+      "automated": 15,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 14,
+  "automatedCommits": 15,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -276,18 +286,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "21 own commits in dsh-openchamber-plugins plus 14 automated",
-      "summary": "All activity on 2026-12-20 was in commits: **21 own commits** in `sogeisetsu/dsh-openchamber-plugins`, plus 14 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `dsh-openchamber-plugins`, the work centered on the `dsh-git-operations` plugin: a feature commit added display metadata for bundled skill rows, and tests covered subpath skill locale metadata. The git routing prompt was corrected and trimmed, with a follow-up clarifying push routing and tests guarding the prompt text and accepting the proxy-variant retry note. Documentation commits recorded `dsh-git-operations` versions `2.5.1`, `2.5.2` and `2.5.3` in Unreleased, including component metadata for `2.5.1`. No pull requests, reviews, issues, releases or discussions were recorded.",
+      "headline": "23 own commits in dsh-openchamber-plugins plus 15 automated",
+      "summary": "All activity on 2026-12-20 was commit work: **23 own commits** in `sogeisetsu/dsh-openchamber-plugins`, with no pull requests, reviews, issues, or releases. The commits unified the icon visual language across all plugin bundles and recorded that change in the Unreleased notes. Work on `dsh-git-operations` corrected and trimmed the git routing prompt, clarified push routing, and added tests guarding the routing prompt text and accepting the proxy-variant retry note. Unreleased notes were updated for `dsh-git-operations` versions `2.5.1`, `2.5.2`, and `2.5.3`, and component metadata for `2.5.1` was documented. Separately, `sogeisetsu/sogeisetsu` received **15 automated commits** by `github-actions[bot]`.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 本人提交 21 次，另有 14 次自动提交",
-      "summary": "2026-12-20 的活动全部为提交：`sogeisetsu/dsh-openchamber-plugins` 有 **21 次本人提交**，`sogeisetsu/sogeisetsu` 另有 14 次由 `github-actions[bot]` 自动提交。`dsh-openchamber-plugins` 的工作集中在 `dsh-git-operations` 插件：一次功能提交为内置技能行添加了展示元数据，测试覆盖了子路径技能的语言区域元数据。git 路由提示词被修正并精简，随后又澄清了推送路由，测试则守护提示词文本并接受代理变体重试说明。文档提交在 Unreleased 中记录了 `dsh-git-operations` 的 `2.5.1`、`2.5.2` 和 `2.5.3` 版本，其中包括 `2.5.1` 的组件元数据。当天没有 pull request、评审、issue、发布或讨论记录。",
+      "headline": "dsh-openchamber-plugins 本人提交 23 次，另有 15 次自动提交",
+      "summary": "2026-12-20 的活动全部为提交工作：`sogeisetsu/dsh-openchamber-plugins` 有 **23 次本人提交**，当天没有 pull request、review、issue 或发布。这些提交统一了所有插件包的图标视觉语言，并在 Unreleased 记录中写明该变更。针对 `dsh-git-operations` 的工作修正并精简了 git 路由提示词，澄清了 push 路由，并新增测试以守护路由提示词文本、接受代理变体的重试说明。Unreleased 记录中更新了 `dsh-git-operations` 的 `2.5.1`、`2.5.2`、`2.5.3` 版本条目，并补充了 `2.5.1` 的组件元数据文档。此外，`sogeisetsu/sogeisetsu` 有 **15 次由 `github-actions[bot]` 完成的自动提交**。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "05b89ab2f24f3e9f0a5fe6b0a99f64a90212926e5ff191cbdcd64568ac4f1de3"
+  "dataHash": "db65531bbc90f66eebbadf76362abad8e7b51a98b01385ad47ab38548e94b995"
 }
