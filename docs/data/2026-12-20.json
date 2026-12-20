@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T02:51:10.274Z",
+  "generatedAt": "2026-12-20T04:51:28.427Z",
   "empty": false,
   "totals": {
-    "commits": 3,
+    "commits": 18,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,84 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 3,
+      "count": 18,
       "own": true,
       "messages": [
+        {
+          "sha": "621723f797b841adc5dec1175c9a2c1afc98a667",
+          "message": "docs: record dsh-git-operations 2.5.2 in Unreleased",
+          "ts": "2026-12-20T04:39:47Z"
+        },
+        {
+          "sha": "4635139f19354951503a5b1f98d8bbb50c7c6833",
+          "message": "test(dsh-git-operations): guard the routing prompt text",
+          "ts": "2026-12-20T04:35:50Z"
+        },
+        {
+          "sha": "517b078743e694e79e8790d80dcd89af1c73c1f2",
+          "message": "fix(dsh-git-operations): correct and trim the git routing prompt",
+          "ts": "2026-12-20T04:34:19Z"
+        },
+        {
+          "sha": "62250e70743582c4f478ce0a839de031b6d268c0",
+          "message": "docs: record dsh-git-operations 2.5.1 in Unreleased",
+          "ts": "2026-12-20T03:27:45Z"
+        },
+        {
+          "sha": "4dece16c5e45f8572a2b594d5ffd565d3d89ed79",
+          "message": "docs(dsh-git-operations): document component metadata for 2.5.1",
+          "ts": "2026-12-20T03:27:33Z"
+        },
+        {
+          "sha": "023a4800ef8979f70c0ba129acd517839dae69a0",
+          "message": "test(dsh-git-operations): cover subpath skill locale metadata",
+          "ts": "2026-12-20T03:27:22Z"
+        },
+        {
+          "sha": "89fa656fdbbde6690b73d6e78f84d0f5c8218cc3",
+          "message": "feat(dsh-git-operations): add display metadata for bundled skill rows",
+          "ts": "2026-12-20T03:27:11Z"
+        },
+        {
+          "sha": "bed5a68ac5ec34cab9553288cccf727008c75eb0",
+          "message": "docs: record dsh-git-operations 2.5.0 in Unreleased",
+          "ts": "2026-12-20T03:17:29Z"
+        },
+        {
+          "sha": "c0cf3381912d98a13039c1692bf74a4a7fe473f6",
+          "message": "docs(dsh-git-operations): document chainMax 8 and bump 2.5.0",
+          "ts": "2026-12-20T03:17:20Z"
+        },
+        {
+          "sha": "c1462d9e7d67785bae586adec857c6fa3b037ece",
+          "message": "test(dsh-git-operations): cover the default chainMax of 8",
+          "ts": "2026-12-20T03:17:10Z"
+        },
+        {
+          "sha": "0ff81187b0931e82357e737af98268ae74d829b8",
+          "message": "fix(dsh-git-operations): raise the default chainMax to 8",
+          "ts": "2026-12-20T03:17:00Z"
+        },
+        {
+          "sha": "ad948e1f624adae56296f030583c20f2b2331125",
+          "message": "docs: record dsh-git-operations 2.4.0 in Unreleased",
+          "ts": "2026-12-20T03:02:31Z"
+        },
+        {
+          "sha": "551f5f7c0972fcc3bce9a5b93cb88952702e305c",
+          "message": "docs(dsh-git-operations): sync marker docs and bump 2.4.0",
+          "ts": "2026-12-20T03:02:23Z"
+        },
+        {
+          "sha": "2688ed18fc35a2c225d157bf25b9086a354f5db3",
+          "message": "test(dsh-git-operations): update assertions for English model-facing output",
+          "ts": "2026-12-20T03:02:14Z"
+        },
+        {
+          "sha": "fb82663932e3d1f4d46e388593ea289831205f25",
+          "message": "fix(dsh-git-operations): make model-facing output English and add release-chain prompt",
+          "ts": "2026-12-20T03:02:03Z"
+        },
         {
           "sha": "fee3229015238bb92c884c50b4bbf84005cbc2ad",
           "message": "fix(markdown-table): keep duration readable and name it consistently",
@@ -41,13 +116,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 10,
+      "automated": 12,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 10,
+  "automatedCommits": 12,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -186,18 +261,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "3 own commits in dsh-openchamber-plugins plus 10 automated commits",
-      "summary": "On 2026-12-20, `sogeisetsu` made **3 own commits**, all in `sogeisetsu/dsh-openchamber-plugins`, working on the markdown-table plugin's answer duration display. The changes added a clock icon to label the answer duration, kept the duration readable, and made its naming consistent, with a docs commit recording the `0.5.3` duration pill label. In `sogeisetsu/sogeisetsu`, there were 0 own commits plus **10 automated commits** by `github-actions[bot]`. No pull requests, reviews, issues, releases, stars, replies, or discussions were recorded, and no collection section was truncated.",
+      "headline": "18 own commits in dsh-openchamber-plugins plus 12 automated",
+      "summary": "All of the day's activity was commit work: **18 own commits** in `sogeisetsu/dsh-openchamber-plugins`, plus 12 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In the plugin repo, the `dsh-git-operations` work added display metadata for bundled skill rows and documented component metadata, with tests covering subpath skill locale metadata. The git routing prompt was corrected and trimmed, and a test now guards its text. Documentation recorded `dsh-git-operations` versions 2.5.0, 2.5.1 and 2.5.2 in the Unreleased section, including the `chainMax` default of 8, which was also covered by a test. No pull requests, issues, reviews, releases or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 3 次本人提交，另有 10 次自动提交",
-      "summary": "2026-12-20，`sogeisetsu` 共完成 **3 次本人提交**，全部位于 `sogeisetsu/dsh-openchamber-plugins`，围绕 markdown-table 插件的回答耗时显示展开。改动为回答耗时加上时钟图标标签，保持耗时内容可读并统一命名，另有一次文档提交记录了 `0.5.3` 的耗时胶囊标签。`sogeisetsu/sogeisetsu` 仓库有 0 次本人提交，另有 **10 次由 `github-actions[bot]` 完成的自动提交**。当天没有 pull request、评审、issue、发布、star、回复或讨论记录，各采集分区均未触发截断。",
+      "headline": "dsh-openchamber-plugins 18 次本人提交，另有 12 次自动提交",
+      "summary": "当天活动全部为提交：`sogeisetsu/dsh-openchamber-plugins` 有 **18 次本人提交**，`sogeisetsu/sogeisetsu` 另有 12 次由 `github-actions[bot]` 自动提交。在插件仓库中，`dsh-git-operations` 的工作为内置技能行添加了显示元数据，并记录了组件元数据，同时补充了覆盖子路径技能语言环境元数据的测试。git 路由提示词得到修正和精简，并新增测试守护其文本。文档在 Unreleased 部分记录了 `dsh-git-operations` 的 2.5.0、2.5.1 和 2.5.2 版本，其中包括 `chainMax` 默认值 8，该默认值也有测试覆盖。当天没有 pull request、issue、评审、发布或讨论记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "2e13194df5cf86c36362ddecbc09b93814bed4a0d54eb0e9b1bafecc8091d5ff"
+  "dataHash": "0bff775121c346653f18ec66de6b65e96c9d6aacb3c00d4cf9c473d2079c1712"
 }
