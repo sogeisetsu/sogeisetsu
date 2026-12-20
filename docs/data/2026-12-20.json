@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T08:51:14.337Z",
+  "generatedAt": "2026-12-20T10:51:22.211Z",
   "empty": false,
   "totals": {
-    "commits": 30,
+    "commits": 31,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,14 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 30,
+      "count": 31,
       "own": true,
       "messages": [
+        {
+          "sha": "76ba5074e30ca96cbd3624005ef44b1376548b5e",
+          "message": "fix(dsh-git-operations): provision Windows workspace and worktree sandbox access",
+          "ts": "2026-12-20T09:45:45Z"
+        },
         {
           "sha": "9cf2348584dce937798543261d5800916ac88212",
           "message": "chore(collapse-long-user-messages): bump to 0.1.17 and record Goal folding",
@@ -176,13 +181,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 17,
+      "automated": 19,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 17,
+  "automatedCommits": 19,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -321,18 +326,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "30 own commits plus 17 automated across two repositories",
-      "summary": "All activity on 2026-12-20 was commit work, with **30 own commits plus 17 automated commits by `github-actions[bot]`** and no pull requests, issues, reviews, or releases. The 30 own commits landed in `sogeisetsu/dsh-openchamber-plugins`, while the 17 automated commits went to `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, the `collapse-long-user-messages` plugin was bumped to `0.1.17` and extended to fold `/goal` command bubbles in chat and goal mode, with matching documentation. The `style-switcher` plugin had its bundled assets reorganized into subfolders, and its session title font was split with a new weight control. Icons were unified across all plugin bundles, and the changelog recorded the `dsh-git-operations` `2.5.3` entry. No collection section hit its cap, so the report is complete.",
+      "headline": "31 own commits in dsh-openchamber-plugins plus 19 automated",
+      "summary": "Activity on 2026-12-20 centered on `sogeisetsu/dsh-openchamber-plugins`, where **31 own commits** landed and no automated commits were recorded. The `dsh-git-operations` plugin gained provisioning of Windows workspace and worktree sandbox access. The `collapse-long-user-messages` plugin was bumped to `0.1.17` and extended to fold `/goal` command bubbles in chat and goal mode, with docs covering `/goal` folding and goal-mode coverage. The `style-switcher` plugin split the session title font and added a weight control, and its bundled assets were reorganized into subfolders. Icons were unified across all plugin bundles, with changelog entries recorded for each change. In `sogeisetsu/sogeisetsu`, **19 automated commits** were made by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "本人提交 30 次，另有 17 次自动提交，涉及两个仓库",
-      "summary": "2026-12-20 当天全部活动均为提交，**本人提交 30 次，另有 17 次由 `github-actions[bot]` 自动提交**，没有 pull request、issue、review 或发布。30 次本人提交均位于 `sogeisetsu/dsh-openchamber-plugins`，17 次自动提交位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 中，`collapse-long-user-messages` 插件升级到 `0.1.17`，并新增在聊天和 goal 模式下折叠 `/goal` 命令气泡的功能，同时补充了文档。`style-switcher` 插件的内置资源被整理到子文件夹，会话标题字体被拆分并新增字重控制。所有插件包的图标视觉风格得到统一，changelog 也记录了 `dsh-git-operations` 的 `2.5.3` 条目。各采集分区均未触及上限，报告内容完整。",
+      "headline": "dsh-openchamber-plugins 本人提交 31 次，另有 19 次自动提交",
+      "summary": "2026-12-20 的活动集中在 `sogeisetsu/dsh-openchamber-plugins`，当天有 **31 次本人提交**，没有自动提交。`dsh-git-operations` 插件新增了为 Windows 工作区和工作树配置沙箱访问权限的功能。`collapse-long-user-messages` 插件升级到 `0.1.17`，并支持在聊天和 goal 模式下折叠 `/goal` 命令气泡，文档也补充了 `/goal` 折叠和 goal 模式覆盖范围的说明。`style-switcher` 插件拆分了会话标题字体并新增字重控制，其内置资源被整理到子文件夹中。所有插件包的图标视觉风格得到统一，每项改动都在 changelog 中做了记录。`sogeisetsu/sogeisetsu` 中有 **19 次自动提交**，由 `github-actions[bot]` 完成。当天没有 pull request、issue、review、release 或 discussion 记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "43e7cb8be372d3e94ec316b82ef0a8092a8a0fa403d4e5cef1ee45736ab1a575"
+  "dataHash": "3e75b061bf10d815d72bebee10df5a7a857710545041702061a5c528f1d25f8e"
 }
