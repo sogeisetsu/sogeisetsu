@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T10:51:22.211Z",
+  "generatedAt": "2026-12-20T12:29:12.203Z",
   "empty": false,
   "totals": {
-    "commits": 31,
+    "commits": 34,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,24 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 31,
+      "count": 34,
       "own": true,
       "messages": [
+        {
+          "sha": "6c5043a9fc1434713f3d9b851ee2750e8bb7c2c4",
+          "message": "docs(agents): forbid BSK UI checks on Desktop profile",
+          "ts": "2026-12-20T11:03:43Z"
+        },
+        {
+          "sha": "8415f4f2179a49d637e3dc63e5cc6fdac3a4987d",
+          "message": "docs(markdown-table): release 0.5.6 timing breakdown fix",
+          "ts": "2026-12-20T11:03:43Z"
+        },
+        {
+          "sha": "c436f9d29dcd919fef9ae285c3f21581460facab",
+          "message": "fix(markdown-table): read first-token timing from durable event stream",
+          "ts": "2026-12-20T11:03:42Z"
+        },
         {
           "sha": "76ba5074e30ca96cbd3624005ef44b1376548b5e",
           "message": "fix(dsh-git-operations): provision Windows workspace and worktree sandbox access",
@@ -181,13 +196,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 19,
+      "automated": 21,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 19,
+  "automatedCommits": 21,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -326,18 +341,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "31 own commits in dsh-openchamber-plugins plus 19 automated",
-      "summary": "Activity on 2026-12-20 centered on `sogeisetsu/dsh-openchamber-plugins`, where **31 own commits** landed and no automated commits were recorded. The `dsh-git-operations` plugin gained provisioning of Windows workspace and worktree sandbox access. The `collapse-long-user-messages` plugin was bumped to `0.1.17` and extended to fold `/goal` command bubbles in chat and goal mode, with docs covering `/goal` folding and goal-mode coverage. The `style-switcher` plugin split the session title font and added a weight control, and its bundled assets were reorganized into subfolders. Icons were unified across all plugin bundles, with changelog entries recorded for each change. In `sogeisetsu/sogeisetsu`, **19 automated commits** were made by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded.",
+      "headline": "34 own commits in dsh-openchamber-plugins plus 21 automated",
+      "summary": "All activity on 2026-12-20 was in `sogeisetsu/dsh-openchamber-plugins`, where the user made **34 own commits**, plus 21 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The `markdown-table` plugin got a fix reading first-token timing from the durable event stream, documented as the 0.5.6 timing breakdown fix. `dsh-git-operations` was changed to provision Windows workspace and worktree sandbox access. `collapse-long-user-messages` was bumped to 0.1.17 and gained folding of `/goal` command bubbles in chat and goal mode, with docs covering goal-mode coverage. `style-switcher` split the session title font and added a weight control, with changelog entries for the title font split and asset layout. Agent docs now forbid BSK UI checks on the Desktop profile. No pull requests, issues, reviews, releases, or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 本人提交 31 次，另有 19 次自动提交",
-      "summary": "2026-12-20 的活动集中在 `sogeisetsu/dsh-openchamber-plugins`，当天有 **31 次本人提交**，没有自动提交。`dsh-git-operations` 插件新增了为 Windows 工作区和工作树配置沙箱访问权限的功能。`collapse-long-user-messages` 插件升级到 `0.1.17`，并支持在聊天和 goal 模式下折叠 `/goal` 命令气泡，文档也补充了 `/goal` 折叠和 goal 模式覆盖范围的说明。`style-switcher` 插件拆分了会话标题字体并新增字重控制，其内置资源被整理到子文件夹中。所有插件包的图标视觉风格得到统一，每项改动都在 changelog 中做了记录。`sogeisetsu/sogeisetsu` 中有 **19 次自动提交**，由 `github-actions[bot]` 完成。当天没有 pull request、issue、review、release 或 discussion 记录。",
+      "headline": "dsh-openchamber-plugins 本人提交 34 次，另有 21 次自动提交",
+      "summary": "2026-12-20 的活动全部集中在 `sogeisetsu/dsh-openchamber-plugins`，用户完成 **34 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 的 21 次自动提交。`markdown-table` 插件修复了从持久事件流读取首 token 计时的问题，并记录为 0.5.6 计时分解修复。`dsh-git-operations` 改为配置 Windows 工作区与 worktree 沙箱访问权限。`collapse-long-user-messages` 升级到 0.1.17，新增在聊天与 goal 模式下折叠 `/goal` 命令气泡，并补充了 goal 模式覆盖范围的文档。`style-switcher` 拆分会话标题字体并加入字重控制，changelog 记录了标题字体拆分与资源布局。Agent 文档新增禁止在 Desktop profile 上执行 BSK UI 检查。当日没有 pull request、issue、review、release 或讨论记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "3e75b061bf10d815d72bebee10df5a7a857710545041702061a5c528f1d25f8e"
+  "dataHash": "885385ef531db8abc499cb37396cdd7f1b8b7cc351bc6c739e38d3c1c83c2681"
 }
