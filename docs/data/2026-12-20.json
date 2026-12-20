@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T12:29:12.203Z",
+  "generatedAt": "2026-12-20T14:51:29.757Z",
   "empty": false,
   "totals": {
-    "commits": 34,
+    "commits": 45,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,64 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 34,
+      "count": 45,
       "own": true,
       "messages": [
+        {
+          "sha": "3a8699d0e940006ece68ffac283b17d446352626",
+          "message": "docs(selection-tools): name client.dictionary.js explicitly in license text (0.5.40)",
+          "ts": "2026-12-20T14:09:09Z"
+        },
+        {
+          "sha": "9c62899e09e5d732d8ce4635c59519779fcef0e5",
+          "message": "docs(selection-tools): split license sections into readable paragraphs (0.5.39)",
+          "ts": "2026-12-20T14:01:39Z"
+        },
+        {
+          "sha": "bb7c201caa61ea91a501c55993c15bd6abaa5e27",
+          "message": "fix(selection-tools): show actions for mixed link-text selections (0.5.38)",
+          "ts": "2026-12-20T13:54:14Z"
+        },
+        {
+          "sha": "29f3b7b49c9d1c7ab2b425e7ed1e8eeee3c87d75",
+          "message": "docs(readme): clarify root license paragraphs for GPL data file",
+          "ts": "2026-12-20T13:46:17Z"
+        },
+        {
+          "sha": "b991157c11265b52505949d1a8d37e87ef76d010",
+          "message": "docs(selection-tools): clarify per-file mixed license wording (0.5.37)",
+          "ts": "2026-12-20T13:37:56Z"
+        },
+        {
+          "sha": "61393daf0550d3270320d14b3b4a4ec9ea8dc170",
+          "message": "fix(selection-tools): complete GPL third-party notice compliance (0.5.36)",
+          "ts": "2026-12-20T13:30:41Z"
+        },
+        {
+          "sha": "3111db46bc98500c892f890beade926fd17b27e1",
+          "message": "docs(selection-tools): restructure README and bilingual detail docs (0.5.35)",
+          "ts": "2026-12-20T13:06:31Z"
+        },
+        {
+          "sha": "d9f9a1a71a946ca009c0159452c9974fd888e5b4",
+          "message": "docs(selection-tools): refresh plugin docs and metadata (0.5.34)",
+          "ts": "2026-12-20T12:41:21Z"
+        },
+        {
+          "sha": "5746f96ef2eeaac8faf9cd2d4bf0739a0a5b4e21",
+          "message": "feat(selection-tools): add translate action to file preview selection bar (0.5.33)",
+          "ts": "2026-12-20T12:19:58Z"
+        },
+        {
+          "sha": "a42322a483a8c303d8704a33883c0b1f070d2a32",
+          "message": "fix(selection-tools): show actions on link-button selections (0.5.32)",
+          "ts": "2026-12-20T12:09:12Z"
+        },
+        {
+          "sha": "dc8f75ecc997ac0808f35631b959052c2a65d41a",
+          "message": "fix(selection-tools): keep sent comments on separate lines (0.5.31)",
+          "ts": "2026-12-20T11:47:47Z"
+        },
         {
           "sha": "6c5043a9fc1434713f3d9b851ee2750e8bb7c2c4",
           "message": "docs(agents): forbid BSK UI checks on Desktop profile",
@@ -196,13 +251,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 21,
+      "automated": 23,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 21,
+  "automatedCommits": 23,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -341,18 +396,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "34 own commits in dsh-openchamber-plugins plus 21 automated",
-      "summary": "All activity on 2026-12-20 was in `sogeisetsu/dsh-openchamber-plugins`, where the user made **34 own commits**, plus 21 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The `markdown-table` plugin got a fix reading first-token timing from the durable event stream, documented as the 0.5.6 timing breakdown fix. `dsh-git-operations` was changed to provision Windows workspace and worktree sandbox access. `collapse-long-user-messages` was bumped to 0.1.17 and gained folding of `/goal` command bubbles in chat and goal mode, with docs covering goal-mode coverage. `style-switcher` split the session title font and added a weight control, with changelog entries for the title font split and asset layout. Agent docs now forbid BSK UI checks on the Desktop profile. No pull requests, issues, reviews, releases, or discussions were recorded.",
+      "headline": "45 own commits in dsh-openchamber-plugins plus 23 automated",
+      "summary": "All of the day's own work landed in `sogeisetsu/dsh-openchamber-plugins`, with **45 own commits** covering the `selection-tools` plugin. Feature work added a translate action to the file preview selection bar (0.5.33), and fixes made the selection bar show actions for link-button selections (0.5.32) and for mixed link-text selections (0.5.38). The rest of the commits were documentation and licensing: restructuring the README and bilingual detail docs, refreshing plugin docs and metadata, clarifying per-file mixed license wording, completing GPL third-party notice compliance, and naming `client.dictionary.js` explicitly in the license text. Separately, `sogeisetsu/sogeisetsu` received 23 automated commits by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 本人提交 34 次，另有 21 次自动提交",
-      "summary": "2026-12-20 的活动全部集中在 `sogeisetsu/dsh-openchamber-plugins`，用户完成 **34 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 的 21 次自动提交。`markdown-table` 插件修复了从持久事件流读取首 token 计时的问题，并记录为 0.5.6 计时分解修复。`dsh-git-operations` 改为配置 Windows 工作区与 worktree 沙箱访问权限。`collapse-long-user-messages` 升级到 0.1.17，新增在聊天与 goal 模式下折叠 `/goal` 命令气泡，并补充了 goal 模式覆盖范围的文档。`style-switcher` 拆分会话标题字体并加入字重控制，changelog 记录了标题字体拆分与资源布局。Agent 文档新增禁止在 Desktop profile 上执行 BSK UI 检查。当日没有 pull request、issue、review、release 或讨论记录。",
+      "headline": "dsh-openchamber-plugins 本人提交 45 次，另有 23 次自动提交",
+      "summary": "当天本人的工作全部集中在 `sogeisetsu/dsh-openchamber-plugins`，共 **45 次本人提交**，均围绕 `selection-tools` 插件。功能方面为文件预览的选区操作栏新增了翻译操作（0.5.33），并修复了链接按钮选区（0.5.32）与混合链接文本选区（0.5.38）下操作栏不显示操作的问题。其余提交主要是文档与许可相关：重构 README 与双语详细文档、更新插件文档和元数据、澄清按文件混合许可的措辞、补全 GPL 第三方声明合规，并在许可文本中明确写出 `client.dictionary.js`。另外，`sogeisetsu/sogeisetsu` 有 23 次由 `github-actions[bot]` 完成的自动提交。当天没有 pull request、issue、review、release 或讨论记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "885385ef531db8abc499cb37396cdd7f1b8b7cc351bc6c739e38d3c1c83c2681"
+  "dataHash": "c8cb0f722da4f12a0b79e9fd41ab8ad273db5b3a28cc7aad409e055b3d4065df"
 }
