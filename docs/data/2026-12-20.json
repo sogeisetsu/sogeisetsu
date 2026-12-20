@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T06:51:15.108Z",
+  "generatedAt": "2026-12-20T08:51:14.337Z",
   "empty": false,
   "totals": {
-    "commits": 23,
+    "commits": 30,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,44 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 23,
+      "count": 30,
       "own": true,
       "messages": [
+        {
+          "sha": "9cf2348584dce937798543261d5800916ac88212",
+          "message": "chore(collapse-long-user-messages): bump to 0.1.17 and record Goal folding",
+          "ts": "2026-12-20T08:16:06Z"
+        },
+        {
+          "sha": "fb3ccc7470bb2b415b257837064569b6b5f4c3b1",
+          "message": "docs(collapse-long-user-messages): document /goal folding and goal-mode coverage",
+          "ts": "2026-12-20T08:15:06Z"
+        },
+        {
+          "sha": "63cad1119581a64e2c4a6cf4863ac97a3742c1aa",
+          "message": "feat(collapse-long-user-messages): fold /goal command bubbles in chat and goal mode",
+          "ts": "2026-12-20T08:12:51Z"
+        },
+        {
+          "sha": "79904f305da11e0c57dc3a6278da6576e84a479c",
+          "message": "docs: record style-switcher title font split in changelog",
+          "ts": "2026-12-20T08:08:07Z"
+        },
+        {
+          "sha": "22f0f025df23062408c3e8d9e9cec405c35e6fe9",
+          "message": "feat(style-switcher): split session title font and add weight control",
+          "ts": "2026-12-20T08:07:56Z"
+        },
+        {
+          "sha": "77f0522dd1768670d6bbdc732d60802a537675f8",
+          "message": "docs: record style-switcher asset layout in changelog",
+          "ts": "2026-12-20T07:34:50Z"
+        },
+        {
+          "sha": "508b3e71cc23d1a86e4186ec1255330ac27b4539",
+          "message": "refactor(style-switcher): organize bundled assets into subfolders",
+          "ts": "2026-12-20T07:34:42Z"
+        },
         {
           "sha": "98a5892f915a6a034377b093e76c21f9fb7cf1cf",
           "message": "docs: record icon unification in Unreleased",
@@ -141,13 +176,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 15,
+      "automated": 17,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 15,
+  "automatedCommits": 17,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -286,18 +321,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "23 own commits in dsh-openchamber-plugins plus 15 automated",
-      "summary": "All activity on 2026-12-20 was commit work: **23 own commits** in `sogeisetsu/dsh-openchamber-plugins`, with no pull requests, reviews, issues, or releases. The commits unified the icon visual language across all plugin bundles and recorded that change in the Unreleased notes. Work on `dsh-git-operations` corrected and trimmed the git routing prompt, clarified push routing, and added tests guarding the routing prompt text and accepting the proxy-variant retry note. Unreleased notes were updated for `dsh-git-operations` versions `2.5.1`, `2.5.2`, and `2.5.3`, and component metadata for `2.5.1` was documented. Separately, `sogeisetsu/sogeisetsu` received **15 automated commits** by `github-actions[bot]`.",
+      "headline": "30 own commits plus 17 automated across two repositories",
+      "summary": "All activity on 2026-12-20 was commit work, with **30 own commits plus 17 automated commits by `github-actions[bot]`** and no pull requests, issues, reviews, or releases. The 30 own commits landed in `sogeisetsu/dsh-openchamber-plugins`, while the 17 automated commits went to `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, the `collapse-long-user-messages` plugin was bumped to `0.1.17` and extended to fold `/goal` command bubbles in chat and goal mode, with matching documentation. The `style-switcher` plugin had its bundled assets reorganized into subfolders, and its session title font was split with a new weight control. Icons were unified across all plugin bundles, and the changelog recorded the `dsh-git-operations` `2.5.3` entry. No collection section hit its cap, so the report is complete.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 本人提交 23 次，另有 15 次自动提交",
-      "summary": "2026-12-20 的活动全部为提交工作：`sogeisetsu/dsh-openchamber-plugins` 有 **23 次本人提交**，当天没有 pull request、review、issue 或发布。这些提交统一了所有插件包的图标视觉语言，并在 Unreleased 记录中写明该变更。针对 `dsh-git-operations` 的工作修正并精简了 git 路由提示词，澄清了 push 路由，并新增测试以守护路由提示词文本、接受代理变体的重试说明。Unreleased 记录中更新了 `dsh-git-operations` 的 `2.5.1`、`2.5.2`、`2.5.3` 版本条目，并补充了 `2.5.1` 的组件元数据文档。此外，`sogeisetsu/sogeisetsu` 有 **15 次由 `github-actions[bot]` 完成的自动提交**。",
+      "headline": "本人提交 30 次，另有 17 次自动提交，涉及两个仓库",
+      "summary": "2026-12-20 当天全部活动均为提交，**本人提交 30 次，另有 17 次由 `github-actions[bot]` 自动提交**，没有 pull request、issue、review 或发布。30 次本人提交均位于 `sogeisetsu/dsh-openchamber-plugins`，17 次自动提交位于 `sogeisetsu/sogeisetsu`。在 `sogeisetsu/dsh-openchamber-plugins` 中，`collapse-long-user-messages` 插件升级到 `0.1.17`，并新增在聊天和 goal 模式下折叠 `/goal` 命令气泡的功能，同时补充了文档。`style-switcher` 插件的内置资源被整理到子文件夹，会话标题字体被拆分并新增字重控制。所有插件包的图标视觉风格得到统一，changelog 也记录了 `dsh-git-operations` 的 `2.5.3` 条目。各采集分区均未触及上限，报告内容完整。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "db65531bbc90f66eebbadf76362abad8e7b51a98b01385ad47ab38548e94b995"
+  "dataHash": "43e7cb8be372d3e94ec316b82ef0a8092a8a0fa403d4e5cef1ee45736ab1a575"
 }
