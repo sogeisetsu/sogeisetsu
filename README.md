@@ -3,13 +3,13 @@
 ![GitHub activity over the last 30 days](./assets/30-day-activity.svg)
 
 <!--START:activity-->
-_Updated automatically: 2026-12-20_
+_Updated automatically: 2026-12-21_
 
 <details><summary>🔨 Owned repos</summary>
 
-- 📝 Pushed 526 commits to `sogeisetsu/dsh-openchamber-plugins`
+- 📝 Pushed 519 commits to `sogeisetsu/dsh-openchamber-plugins`
 - 📝 Pushed 214 commits to `sogeisetsu/subagent-preset-select`
-- 📝 Pushed 44 commits to `sogeisetsu/opencode-agent-sandbox`
+- 📝 Pushed 37 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 19 commits to `sogeisetsu/sogeisetsu`
 - 📦 Released [v1.11.0](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.11.0) in `sogeisetsu/subagent-preset-select`
 - 📦 Released [v1.10.0](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.10.0) in `sogeisetsu/subagent-preset-select`
