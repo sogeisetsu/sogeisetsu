@@ -3,27 +3,51 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T00:51:22.403Z",
-  "empty": true,
+  "generatedAt": "2026-12-20T02:51:10.274Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 3,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "fee3229015238bb92c884c50b4bbf84005cbc2ad",
+          "message": "fix(markdown-table): keep duration readable and name it consistently",
+          "ts": "2026-12-19T17:13:16Z"
+        },
+        {
+          "sha": "b77a328a8df46f363e40cd78091eb2ba6254a113",
+          "message": "docs(markdown-table): record the 0.5.3 duration pill label",
+          "ts": "2026-12-19T17:07:19Z"
+        },
+        {
+          "sha": "fbac9c082725119bd68a01bac1040c2e763b0546",
+          "message": "feat(markdown-table): label answer duration with clock icon",
+          "ts": "2026-12-19T17:07:04Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 8,
+      "automated": 10,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 8,
+  "automatedCommits": 10,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -160,9 +184,20 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "3 own commits in dsh-openchamber-plugins plus 10 automated commits",
+      "summary": "On 2026-12-20, `sogeisetsu` made **3 own commits**, all in `sogeisetsu/dsh-openchamber-plugins`, working on the markdown-table plugin's answer duration display. The changes added a clock icon to label the answer duration, kept the duration readable, and made its naming consistent, with a docs commit recording the `0.5.3` duration pill label. In `sogeisetsu/sogeisetsu`, there were 0 own commits plus **10 automated commits** by `github-actions[bot]`. No pull requests, reviews, issues, releases, stars, replies, or discussions were recorded, and no collection section was truncated.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "dsh-openchamber-plugins 3 次本人提交，另有 10 次自动提交",
+      "summary": "2026-12-20，`sogeisetsu` 共完成 **3 次本人提交**，全部位于 `sogeisetsu/dsh-openchamber-plugins`，围绕 markdown-table 插件的回答耗时显示展开。改动为回答耗时加上时钟图标标签，保持耗时内容可读并统一命名，另有一次文档提交记录了 `0.5.3` 的耗时胶囊标签。`sogeisetsu/sogeisetsu` 仓库有 0 次本人提交，另有 **10 次由 `github-actions[bot]` 完成的自动提交**。当天没有 pull request、评审、issue、发布、star、回复或讨论记录，各采集分区均未触发截断。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "9624d60fb7aa3fd6b39128d25647a50ee62931265ef3884d61c1151045e58605"
+  "dataHash": "2e13194df5cf86c36362ddecbc09b93814bed4a0d54eb0e9b1bafecc8091d5ff"
 }
