@@ -3,10 +3,10 @@
   "windowStart": "2026-12-20T00:00:00+08:00",
   "windowEnd": "2026-12-21T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-20T14:51:29.757Z",
+  "generatedAt": "2026-12-20T16:51:03.721Z",
   "empty": false,
   "totals": {
-    "commits": 45,
+    "commits": 46,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,14 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 45,
+      "count": 46,
       "own": true,
       "messages": [
+        {
+          "sha": "632ef05c788428f79740ecdd027355f0bf4104b6",
+          "message": "feat(files-show-hidden): add collapse-all folders button (0.2.0)",
+          "ts": "2026-12-20T15:09:38Z"
+        },
         {
           "sha": "3a8699d0e940006ece68ffac283b17d446352626",
           "message": "docs(selection-tools): name client.dictionary.js explicitly in license text (0.5.40)",
@@ -251,13 +256,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 23,
+      "automated": 25,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 23,
+  "automatedCommits": 25,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -396,18 +401,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "45 own commits in dsh-openchamber-plugins plus 23 automated",
-      "summary": "All of the day's own work landed in `sogeisetsu/dsh-openchamber-plugins`, with **45 own commits** covering the `selection-tools` plugin. Feature work added a translate action to the file preview selection bar (0.5.33), and fixes made the selection bar show actions for link-button selections (0.5.32) and for mixed link-text selections (0.5.38). The rest of the commits were documentation and licensing: restructuring the README and bilingual detail docs, refreshing plugin docs and metadata, clarifying per-file mixed license wording, completing GPL third-party notice compliance, and naming `client.dictionary.js` explicitly in the license text. Separately, `sogeisetsu/sogeisetsu` received 23 automated commits by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded.",
+      "headline": "46 own commits in dsh-openchamber-plugins plus 25 automated commits",
+      "summary": "All of the day's activity was in `sogeisetsu/dsh-openchamber-plugins`, where the user made **46 own commits**, plus 25 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The plugin work spanned `files-show-hidden` and `selection-tools`: a collapse-all folders button was added at `0.2.0`, and a translate action was added to the file preview selection bar at `0.5.33`. A fix at `0.5.38` made actions appear for mixed link-text selections. Documentation commits restructured the README and bilingual detail docs (`0.5.35`), refreshed plugin docs and metadata (`0.5.34`), clarified per-file mixed license wording (`0.5.37`), split license sections into readable paragraphs (`0.5.39`), and named `client.dictionary.js` explicitly in the license text (`0.5.40`). A compliance commit at `0.5.36` completed GPL third-party notice requirements, and the root license paragraphs for the GPL data file were clarified. No pull requests, reviews, issues, discussions, or releases were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 本人提交 45 次，另有 23 次自动提交",
-      "summary": "当天本人的工作全部集中在 `sogeisetsu/dsh-openchamber-plugins`，共 **45 次本人提交**，均围绕 `selection-tools` 插件。功能方面为文件预览的选区操作栏新增了翻译操作（0.5.33），并修复了链接按钮选区（0.5.32）与混合链接文本选区（0.5.38）下操作栏不显示操作的问题。其余提交主要是文档与许可相关：重构 README 与双语详细文档、更新插件文档和元数据、澄清按文件混合许可的措辞、补全 GPL 第三方声明合规，并在许可文本中明确写出 `client.dictionary.js`。另外，`sogeisetsu/sogeisetsu` 有 23 次由 `github-actions[bot]` 完成的自动提交。当天没有 pull request、issue、review、release 或讨论记录。",
+      "headline": "dsh-openchamber-plugins 本人提交 46 次，另有 25 次自动提交",
+      "summary": "当日活动全部集中在 `sogeisetsu/dsh-openchamber-plugins`，用户本人提交 **46 次**，另有 `sogeisetsu/sogeisetsu` 中由 `github-actions[bot]` 完成的 25 次自动提交。插件改动涉及 `files-show-hidden` 与 `selection-tools`：在 `0.2.0` 新增了折叠全部文件夹按钮，在 `0.5.33` 为文件预览选择栏新增翻译操作。`0.5.38` 的修复让混合链接文本的选择也能显示操作。文档类提交包括重构 README 与双语详细文档（`0.5.35`）、更新插件文档与元数据（`0.5.34`）、澄清逐文件混合许可证表述（`0.5.37`）、将许可证章节拆分为易读段落（`0.5.39`），以及在许可证文本中明确写出 `client.dictionary.js`（`0.5.40`）。`0.5.36` 的提交补全了 GPL 第三方声明合规要求，同时澄清了 GPL 数据文件的根许可证段落。当日没有 pull request、评审、issue、讨论或发布记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "c8cb0f722da4f12a0b79e9fd41ab8ad273db5b3a28cc7aad409e055b3d4065df"
+  "dataHash": "4de383304f7c78ffde2d1f7b3f42f3c0234c61727a1256ded14b88cb88932893"
 }
