@@ -1,23 +1,21 @@
 {
-  "windowStart": "2026-11-20",
-  "windowEnd": "2026-12-19",
+  "windowStart": "2026-11-22",
+  "windowEnd": "2026-12-21",
   "days": 30,
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-19T22:51:28.328Z",
+  "generatedAt": "2026-12-21T22:51:20.291Z",
   "missing": {
     "days": 0,
     "dates": []
   },
   "totals": {
-    "commits": 520,
+    "commits": 559,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
-  "automatedCommits": 556,
+  "automatedCommits": 580,
   "sources": {
-    "2026-11-20": "daily",
-    "2026-11-21": "daily",
     "2026-11-22": "daily",
     "2026-11-23": "daily",
     "2026-11-24": "daily",
@@ -45,15 +43,17 @@
     "2026-12-16": "daily",
     "2026-12-17": "daily",
     "2026-12-18": "daily",
-    "2026-12-19": "daily"
+    "2026-12-19": "daily",
+    "2026-12-20": "daily",
+    "2026-12-21": "daily"
   },
   "backfilled": [],
   "backfillLimits": {},
-  "dataHash": "4ed72ac3f22d875645b6b82039c1c642d024a0d857f994d45b955a7d7240909e",
+  "dataHash": "4659e69e4e689220db90952d72bafad63c5a52dc26fdb9dfb820bc6f3c5f3e97",
   "repos": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "commits": 324,
+      "commits": 369,
       "automated": 0,
       "prs": 0,
       "issues": 0,
@@ -71,7 +71,7 @@
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "commits": 41,
+      "commits": 35,
       "automated": 0,
       "prs": 0,
       "issues": 0,
@@ -81,7 +81,7 @@
     {
       "repo": "sogeisetsu/sogeisetsu",
       "commits": 19,
-      "automated": 556,
+      "automated": 580,
       "prs": 0,
       "issues": 0,
       "reviews": 0,
@@ -90,52 +90,51 @@
   ],
   "ai": {
     "en": {
-      "headline": "520 own commits across four repos, 24 releases and a DSH 0.3 compatibility pass",
-      "teaser": "Work centered on two DSH plugin collections: subagent-preset-select shipped preset pools and a preset_pool tool, while dsh-openchamber-plugins grew to ten bundles and fixed DSH 0.3 breakage.",
-      "overview": "The window's work was concentrated in two DeepSeek Harness plugin repositories, with a smaller documentation and tooling pass in a sandbox knowledge repo and in the profile repository itself. Across the 30 days the account recorded 520 own commits plus 556 automated commits, with no pull requests, no issue actions and no reviews.\n\n### subagent-preset-select\n\nMost of the effort went into the Lead preset bundle. The preset pool moved from a hardcoded list to a profile file, `lead-presets.json`, which can carry per-preset notes that are injected into the Lead persona as routing hints. A host-only pool unit now seeds that file on first mount and only overwrites it on upgrade while the recorded hash still matches, so user edits are never clobbered. A `preset_pool` tool was added so the agent can list and rewrite the pool itself, with validation and a confirmation step before writing.\n\nThe UI side was reworked twice: the subagent catalog popup first grouped children by preset, then moved to a session-panel activity section after DSH removed the footer slot it had used. A later release added the preset to the hover card on subagent rows. Compatibility work included dropping the DSH version ceiling, adding a read-only probe so the Lead preset survives the Office-to-document tool rename, and tightening the validation scripts that gate publishing.\n\n### dsh-openchamber-plugins\n\nThe collection grew from six to ten independent bundles. New entries covered collapsing long user messages, Markdown table copy to clipboard, and composer draft refinement, while the selection reader was renamed to selection tools and gained a staged quote-comment flow. Two bundles that lived outside the repository, git operations and Mermaid theming, were adopted and renamed. A compatibility release fixed the model picker's pane declaration and long-message folding against DSH 0.3.0-rc.1, and the summary command was moved onto the slash-menu command block.\n\n### opencode-agent-sandbox and sogeisetsu\n\nThe sandbox repository received documentation-only commits: notes on GitHub connectivity and proxy paths, the DSH plugin system restructured into a quick-reference and troubleshooting layout, and a Windows sandbox subdirectory write fix. The profile repository carried fixes to the summary generator, including making the per-repository section code-driven and requiring every input repository to appear in it, plus a fallback for child-process output capture when named pipes are unavailable.",
+      "headline": "DSH plugin work: 559 commits across four repos and 24 releases",
+      "teaser": "Most of the window went into two DSH plugin bundles, with 24 releases shipped between them, plus sandbox notes and a summary-pipeline repo.",
+      "overview": "The window was dominated by two DeepSeek Harness plugin bundles. `sogeisetsu/subagent-preset-select` moved from v1.2.0 to v1.11.0, and `sogeisetsu/dsh-openchamber-plugins` went from v0.5.0 to v0.7.2, together accounting for 24 releases. The remaining work was documentation and knowledge notes in `sogeisetsu/opencode-agent-sandbox` and fixes to the summary pipeline in `sogeisetsu/sogeisetsu`.\n\n### subagent-preset-select\n\nThe bundle was renamed to `dsh-subagent-preset-select` and flattened to the repository root, with preset rows split into subpath plugins. The Lead preset gained an `agent_preset` parameter so each spawned subagent can be given its own preset, alongside writable Worker and read-only Reader presets. Later releases added a profile-level `lead-presets.json` pool with per-preset notes, a `preset_pool` tool for listing and replacing the pool, and seeding of the pool file on first mount. Compatibility work covered the DSH 0.3.0 engine range, the Office-to-document tool rename, and a session-panel section that groups subagents by preset.\n\n### dsh-openchamber-plugins\n\nThe collection grew from six bundles to ten. New bundles included `dsh-collapse-long-user-messages`, `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine`, while `dsh-git-operations` and `dsh-mermaid` were adopted into the repository. `dsh-selection-reader` was renamed to `dsh-selection-tools` and gained a quote-comment flow. A DSH 0.3.0 compatibility pass fixed the model picker pane and long-message folding, and the repository added a plugin-name-audit skill, a Chinese skills README and a zero-dependency frontmatter check.\n\n### Other repositories\n\n`opencode-agent-sandbox` received knowledge notes on DSH compression boundaries, Windows sandbox directory fixes, profile and preset injection, and plugin composition. `sogeisetsu` received fixes to the summary pipeline, including code-driven per-repository rows, validation that every input repository is covered, and a file-redirection fallback for child-process output capture. The window also included discussion activity in `deepseek-ai/deepseek-harness`, where two ideas and one bug report were started and several existing threads were commented on.\n\nAcross the window there were 559 commits, 0 pull requests, 0 issue actions and 0 reviews, plus 580 automated commits. No days in the window are missing data.",
       "highlights": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "kind": "release",
-          "text": "v1.9.0 fixed the Lead preset failing to load after DSH renamed the Office tool package, using a read-only probe to disable whichever row is absent.",
+          "text": "v1.2.0 introduced the Lead preset with per-subagent preset selection and added Worker and Reader presets.",
           "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "kind": "release",
-          "text": "v1.8.0 added the preset_pool tool so the agent can list and rewrite the subagent preset pool, with confirmation before writing.",
+          "text": "v1.5.0 made the assignable preset pool configurable through lead-presets.json in the profile directory.",
           "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "kind": "release",
-          "text": "v1.7.0 seeds lead-presets.json on first mount and only updates it on upgrade while the recorded hash still matches.",
+          "text": "v1.8.0 added the preset_pool tool so the Lead agent can list and replace the subagent pool.",
+          "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "kind": "release",
+          "text": "v1.9.0 fixed Lead preset loading on newer DSH by declaring both document and office tool rows with a read-only probe.",
           "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "kind": "release",
-          "text": "v0.7.2 added two bundles: Markdown table copy to clipboard and composer draft refine.",
+          "text": "v0.7.0 shipped ten bundles, including the renamed dsh-selection-tools with a quote-comment flow and the adopted dsh-git-operations and dsh-mermaid bundles.",
           "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "kind": "release",
-          "text": "v0.7.1 fixed the model picker pane declaration and long-message folding for DSH 0.3.0-rc.1.",
+          "text": "v0.7.1 addressed DSH 0.3.0 compatibility in the model picker pane and long-message folding.",
           "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "kind": "release",
-          "text": "v0.7.0 adopted the git operations and Mermaid bundles and renamed the selection reader to selection tools.",
+          "text": "v0.7.2 added dsh-markdown-table-to-clipboard and dsh-composer-draft-refine.",
           "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0"
-        },
-        {
-          "repo": "deepseek-ai/deepseek-harness",
-          "number": 15412,
-          "kind": "discussion",
-          "text": "Started a discussion asking that each assignable preset's description be shown to the model in the agent_preset schema.",
-          "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15412"
         },
         {
           "repo": "deepseek-ai/deepseek-harness",
@@ -148,94 +147,93 @@
       "byRepo": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
-          "text": "The plugin collection grew to ten independent bundles. New bundles cover collapsing long user messages, copying Markdown tables to the clipboard, and refining composer drafts; the selection reader was renamed to selection tools and gained a staged quote-comment flow, and the git operations and Mermaid bundles were adopted from outside the repository. A compatibility pass fixed the model picker's pane declaration and long-message folding for DSH 0.3.0-rc.1, the summary command moved onto the slash-menu command block, and the files search bar now stays collapsed after the hidden-files toggle."
+          "text": "The collection expanded from six to ten bundles. New bundles included `dsh-collapse-long-user-messages`, `dsh-markdown-table-to-clipboard` and `dsh-composer-draft-refine`; `dsh-git-operations` and `dsh-mermaid` were adopted into the repository. `dsh-selection-reader` was renamed to `dsh-selection-tools` and gained a quote-comment flow with staged comments and file-path context. A DSH 0.3.0 compatibility pass fixed the model picker pane and long-message folding. The repository also added a plugin-name-audit skill, a Chinese skills README, a zero-dependency frontmatter check and bilingual plugin detail documents."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
-          "text": "The Lead preset bundle gained a profile-level preset pool in `lead-presets.json` with per-preset routing notes, a seeding unit that preserves user edits across upgrades, and a `preset_pool` tool for listing and rewriting the pool. The subagent preset display moved from the removed popup footer to a session-panel section and later to the subagent row hover card. Compatibility work dropped the DSH version ceiling and added a probe so the Lead preset survives the Office-to-document tool rename."
+          "text": "The bundle was renamed to `dsh-subagent-preset-select` and flattened to the repository root, with preset rows split into subpath plugins. The Lead preset gained `agent_preset` for per-subagent preset selection, alongside writable Worker and read-only Reader presets. Later work added a profile-level `lead-presets.json` pool with per-preset notes, a `preset_pool` tool, pool seeding on first mount and a session-panel section grouping subagents by preset. Compatibility fixes covered the DSH 0.3.0 engine range, the Office-to-document tool rename and hover details showing each subagent's preset."
         },
         {
           "repo": "sogeisetsu/opencode-agent-sandbox",
-          "text": "Documentation-only work: notes on GitHub connectivity, SSH and proxy paths, a restructured plugin-system reference split into quick overview, terminology, mental model and troubleshooting, clarification of the three package.json roles, and a recorded fix for Windows sandbox subdirectories that cannot be written."
+          "text": "Work here was documentation and knowledge notes. The notes covered DSH compression boundaries and cache costs, Windows sandbox directory fixes and their upstream status, profile and preset injection paths, plugin composition and minimal plugin structure, and model routing and scoring conventions. Agent instructions were also corrected for GitHub push paths and cleaned of obsolete push conventions."
         },
         {
           "repo": "sogeisetsu/sogeisetsu",
-          "text": "Fixes to the summary generator: the per-repository section is now code-driven with the AI supplying only narrative, every input repository must appear in it, highlight numbering and validation were aligned, and child-process output capture falls back to file redirection when named pipes are unavailable in the sandbox."
+          "text": "The summary pipeline received fixes: per-repository rows and numbers are now determined by code while the AI supplies only narrative, and validation rejects summaries that omit any input repository. Other changes aligned the highlights number prompt with validation, synchronized summary numbers after backfilled days, added a file-redirection fallback for child-process output capture in sandboxes without named pipes, and documented `.ghcache/` and `.acl-recovery/` ignore rules."
         }
       ]
     },
     "zh": {
-      "headline": "四个仓库 520 次本人提交、24 个版本，含 DSH 0.3 兼容修复",
-      "teaser": "工作集中在两个 DSH 插件仓库：subagent-preset-select 上线预设池与 preset_pool 工具，dsh-openchamber-plugins 扩到十个 bundle 并修复 DSH 0.3 兼容问题。",
-      "overview": "本期工作集中在两个 DeepSeek Harness 插件仓库，另有沙箱知识库与个人仓库的文档和工具链改动。30 天内共记录 520 次本人提交，另有 556 次自动提交；没有 pull request、issue 互动或 review。\n\n### subagent-preset-select\n\n主要精力放在 Lead 预设这个 bundle 上。预设池从写死的列表改为 profile 目录下的 `lead-presets.json`，可以为每个预设写一条 note，作为注入 Lead 人设的路由提示。新增的 host-only 池单元在首次挂载时播种该文件，升级时只在记录的哈希仍然匹配的情况下才更新，用户改过的内容不会被覆盖。新增 `preset_pool` 工具，让 Agent 自己列出和改写预设池，写入前会校验并请求确认。\n\n界面部分改了两轮：子智能体目录弹窗先按预设分组，DSH 删除页脚槽位后改为在会话面板注册「子智能体预设」分区，后续版本又把预设显示到子智能体行的悬浮卡里。兼容性方面放开了 DSH 版本上限，加入只读探测以应对 Office 工具包改名，并收紧了发布前的校验脚本。\n\n### dsh-openchamber-plugins\n\n插件集合从六个 bundle 扩到十个。新增的包括折叠长用户消息、Markdown 表格复制到剪贴板、输入框草稿改写；选区阅读器改名为选区工具并加入暂存引用评论流程；原本在仓库外的 git 操作与 Mermaid 两个 bundle 被收编并改名。一次兼容发布修复了模型选择器的 pane 声明与长消息折叠在 DSH 0.3.0-rc.1 上的问题，摘要命令也移到了斜杠菜单的命令块上。\n\n### opencode-agent-sandbox 与 sogeisetsu\n\n沙箱仓库只有文档提交：GitHub 连通性与代理路径的记录、把插件体系文档重构为速览与排查手册结构、澄清三份 package.json 的角色，以及 Windows 沙箱子目录不可写的修复配方。个人仓库则修了总结生成器：按仓库段落改由代码决定、要求覆盖输入里的每个仓库、对齐 highlights 的编号与校验口径，并在命名管道不可用时把子进程输出捕获退回文件重定向。",
+      "headline": "DSH 插件开发：四个仓库 559 次提交与 24 个发布",
+      "teaser": "本窗口主要投入两个 DSH 插件包，两者合计发布 24 个版本，另有沙箱知识笔记与总结流水线修复。",
+      "overview": "本窗口的工作集中在两个 DeepSeek Harness 插件包上。`sogeisetsu/subagent-preset-select` 从 v1.2.0 推进到 v1.11.0，`sogeisetsu/dsh-openchamber-plugins` 从 v0.5.0 推进到 v0.7.2，两者合计发布 24 个版本。其余工作包括 `sogeisetsu/opencode-agent-sandbox` 的文档与知识笔记，以及 `sogeisetsu/sogeisetsu` 的总结流水线修复。\n\n### subagent-preset-select\n\n插件包改名为 `dsh-subagent-preset-select` 并扁平化到仓库根目录，各预设行拆分为 subpath 插件。Lead 预设新增 `agent_preset` 参数，可为每个派生的子智能体指定不同预设，同时提供可写的 Worker 与只读的 Reader 预设。后续版本加入 profile 级的 `lead-presets.json` 预设池与每条预设的 note、用于查看和整份替换预设池的 `preset_pool` 工具，以及首次挂载时自动播种池文件。兼容性工作覆盖 DSH 0.3.0 的引擎范围、Office 工具改名为 document 工具，以及按预设分组的会话面板分区。\n\n### dsh-openchamber-plugins\n\n插件集合从六个 bundle 扩展到十个。新增 bundle 包括 `dsh-collapse-long-user-messages`、`dsh-markdown-table-to-clipboard` 与 `dsh-composer-draft-refine`，同时把 `dsh-git-operations` 与 `dsh-mermaid` 纳入仓库。`dsh-selection-reader` 改名为 `dsh-selection-tools` 并加入引用评论流程。一次 DSH 0.3.0 兼容性修复处理了模型选择器面板与长消息折叠。仓库还新增了插件命名审计技能、中文技能 README 与零依赖的 frontmatter 检查。\n\n### 其他仓库\n\n`opencode-agent-sandbox` 补充了关于 DSH 压缩边界、Windows 沙箱目录修复、Profile 与 Preset 注入链路以及插件构成的知识笔记。`sogeisetsu` 修复了总结流水线，包括由代码决定按仓库的行与数字、校验输入中的每个仓库都被覆盖，以及子进程输出捕获在禁止命名管道的沙箱下退回文件重定向。窗口内还有 `deepseek-ai/deepseek-harness` 的讨论活动，发起了两条想法和一条缺陷报告，并对若干已有讨论进行了评论。\n\n整个窗口共有 559 次提交、0 个拉取请求、0 次 issue 互动（新开、关闭或评论）和 0 次评审，另有 580 次自动提交。窗口内没有缺失数据的日期。",
       "highlights": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "kind": "release",
-          "text": "v1.9.0 修复 DSH 重命名 Office 工具包后 Lead 预设加载失败的问题，用只读探测禁用本机缺失的那一行。",
+          "text": "v1.2.0 引入 Lead 预设，可为每个子智能体指定预设，并新增 Worker 与 Reader 预设。",
           "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "kind": "release",
-          "text": "v1.8.0 新增 preset_pool 工具，Agent 可以列出并改写子智能体预设池，写入前请求确认。",
+          "text": "v1.5.0 让可指派预设池可通过 profile 目录下的 lead-presets.json 配置。",
           "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "kind": "release",
-          "text": "v1.7.0 首次挂载时播种 lead-presets.json，升级时只在记录的哈希仍匹配时才更新。",
+          "text": "v1.8.0 新增 preset_pool 工具，Lead 智能体可查看并整份替换子智能体预设池。",
+          "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "kind": "release",
+          "text": "v1.9.0 通过同时声明 document 与 office 工具行并加只读探测，修复新版 DSH 上 Lead 预设加载失败。",
           "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.3.0"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "kind": "release",
-          "text": "v0.7.2 新增两个 bundle：Markdown 表格复制到剪贴板与输入框草稿改写。",
+          "text": "v0.7.0 发布十个 bundle，包括改名并加入引用评论流程的 dsh-selection-tools，以及纳入仓库的 dsh-git-operations 与 dsh-mermaid。",
           "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "kind": "release",
-          "text": "v0.7.1 修复模型选择器的 pane 声明与长消息折叠在 DSH 0.3.0-rc.1 上的问题。",
+          "text": "v0.7.1 修复 DSH 0.3.0 下模型选择器面板与长消息折叠的兼容问题。",
           "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0"
         },
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "kind": "release",
-          "text": "v0.7.0 收编 git 操作与 Mermaid 两个 bundle，并把选区阅读器改名为选区工具。",
+          "text": "v0.7.2 新增 dsh-markdown-table-to-clipboard 与 dsh-composer-draft-refine 两个 bundle。",
           "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.5.0"
-        },
-        {
-          "repo": "deepseek-ai/deepseek-harness",
-          "number": 15412,
-          "kind": "discussion",
-          "text": "发起讨论，建议在 agent_preset schema 里把每个可指派预设的描述展示给模型。",
-          "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15412"
         },
         {
           "repo": "deepseek-ai/deepseek-harness",
           "number": 15461,
           "kind": "discussion",
-          "text": "发起讨论，反映 Windows 上隐藏标题栏的遮罩在会话头部上方留下可见色块。",
+          "text": "发起讨论：Windows 上隐藏标题栏覆盖层会在会话标题上方留下可见色块。",
           "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15461"
         }
       ],
       "byRepo": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
-          "text": "插件集合扩到十个独立 bundle。新增折叠长用户消息、Markdown 表格复制到剪贴板、输入框草稿改写三个 bundle；选区阅读器改名为选区工具并加入暂存引用评论流程；git 操作与 Mermaid 两个原本在仓库外的 bundle 被收编并改名。一次兼容发布修复了模型选择器的 pane 声明与长消息折叠在 DSH 0.3.0-rc.1 上的问题，摘要命令移到斜杠菜单的命令块上，文件搜索栏在切换隐藏文件后保持收起。"
+          "text": "插件集合从六个 bundle 扩展到十个。新增 bundle 包括 `dsh-collapse-long-user-messages`、`dsh-markdown-table-to-clipboard` 与 `dsh-composer-draft-refine`，并把 `dsh-git-operations` 与 `dsh-mermaid` 纳入仓库。`dsh-selection-reader` 改名为 `dsh-selection-tools`，加入带暂存评论与文件路径上下文的引用评论流程。一次 DSH 0.3.0 兼容性修复处理了模型选择器面板与长消息折叠。仓库还新增了插件命名审计技能、中文技能 README、零依赖的 frontmatter 检查以及双语插件详情文档。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
-          "text": "Lead 预设 bundle 新增 profile 级的预设池 `lead-presets.json`，支持为每个预设写路由 note；播种单元在升级时保留用户改动；新增 `preset_pool` 工具用于列出和改写预设池。子智能体预设的展示从被删除的弹窗页脚迁到会话面板分区，后来又加到子智能体行的悬浮卡。兼容性方面放开 DSH 版本上限，并加入探测以应对 Office 工具包改名。"
+          "text": "插件包改名为 `dsh-subagent-preset-select` 并扁平化到仓库根目录，各预设行拆分为 subpath 插件。Lead 预设新增 `agent_preset` 以按子智能体指定预设，同时提供可写的 Worker 与只读的 Reader 预设。后续工作加入 profile 级的 `lead-presets.json` 预设池与每条预设的 note、`preset_pool` 工具、首次挂载时播种池文件，以及按预设分组的会话面板分区。兼容性修复覆盖 DSH 0.3.0 引擎范围、Office 工具改名为 document 工具，以及悬浮卡显示每个子智能体的预设。"
         },
         {
           "repo": "sogeisetsu/opencode-agent-sandbox",
-          "text": "只有文档改动：记录 GitHub 连通性、SSH 与代理路径；把插件体系文档重构为速览、术语、心智模型与排查手册结构；澄清三份 package.json 的角色；补上 Windows 沙箱子目录不可写的修复配方。"
+          "text": "本仓库的工作是文档与知识笔记。笔记涵盖 DSH 压缩的遮蔽边界与缓存代价、Windows 沙箱目录修复及上游状态、Profile 与 Preset 注入链路、插件构成与最小插件结构，以及模型路由与跑分口径。Agent 指令也修正了 GitHub 推送路径，并删除了过时的推送约定。"
         },
         {
           "repo": "sogeisetsu/sogeisetsu",
-          "text": "修复总结生成器：按仓库段落改由代码决定、AI 只提供叙述；要求覆盖输入里的每个仓库；对齐 highlights 的编号与校验口径；在命名管道不可用的沙箱下，子进程输出捕获退回文件重定向。"
+          "text": "总结流水线得到修复：按仓库的行与数字改由代码决定，AI 只提供叙述；校验会拒收漏写任一输入仓库的总结。其他改动包括对齐 highlights 的 number 提示词与校验口径、在补录日期后同步总结数字、在禁止命名管道的沙箱下为子进程输出捕获增加文件重定向回退，以及记录 `.ghcache/` 与 `.acl-recovery/` 的忽略规则。"
         }
       ]
     }
