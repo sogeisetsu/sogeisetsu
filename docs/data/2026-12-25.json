@@ -3,10 +3,10 @@
   "windowStart": "2026-12-25T00:00:00+08:00",
   "windowEnd": "2026-12-26T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-24T17:18:45.873Z",
+  "generatedAt": "2026-12-24T18:51:10.254Z",
   "empty": false,
   "totals": {
-    "commits": 2,
+    "commits": 18,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,79 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 2,
+      "count": 16,
       "own": true,
       "messages": [
+        {
+          "sha": "0cadcd8f900a7a49ae6e2ac393a315a96f80f2dd",
+          "message": "fix(composer-draft-refine): make the status popup visibly translucent (0.2.4)",
+          "ts": "2026-12-24T17:45:58Z"
+        },
+        {
+          "sha": "c2aefc607262a0418a28d24ac40cceb630e2c948",
+          "message": "fix(composer-draft-refine): make the status popup frosted and shorter (0.2.3)",
+          "ts": "2026-12-24T17:41:15Z"
+        },
+        {
+          "sha": "c571f1728a35643b3726a27e9f487d32fb025e98",
+          "message": "fix(composer-draft-refine): anchor the status popup above the button (0.2.2)",
+          "ts": "2026-12-24T17:36:00Z"
+        },
+        {
+          "sha": "9c0997620c7c55ad72de1a135067b7ffeff165f0",
+          "message": "fix(composer-draft-refine): show status hints in a separate toast (0.2.1)",
+          "ts": "2026-12-24T17:30:37Z"
+        },
+        {
+          "sha": "7637877be16bec7c201d18f0132d3449559c77a7",
+          "message": "chore(composer-draft-refine): release 0.2.0",
+          "ts": "2026-12-24T17:08:29Z"
+        },
+        {
+          "sha": "4649432502e5319434841768140d71ca31eee63b",
+          "message": "feat(composer-draft-refine): report context metadata and read failures",
+          "ts": "2026-12-24T17:06:23Z"
+        },
+        {
+          "sha": "23d457bf64bdac6ccf5380ac16f1002f78a3ed90",
+          "message": "chore(git-operations): release 2.7.0",
+          "ts": "2026-12-24T17:06:18Z"
+        },
+        {
+          "sha": "f4ae0d7715784ce1c9f8d3ada7c1197ca9f97aad",
+          "message": "feat(composer-draft-refine): add redacted tool output summaries",
+          "ts": "2026-12-24T17:04:51Z"
+        },
+        {
+          "sha": "72e1ec7581a6121459c1b5d71afc88936cc61773",
+          "message": "feat(composer-draft-refine): fold recent turns with clue-aware excerpts",
+          "ts": "2026-12-24T17:03:11Z"
+        },
+        {
+          "sha": "b96c96da55c1637f2c38b6e0a229e7d30841b413",
+          "message": "fix(git-operations): handle tail push timeout and launch failure",
+          "ts": "2026-12-24T17:03:07Z"
+        },
+        {
+          "sha": "3ccef386cb689921cb95b398014b174482f9cd9d",
+          "message": "fix(git-operations): report network timeouts and judge retries by final state",
+          "ts": "2026-12-24T17:01:56Z"
+        },
+        {
+          "sha": "62605c5d83ee19252bf926e13f9ab68f53475037",
+          "message": "fix(composer-draft-refine): read route from main events and select effort safely",
+          "ts": "2026-12-24T17:01:24Z"
+        },
+        {
+          "sha": "d0b4fa5ce0735da5db30284ce9a71debe90d6fd9",
+          "message": "feat(composer-draft-refine): keep rewrites anchored to the draft and context",
+          "ts": "2026-12-24T17:00:24Z"
+        },
+        {
+          "sha": "4bc8e1e4d0bfd5b12ea35b75ca58a5660754611b",
+          "message": "fix(init): report in the user's language",
+          "ts": "2026-12-24T16:51:33Z"
+        },
         {
           "sha": "0a0dd9558d04defb62f86ef5c69be2fbb261e0ba",
           "message": "docs(agents): restore docs section and note Node floor",
@@ -32,17 +102,36 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "83361cbb57b3e35ba80599f807924876786bff5c",
+          "message": "docs(knowledge): 收录济南教区主教任命与神父任职查证",
+          "ts": "2026-12-24T17:50:18Z"
+        },
+        {
+          "sha": "0ce37b4745b197db374814c0a46c96d4c3f49dc1",
+          "message": "docs(evals): 收录混元4.1 Flash与SUBQ SAVANT 1.5鹈鹕骑车对比",
+          "ts": "2026-12-24T17:38:41Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 2,
+      "automated": 4,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 2,
+  "automatedCommits": 4,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -181,18 +270,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "2 own commits in dsh-openchamber-plugins, plus 2 automated commits",
-      "summary": "On 2026-12-25 the user made **2 own commits**, both in `sogeisetsu/dsh-openchamber-plugins`: one restored the docs section in the agents documentation and noted the Node floor, and one added focused status badges to the README. In `sogeisetsu/sogeisetsu`, **2 automated commits** were made by `github-actions[bot]`. No pull requests, reviews, issues, releases, or discussions were recorded.",
+      "headline": "18 own commits plus 4 automated across three repositories",
+      "summary": "On 2026-12-25, `sogeisetsu` made **18 own commits plus 4 automated commits** by `github-actions[bot]`, with no pull requests, issues, reviews, or discussions. Most work landed in `sogeisetsu/dsh-openchamber-plugins` with 16 own commits: the `composer-draft-refine` plugin gained context metadata and read-failure reporting, redacted tool output summaries, and clue-aware folding of recent turns, while its status popup went through four fixes to show hints in a separate toast, anchor above the button, and become frosted, shorter, and visibly translucent, alongside releases 0.2.0 through 0.2.4. The same repo's `git-operations` plugin was released as 2.7.0 and received a fix for tail push timeouts and launch failures. In `sogeisetsu/opencode-agent-sandbox`, 2 own commits added knowledge notes on a Jinan diocese bishop appointment and priest posting verification, and an evals entry comparing Hunyuan 4.1 Flash with SUBQ SAVANT 1.5. The 4 automated commits by `github-actions[bot]` were in `sogeisetsu/sogeisetsu`. No releases were published in the window.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 有 2 次本人提交，另有 2 次自动提交",
-      "summary": "2026-12-25，用户共完成 **2 次本人提交**，均位于 `sogeisetsu/dsh-openchamber-plugins`：一次恢复了 agents 文档中的 docs 章节并注明 Node 版本下限，另一次在 README 中添加了聚焦的状态徽章。在 `sogeisetsu/sogeisetsu` 中，`github-actions[bot]` 完成了 **2 次自动提交**。当天没有 pull request、评审、issue、发布或讨论记录。",
+      "headline": "本人提交 18 次，另有 4 次自动提交，分布于三个仓库",
+      "summary": "2026-12-25，`sogeisetsu` 共有 **18 次本人提交，另有 4 次自动提交**，自动提交由 `github-actions[bot]` 完成；当天没有 pull request、issue、review 或 discussion 活动。主要工作集中在 `sogeisetsu/dsh-openchamber-plugins`，共 16 次本人提交：`composer-draft-refine` 插件新增了上下文元数据与读取失败上报、脱敏的工具输出摘要，以及带线索的近期轮次折叠；其状态弹窗经过四次修复，改为在独立 toast 中显示提示、锚定在按钮上方，并调整为毛玻璃、更短且明显半透明，同时发布了 0.2.0 至 0.2.4。同一仓库的 `git-operations` 插件发布了 2.7.0，并修复了 tail push 超时与启动失败问题。`sogeisetsu/opencode-agent-sandbox` 有 2 次本人提交，收录了济南教区主教任命与神父任职查证的 knowledge 笔记，以及混元 4.1 Flash 与 SUBQ SAVANT 1.5 鹈鹕骑车对比的 evals 条目。4 次自动提交由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 完成。该时间窗口内没有发布任何 release。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "721215d839ea0cff02c8e2635a7fc7b1c0c6d567aa027e5e327d2d98cdbb056c"
+  "dataHash": "62aabed7512623cca339481cdd37c3df5b5855e2603f10d4d81aec2b10c11d12"
 }
