@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-25",
+  "windowStart": "2026-12-25T00:00:00+08:00",
+  "windowEnd": "2026-12-26T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-12-24T16:51:10.900Z",
+  "empty": false,
+  "totals": {
+    "commits": 2,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "0a0dd9558d04defb62f86ef5c69be2fbb261e0ba",
+          "message": "docs(agents): restore docs section and note Node floor",
+          "ts": "2026-12-24T16:20:23Z"
+        },
+        {
+          "sha": "0d97e3103a6f71966dc342d1e0a38b5e465455e7",
+          "message": "docs(readme): add focused status badges",
+          "ts": "2026-12-24T16:09:57Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [],
+  "ai": {
+    "en": {
+      "headline": "Two docs commits to dsh-openchamber-plugins",
+      "summary": "On 2026-12-25 the only activity was in `sogeisetsu/dsh-openchamber-plugins`, where **2 own commits** were made, with no automated commits. The first restored the docs section in the agents documentation and noted the Node version floor. The second added focused status badges to the README. No pull requests, reviews, issues, releases, stars, or discussions were recorded.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "dsh-openchamber-plugins 两次文档提交",
+      "summary": "2026-12-25 当天活动仅集中在 `sogeisetsu/dsh-openchamber-plugins`，共 **2 次本人提交**，没有自动提交。第一次提交恢复了 agents 文档中的 docs 章节，并注明 Node 版本下限。第二次提交为 README 添加了聚焦的状态徽章。当天没有 pull request、评审、issue、发布、star 或讨论记录。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
+  "aiFailure": null,
+  "dataHash": "6ee4c690a615dc6ea6b25e553f6acd74c3e1a36712f1bf7a60d6700240020797"
+}
