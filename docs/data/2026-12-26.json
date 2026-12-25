@@ -3,27 +3,46 @@
   "windowStart": "2026-12-26T00:00:00+08:00",
   "windowEnd": "2026-12-27T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-25T20:51:06.890Z",
-  "empty": true,
+  "generatedAt": "2026-12-25T22:51:07.935Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 2,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "2b2722177c9074e2ae3be3b6c0cdefe589f7a05e",
+          "message": "docs(upstream): record the #15234 preset-visibility comment",
+          "ts": "2026-12-25T22:08:02Z"
+        },
+        {
+          "sha": "90018003e2140e1d63a7469e35d62cfb004b5f7c",
+          "message": "docs(upstream): draft preset-visibility evidence for discussion #15234",
+          "ts": "2026-12-25T22:04:32Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 5,
+      "automated": 7,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 5,
+  "automatedCommits": 7,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -159,10 +178,33 @@
       "hits": false
     }
   },
-  "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "discussions": [
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "number": 15234,
+      "title": "Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15234",
+      "category": "Ideas",
+      "comments": 2,
+      "action": "commented",
+      "ts": "2026-12-25T22:07:18.000Z",
+      "own": false
+    }
+  ],
+  "ai": {
+    "en": {
+      "headline": "2 own commits plus 7 automated; commented in discussion #15234",
+      "summary": "On 2026-12-26 the user made **2 own commits** in `sogeisetsu/subagent-preset-select`, both documentation work on upstream preset visibility: one drafted evidence for discussion #15234 and the other recorded a comment on it. In `sogeisetsu/sogeisetsu` there were 0 own commits plus 7 automated commits by `github-actions[bot]`. The user also commented in the existing discussion #15234, titled “Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets”, in `deepseek-ai/deepseek-harness`, which has 2 comments. Totals for the day were 2 commits, 0 pull requests, 0 issues and 0 reviews, with no releases, stars, replies or state changes.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "本人提交 2 次，另有 7 次自动提交；在讨论 #15234 中留言",
+      "summary": "2026-12-26，用户在 `sogeisetsu/subagent-preset-select` 完成 **2 次本人提交**，均为上游预设可见性相关的文档工作：一次为讨论 #15234 起草证据，另一次记录对该讨论的评论。在 `sogeisetsu/sogeisetsu` 有 0 次本人提交，另有 7 次由 `github-actions[bot]` 完成的自动提交。用户还在 `deepseek-ai/deepseek-harness` 的已有讨论 #15234（标题为“Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets”）中留言，该讨论共有 2 条评论。当日总计 2 次提交、0 个拉取请求、0 个 issue、0 次评审，没有发布、星标、回复或状态变更。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "6e06357ea0ad375ee2566469e3583dec1cdc5b3026c11eafb5589c73b0d2ca4d"
+  "dataHash": "29e08950ec4a36f183ff8c34565683ca1e9701ea9e78add9f32179e68ec7a3d2"
 }
