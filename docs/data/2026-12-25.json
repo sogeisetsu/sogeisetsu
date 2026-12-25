@@ -3,10 +3,10 @@
   "windowStart": "2026-12-25T00:00:00+08:00",
   "windowEnd": "2026-12-26T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-25T06:16:21.511Z",
+  "generatedAt": "2026-12-25T06:51:11.030Z",
   "empty": false,
   "totals": {
-    "commits": 18,
+    "commits": 21,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,24 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 16,
+      "count": 19,
       "own": true,
       "messages": [
+        {
+          "sha": "b1eb378d08aa8c76fbd190bfe78b0608f9283705",
+          "message": "docs(git-operations): release 2.8.0 notes and push proxy retry docs",
+          "ts": "2026-12-25T02:32:25Z"
+        },
+        {
+          "sha": "2b499b405a703eda768fa2242ee579cd2b70171e",
+          "message": "feat(git-operations): report push proxy prefixes and auto-retries",
+          "ts": "2026-12-25T02:30:43Z"
+        },
+        {
+          "sha": "c551f0948256a46ff275a73ab2a169219b03394a",
+          "message": "feat(git-operations): retry push once through a usable proxy",
+          "ts": "2026-12-25T02:29:35Z"
+        },
         {
           "sha": "0cadcd8f900a7a49ae6e2ac393a315a96f80f2dd",
           "message": "fix(composer-draft-refine): make the status popup visibly translucent (0.2.4)",
@@ -125,13 +140,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 13,
+      "automated": 14,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 13,
+  "automatedCommits": 14,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -270,18 +285,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "18 own commits across two repos plus 13 automated commits",
-      "summary": "On 2026-12-25 the user made **18 own commits** across two repositories, with no pull requests, issues, reviews, or discussions activity. In `sogeisetsu/dsh-openchamber-plugins`, 16 commits centered on the `composer-draft-refine` plugin: adding redacted tool output summaries, folding recent turns with clue-aware excerpts, reporting context metadata and read failures, and releasing 0.2.0. Four follow-up fixes then adjusted the status popup — showing hints in a separate toast, anchoring it above the button, making it frosted and shorter, and finally visibly translucent — through versions 0.2.1 to 0.2.4. The same repo also saw a `git-operations` release 2.7.0 and a fix for tail push timeout and launch failure. In `sogeisetsu/opencode-agent-sandbox`, 2 commits added knowledge and eval entries, including verification of a Jinan diocese bishop appointment and priest posting, and a Hunyuan 4.1 Flash versus SUBQ SAVANT 1.5 comparison. Separately, `sogeisetsu/sogeisetsu` received 13 automated commits by `github-actions[bot]`, which are counted in addition to the user's own commits.",
+      "headline": "21 own commits plus 14 automated across three repositories",
+      "summary": "On 2026-12-25 the user made **21 own commits** in total, with no pull requests, issues, reviews, or discussions. Most work landed in `sogeisetsu/dsh-openchamber-plugins` with 19 commits: the `git-operations` plugin gained push proxy prefix reporting and automatic retry through a usable proxy, plus release notes for 2.7.0 and 2.8.0. The `composer-draft-refine` plugin moved through versions 0.2.0 to 0.2.4, adding context metadata and read-failure reporting, then iterating on the status popup — a separate toast, anchoring above the button, a shorter frosted look, and a visibly translucent style. Two documentation commits went to `sogeisetsu/opencode-agent-sandbox`, one recording verification of a Jinan diocese bishop appointment and priest posting, the other a comparison of Hunyuan 4.1 Flash and SUBQ SAVANT 1.5 on a pelican-riding-a-bicycle prompt. In `sogeisetsu/sogeisetsu` there were no own commits, but 14 automated commits by `github-actions[bot]`. No releases were published and no truncation caps were hit.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "本人提交 18 次，另有 13 次自动提交",
-      "summary": "2026-12-25，用户在两个仓库中共完成 **18 次本人提交**，当天没有 pull request、issue、review 或 discussion 活动。在 `sogeisetsu/dsh-openchamber-plugins` 的 16 次提交主要围绕 `composer-draft-refine` 插件：新增脱敏后的工具输出摘要、按线索感知摘录折叠近期对话轮次、上报上下文元数据与读取失败，并发布 0.2.0。随后四次修复调整状态弹窗——先在独立 toast 中显示状态提示，再将其锚定在按钮上方，改为磨砂并缩短，最后使其明显半透明——版本从 0.2.1 推进到 0.2.4。同一仓库还发布了 `git-operations` 2.7.0，并修复了 tail push 超时与启动失败问题。在 `sogeisetsu/opencode-agent-sandbox` 的 2 次提交补充了知识库与评测条目，包括济南教区主教任命与神父任职的查证，以及混元 4.1 Flash 与 SUBQ SAVANT 1.5 的鹈鹕骑车对比。此外，`sogeisetsu/sogeisetsu` 收到 `github-actions[bot]` 的 13 次自动提交，这部分与本人提交分开计数。",
+      "headline": "本人提交 21 次，另有 14 次自动提交，涉及三个仓库",
+      "summary": "2026-12-25 当天，用户共完成 **21 次本人提交**，没有 pull request、issue、review 或 discussion 活动。主要工作集中在 `sogeisetsu/dsh-openchamber-plugins`，共 19 次提交：`git-operations` 插件新增推送代理前缀上报与通过可用代理自动重试的能力，并补上 2.7.0 与 2.8.0 的发布说明。`composer-draft-refine` 插件从 0.2.0 迭代到 0.2.4，先加入上下文元数据与读取失败上报，随后反复调整状态弹窗——改为独立 toast、锚定在按钮上方、更短的磨砂样式以及明显半透明的外观。`sogeisetsu/opencode-agent-sandbox` 有两次文档提交，一次收录济南教区主教任命与神父任职的查证，一次收录混元4.1 Flash 与 SUBQ SAVANT 1.5 的鹈鹕骑车对比。`sogeisetsu/sogeisetsu` 没有本人提交，但有 14 次由 `github-actions[bot]` 完成的自动提交。当天没有发布版本，各采集项均未触及截断上限。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "70568b83c83bab33d3da0b509fc235cdb96958aecabd246258ec7ae2938ea526"
+  "dataHash": "13d3982569e00669f32811dfad2546e69b783f277d292173ede1a4e6ffbae052"
 }
