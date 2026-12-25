@@ -3,7 +3,7 @@
   "windowStart": "2026-12-25T00:00:00+08:00",
   "windowEnd": "2026-12-26T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-24T23:01:28.243Z",
+  "generatedAt": "2026-12-25T00:51:09.360Z",
   "empty": false,
   "totals": {
     "commits": 18,
@@ -125,13 +125,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 9,
+      "automated": 10,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 9,
+  "automatedCommits": 10,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -270,18 +270,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "18 own commits across two repos, plus 9 automated",
-      "summary": "On 2026-12-25 the user made **18 own commits** across two repositories, with no pull requests, issues, reviews, or discussions. In `sogeisetsu/dsh-openchamber-plugins`, 16 commits centered on the `composer-draft-refine` plugin: adding redacted tool output summaries, reporting context metadata and read failures, and folding recent turns with clue-aware excerpts. The status popup went through several iterations, moving to a separate toast, anchoring above the button, then becoming frosted and shorter and visibly translucent, with releases up to `0.2.4`. The same repo also shipped `git-operations` `2.7.0` and a fix for tail push timeout and launch failure. In `sogeisetsu/opencode-agent-sandbox`, two documentation commits recorded a verification of a Jinan diocese bishop appointment and priest posting, and a comparison of Hunyuan 4.1 Flash and SUBQ SAVANT 1.5 on a pelican-riding-a-bicycle eval. Separately, `sogeisetsu/sogeisetsu` received 9 automated commits by `github-actions[bot]`.",
+      "headline": "18 own commits: 16 in dsh-openchamber-plugins, 2 in opencode-agent-sandbox",
+      "summary": "On 2026-12-25 the user made **18 own commits** across two repositories, with no pull requests, issues, reviews, or discussions. In `sogeisetsu/dsh-openchamber-plugins`, 16 commits covered the `composer-draft-refine` plugin and the `git-operations` plugin. The `composer-draft-refine` work added redacted tool output summaries, folded recent turns with clue-aware excerpts, and reported context metadata and read failures, then shipped releases 0.2.0 through 0.2.4. Those patch releases moved the status hints into a separate toast, anchored the status popup above the button, made it frosted and shorter, and finally made it visibly translucent. The `git-operations` commits handled a tail push timeout and launch failure and released 2.7.0. In `sogeisetsu/opencode-agent-sandbox`, 2 commits added knowledge-base documentation on verifying a Jinan diocese bishop appointment and priest postings, and an eval comparison of Hunyuan 4.1 Flash and SUBQ SAVANT 1.5 on a pelican-riding-a-bicycle prompt. Separately, `github-actions[bot]` made 10 automated commits in `sogeisetsu/sogeisetsu`; the user had no own commits there.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "本人提交 18 次，另有 9 次自动提交",
-      "summary": "2026-12-25，用户在两个仓库中共有 **18 次本人提交**，当天没有 pull request、issue、review 或讨论活动。`sogeisetsu/dsh-openchamber-plugins` 的 16 次提交集中在 `composer-draft-refine` 插件：新增脱敏的工具输出摘要、上报上下文元数据与读取失败，以及按线索摘录折叠近期对话轮次。状态弹窗经过多轮调整，先改为独立 toast，再锚定到按钮上方，随后改为磨砂、更短且明显半透明，版本推进到 `0.2.4`。该仓库还发布了 `git-operations` `2.7.0`，并修复了 tail push 超时与启动失败问题。`sogeisetsu/opencode-agent-sandbox` 有两次文档提交，分别收录济南教区主教任命与神父任职的查证，以及混元4.1 Flash 与 SUBQ SAVANT 1.5 鹈鹕骑车对比。此外，`sogeisetsu/sogeisetsu` 收到 `github-actions[bot]` 的 9 次自动提交。",
+      "headline": "本人提交 18 次：dsh-openchamber-plugins 16 次，opencode-agent-sandbox 2 次",
+      "summary": "2026-12-25 当天，用户共完成 **18 次本人提交**，分布在两个仓库，没有 pull request、issue、review 或 discussion 活动。在 `sogeisetsu/dsh-openchamber-plugins` 的 16 次提交涉及 `composer-draft-refine` 和 `git-operations` 两个插件。`composer-draft-refine` 方面新增了脱敏的工具输出摘要、按线索摘录折叠近期对话轮次，并上报上下文元数据与读取失败，随后发布了 0.2.0 至 0.2.4 版本。这些补丁版本把状态提示移到独立 toast，将状态弹窗锚定在按钮上方，改为磨砂并缩短高度，最后使其明显半透明。`git-operations` 的提交处理了 tail push 超时与启动失败，并发布了 2.7.0。在 `sogeisetsu/opencode-agent-sandbox` 的 2 次提交补充了知识库文档，内容为济南教区主教任命与神父任职的查证，以及混元 4.1 Flash 与 SUBQ SAVANT 1.5 在鹈鹕骑车题目上的评测对比。此外，`github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交了 10 次，用户本人在该仓库没有提交。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "606ac4985a3da979273adec86d822911029ce521d94c82c5bafc5109f17f2e2b"
+  "dataHash": "dc1c3b58a01e88c6efe1daad939ab297f37d899e2194b314e5a8cfe5ccccd019"
 }
