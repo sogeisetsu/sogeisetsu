@@ -3,10 +3,10 @@
   "windowStart": "2026-12-26T00:00:00+08:00",
   "windowEnd": "2026-12-27T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T06:51:11.769Z",
+  "generatedAt": "2026-12-26T08:51:11.833Z",
   "empty": false,
   "totals": {
-    "commits": 7,
+    "commits": 23,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,39 @@
   "commits": [
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "count": 6,
+      "count": 12,
       "own": true,
       "messages": [
+        {
+          "sha": "bceff13e1f41ebdcdf0a6074a4007e1b8542ddac",
+          "message": "chore(release): 1.14.0",
+          "ts": "2026-12-26T07:32:32Z"
+        },
+        {
+          "sha": "8dfd343ee35778ddda78ea5c38ae856560f6110d",
+          "message": "docs: document preset_visibility and the Lead persona hint",
+          "ts": "2026-12-26T07:29:18Z"
+        },
+        {
+          "sha": "a3f89c0efe410f19cf9309ea043e44ce4bf74f7e",
+          "message": "feat(pool): add preset_visibility tool and Lead persona hint",
+          "ts": "2026-12-26T07:29:18Z"
+        },
+        {
+          "sha": "2eb76de0720861dcb5676c933efd2febc356a641",
+          "message": "chore(release): 1.13.0",
+          "ts": "2026-12-26T07:10:36Z"
+        },
+        {
+          "sha": "a4c453ff73f320c5169f187c120e74aea2a6df59",
+          "message": "docs: document the user-controlled subagent-only list",
+          "ts": "2026-12-26T07:07:22Z"
+        },
+        {
+          "sha": "597c0b5e10415346b5f3730381fefa8369df1af5",
+          "message": "feat(roster-filter): let a user list decide subagent-only presets",
+          "ts": "2026-12-26T07:07:22Z"
+        },
         {
           "sha": "f5274b6d842d205e4ed33e6e8de1c190957df153",
           "message": "chore(release): 1.12.0",
@@ -52,6 +82,76 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 8,
+      "own": true,
+      "messages": [
+        {
+          "sha": "a694e39e715a5c14f4a7f4f37393080ffd222b8e",
+          "message": "docs(composer-draft-refine): clarify description wording",
+          "ts": "2026-12-26T07:36:47Z"
+        },
+        {
+          "sha": "7a8a2e4b85a6d7f72fd3db16c0bc7c4ced43a033",
+          "message": "docs(composer-draft-refine): shorten plugin description",
+          "ts": "2026-12-26T07:34:25Z"
+        },
+        {
+          "sha": "bef4b33899788b0eb55b5d480baba4472e9c784c",
+          "message": "docs(composer-draft-refine): document tool context relevance and 0.5.0",
+          "ts": "2026-12-26T07:21:19Z"
+        },
+        {
+          "sha": "577286fbda6327cfc83a17e53b7d994a14776e2a",
+          "message": "feat(composer-draft-refine): select relevant tool context and include call info",
+          "ts": "2026-12-26T07:21:08Z"
+        },
+        {
+          "sha": "c6556b617930f8804c6a525c8de861959b5aa93b",
+          "message": "docs(composer-draft-refine): document image reading and 0.4.0",
+          "ts": "2026-12-26T07:09:02Z"
+        },
+        {
+          "sha": "82b1197be0efa23d7b008f24552862647076bffd",
+          "message": "feat(composer-draft-refine): read draft and conversation images",
+          "ts": "2026-12-26T07:08:56Z"
+        },
+        {
+          "sha": "61ec3cdbb4e015ef77284162bf772145993e2f55",
+          "message": "docs(composer-draft-refine): document rewrite styles and set 0.3.0",
+          "ts": "2026-12-25T22:27:39Z"
+        },
+        {
+          "sha": "e388d8312b371b538da9e4e25240834eb0ac9fbf",
+          "message": "feat(composer-draft-refine): add polish and expand rewrite styles",
+          "ts": "2026-12-25T22:27:34Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 2,
+      "own": true,
+      "messages": [
+        {
+          "sha": "591bd3636d1352bb8154e189e8b80153cd856daa",
+          "message": "chore(summary): 重渲染按仓库统计窗口标注",
+          "ts": "2026-12-26T07:09:49Z"
+        },
+        {
+          "sha": "e7d8019b4c4a3f0d24e9ffedb4ba05459cf4585e",
+          "message": "fix(summary): 「按仓库」数字标明近 30 天窗口与日期区间",
+          "ts": "2026-12-26T07:09:35Z"
+        }
+      ],
+      "automated": 17,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
+    },
+    {
       "repo": "sogeisetsu/opencode-agent-sandbox",
       "count": 1,
       "own": true,
@@ -64,23 +164,29 @@
       ],
       "automated": 0,
       "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/sogeisetsu",
-      "count": 0,
-      "own": true,
-      "messages": [],
-      "automated": 15,
-      "automatedBots": [
-        "github-actions[bot]"
-      ]
     }
   ],
-  "automatedCommits": 15,
+  "automatedCommits": 17,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
   "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.14.0",
+      "name": "v1.14.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.14.0",
+      "publishedAt": "2026-12-26T07:33:13Z",
+      "notes": "# v1.14.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **Lead 能自己管理仅作 subagent 的名单**：新增工具 `preset_visibility`（`list` / `set`），由原有 Lead 工具行与 `preset_pool` 一起注册，直接读写 profile 目录的 `subagent-only-presets.json`。\n - `list` 返回当前生效的名单；文件缺失时回退到内置五项（`worker`、`reader`、`researcher`、`reviewer`、`verifier`）并说明原因；会标出未声明、非法或重复的 id。\n - `set` 整份替换名单：`[]` 表示所有预设都显示；非法 id 直接拒绝；重复 id 去重并附带提示；合法但当前未声明的 id 允许写入并给出警告（方便删除失效 id 或提前填写自定义预设）。\n - 每次 `set` 前 DSH 都会请求用户批准；结果明确说明需重载 bundle 并新开会话才生效。\n- **Lead 的 persona 附带固定工具提示**：新会话的 Lead 会直接知道用 `preset_pool` 改可指派给子智能体的预设池，用 `preset_visibility` 改哪些预设是 subagent-only（从主选择器/设置页列表隐藏）。工具描述同时写明文件位置、`[]` 含义、审批与重载要求，以及“这是选择界面过滤，不是 Host 级权限”的边界。\n- **插件文案同步**：`pool` 组件的描述改为说明 `preset_pool` 与 `preset_visibility` 两个工具；README 增加“让 Agent 帮你改可见性名单”的中英文说明。预设池、默认可见性名单、已有文件与其它预设均不变。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.14.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、版本 1.14.0\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── assets/ # README 图片（插件详情页在 README 旁解析并显示）\n│ └── subagent-row-preset-hover.png # 子智能体行悬浮卡显示预设的界面截图\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset + preset_pool + preset_visibility\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + office/document 兼容行 + allowedAgentPresets + persona（含工具提示）+ 工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # researcher 单元：只读调研，可搜索与抓取网页\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # reviewer 单元：只读审查队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # verifier 单元：只读文件 + shell 的验证队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # 预设可见性过滤单元：读用户名单并包装 agentPresets/list\n│ ├── index.js # 读取 profile 的 subagent-only-presets.json；缺失时播种五项默认、损坏回退；保留当前默认预设\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl；hidden 为默认/回退名单\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # 客户端单元：会话面板预设分区与子智能体行悬浮卡预设\n│ ├── index.js # 包根行的宿主半边\n│ ├── client.js # 浏览器产物：注册预设分区与 subagents 键的 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种、升级合并 + Agent 编辑工具\n ├── index.js # 首次挂载播种；未编辑时整份更新；用户改过时只追加新默认预设\n ├── tool.js # `preset_pool`（预设池）与 `preset_visibility`（subagent-only 名单）工具\n ├── format.js # 共享的 id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 更新后请**新开一个 Lead 会话**：persona 提示与工具列表在会话启动时绑定，已打开的会话不会获得 `preset_visibility` 或新的提示。\n- `preset_visibility` 只读写 `<profile>/subagent-only-presets.json`（1.13.0 已创建，无需迁移）；它不会改动 `lead-presets.json`，也不会影响现有默认可见性。\n- 通过 Agent 修改可见性名单后，仍需要在 **插件** 页重载 bundle（或重启 DSH）并新开会话才生效；每次写入前 DSH 会请求你批准。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@1.14.0`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@1.14.0`\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.14.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v1.14.0`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`（用户状态不归插件清理）。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Lead can manage the subagent-only list itself**: a new `preset_visibility` tool (`list` / `set`) is registered alongside `preset_pool` by the existing Lead tool row and directly reads/writes `subagent-only-presets.json` in the profile directory.\n - `list` returns the effective list; when the file is missing it falls back to the built-in five (`worker`, `reader`, `researcher`, `reviewer`, `verifier`) with an explanation; issues flag undeclared, invalid, or duplicate ids.\n - `set` replaces the whole list: `[]` shows every preset; invalid ids are rejected; duplicate ids are dropped with an issue; valid-but-undeclared ids are accepted with a warning (so stale ids can be removed or custom presets pre-listed).\n - DSH asks you to approve every `set`; the result states that the bundle must be reloaded and a new conversation started before the change applies.\n- **Lead's persona carries a fixed tool hint**: a new Lead session knows to use `preset_pool` for the assignable child-preset pool and `preset_visibility` for which presets are subagent-only (hidden from the main picker and Settings roster). Tool descriptions repeat the file name, the `[]` rule, the approval/reload requirement, and that this is a selection-surface filter, not a host-level permission.\n- **Copy updated**: the `pool` component description now covers both `preset_pool` and `preset_visibility`; the bilingual READMEs add an \"Ask the agent to change preset visibility\" section. The default pool, default visibility list, existing files, and other presets are unchanged.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.14.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, version 1.14.0\n├── README.md / README.zh.md # bilingual docs; also the plugin detail page\n├── assets/ # README images (the detail page resolves them beside the README)\n│ └── subagent-row-preset-hover.png # subagent row hover card showing its preset\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)…"
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.13.0",
+      "name": "v1.13.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.13.0",
+      "publishedAt": "2026-12-26T07:11:21Z",
+      "notes": "# v1.13.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **预设可见性完全由用户名单决定**：profile 目录下的 `subagent-only-presets.json` 是一个 JSON 数组，写进去的预设 id 只能作为 subagent 使用——从新建会话的预设选择器与 **设置 → Agent 预设** 列表隐藏（Lead 仍可指派）；没写进去的预设（包括你自己的自定义预设）都可以作为主智能体使用。写成 `[]` 则所有预设都显示。\n- **默认名单与自动生成**：文件缺失时首次挂载会自动创建它，内容为五个队友 id（`worker`、`reader`、`researcher`、`reviewer`、`verifier`）；有效数组会完整替换这份默认名单。JSON 无效或不是数组时回退到内置五项，且不会改写你的文件；当前恰好是默认值的预设即使在名单里也保留显示。\n- **生效与边界**：名单在 bundle 挂载时读取，修改后在 **插件** 页把 bundle 关一次再打开（或重启 DSH）即可，新开的会话才会使用新的可见性。这是选择界面的过滤，不是 Host 权限：程序化调用仍可能把被隐藏的预设选作根会话预设。\n- README、插件卡片简介与中英 locale 文案同步说明“默认仅作 subagent，由用户名单决定”；其余预设、工具组合与默认池不变。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.13.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、版本 1.13.0\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── assets/ # README 图片（插件详情页在 README 旁解析并显示）\n│ └── subagent-row-preset-hover.png # 子智能体行悬浮卡显示预设的界面截图\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：standard 工具列表 + office/document 兼容行 + allowedAgentPresets + persona + 池工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # researcher 单元：只读调研，可搜索与抓取网页\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # reviewer 单元：只读审查队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # verifier 单元：只读文件 + shell 的验证队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # 预设可见性过滤单元：读用户名单并包装 agentPresets/list\n│ ├── index.js # 读取 profile 的 subagent-only-presets.json；缺失时播种五项默认、损坏回退；保留当前默认预设\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl；hidden 为默认/回退名单\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # 客户端单元：会话面板预设分区与子智能体行悬浮卡预设\n│ ├── index.js # 包根行的宿主半边\n│ ├── client.js # 浏览器产物：注册预设分区与 subagents 键的 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种、升级合并 + Agent 编辑工具\n ├── index.js # 首次挂载播种；未编辑时整份更新；用户改过时只追加新默认预设\n ├── tool.js # `preset_pool` 工具（list / set）\n ├── format.js # 共享的 id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 默认隐藏行为与 1.12.0 一致；升级后首次挂载会在 profile 目录创建 `subagent-only-presets.json`，初始内容为五个队友 id。\n- 想让某个内置角色也可以作为主智能体：从该数组中删掉它的 id；想让自定义预设只当 subagent：把它的 id 写进数组；想让全部预设都可见：写成 `[]`。\n- 改完名单后在 **插件** 页把本 bundle 关一次再打开（或重启 DSH），然后新开会话；名单在挂载时读取，已打开的会话保持原预设。\n- 不要手动改 `lead-presets.json`（可指派池）来隐藏预设：它只决定 Lead 能指派谁；可见性由 `subagent-only-presets.json` 决定。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@1.13.0`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@1.13.0`\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.13.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v1.13.0`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`（用户状态不归插件清理）。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Users decide which presets are subagent-only**: the profile directory's `subagent-only-presets.json` is a JSON array. Any preset id listed there is hidden from the new-session preset picker and the **Settings → Agent preset** list and can only be assigned by Lead; presets left out (including your own custom presets) remain usable as a main agent. Write `[]` to show every preset.\n- **Defaults and automatic creation**: when the file is missing, it is created on the first mount with the five teammate ids (`worker`, `reader`, `researcher`, `reviewer`, `verifier`); a valid array replaces that default list completely. Malformed JSON or a non-array falls back to the built-in five without modifying your file; the preset currently set as default stays visible even if listed.\n- **When it applies, and the boundary**: the list is read when the bundle mounts — toggle it off/on in **Plugins** (or restart DSH) after editing, then start a new session. This is a selection-surface filter, not a host permission: a programmatic caller can still select a hidden preset as a root session preset.\n- The READMEs, plugin card description, and bilingual locale text now describe the list-driven default; other presets, tool sets, and the default pool are unchanged.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.13.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, version 1.13.0\n├── README.md / README.zh.md # bilingual docs; also the plugin detail page\n├── assets/ # README images (the detail page resolves them beside the README)\n│ └── subagent-row-preset-hover.png # subagent row hover card showing its preset\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: agent_preset + preset_pool\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: standard tool list + office/document compatibility rows + allowedAgentPresets + persona + pool tool row\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # the worker unit: writable teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json…"
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "tag": "v1.12.0",
@@ -236,24 +342,44 @@
   ],
   "ai": {
     "en": {
-      "headline": "7 own commits plus 15 automated; v1.12.0 ships role presets",
-      "summary": "The day's activity centered on `sogeisetsu/subagent-preset-select`, where 6 own commits produced the `v1.12.0` release: new `researcher`, `reviewer` and `verifier` role presets, hiding internal presets from the roster, and appending newly shipped defaults to user-edited pools. Documentation commits recorded the preset-visibility comment and drafted evidence for discussion #15234 in `deepseek-ai/deepseek-harness`, where the user also commented. One commit in `sogeisetsu/opencode-agent-sandbox` added knowledge notes on meat-content standards for hot-pot meatballs. In `sogeisetsu/sogeisetsu`, 15 automated commits came from `github-actions[bot]`. Totals for the day were **7** own commits, 0 pull requests, 0 issues and 0 reviews.",
+      "headline": "23 own commits plus 17 automated, three subagent-preset-select releases",
+      "summary": "The day's work centered on `sogeisetsu/subagent-preset-select`, where 12 own commits shipped three releases: `v1.12.0` added the `researcher`, `reviewer` and `verifier` role presets and hid internal presets from the roster, `v1.13.0` made visibility user-controlled via `subagent-only-presets.json`, and `v1.14.0` added the `preset_visibility` tool plus a Lead persona hint. In `sogeisetsu/dsh-openchamber-plugins`, 8 own commits advanced `composer-draft-refine` through 0.3.0, 0.4.0 and 0.5.0, adding rewrite styles, image reading and relevant tool context selection. `sogeisetsu/sogeisetsu` saw 2 own commits labeling the per-repo summary numbers with a 30-day window, plus **17 automated commits** by `github-actions[bot]`. One docs commit in `sogeisetsu/opencode-agent-sandbox` recorded hot-pot meatball standards. The user also commented in discussion #15234 on `deepseek-ai/deepseek-harness` about per-row preset metadata and a hidden flag for delegation-only presets. Totals for the day were **23 commits**, with no pull requests, issues or reviews.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.14.0",
+          "summary": "Adds the `preset_visibility` tool (`list` / `set`) to the Lead tool row, reading and writing `subagent-only-presets.json` in the profile directory; `list` falls back to the five built-in ids when the file is missing and flags undeclared, invalid or duplicate ids. `set` replaces the whole list, rejects invalid ids, deduplicates repeats, and requires user approval before each write. The Lead persona now carries a fixed hint about `preset_pool` and `preset_visibility`, and the plugin description and README were updated to match."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.13.0",
+          "summary": "Preset visibility is now driven entirely by the user's `subagent-only-presets.json` array: listed ids are hidden from the new-session preset picker and the Settings → Agent presets list, while unlisted presets remain usable as the main agent, and `[]` shows everything. When the file is missing it is seeded with the five teammate ids (`worker`, `reader`, `researcher`, `reviewer`, `verifier`); invalid JSON falls back to those defaults without rewriting the file. The notes stress this is a picker filter, not a Host permission, and that the list is read at bundle mount, so a reload and a new session are needed."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.12.0",
-          "summary": "Adds three internal role presets — `researcher` (read-only, web search and fetch, no shell), `reviewer` (read-only review, no shell or web) and `verifier` (read-only file tools plus shell for running tests and builds) — joining `worker` and `reader` as five teammate presets assignable via `agent_preset`. Internal roles are hidden from the new-session preset selector and the Settings → Agent presets list, while the current default stays visible and delegation, session restore and subagent dispatch are unaffected. The assignable pool now defaults to six entries (`worker`, `reader`, `researcher`, `reviewer`, `verifier`, `cordis`), and user-edited `lead-presets.json` files are no longer overwritten on upgrade: only newly added defaults are appended, with the pre-merge file kept as `lead-presets.json.bak`. Also adds the Internal preset filter (`roster-filter`) component and the three role preset components, with updated README and component descriptions."
+          "summary": "Adds three internal role presets — `researcher` (read-only with web search and fetch), `reviewer` (read-only review) and `verifier` (read-only files plus shell) — alongside `worker` and `reader`, all assignable by the Lead via `agent_preset`. These five internal roles are hidden from the main-agent selector and the Settings → Agent presets list, while the current default preset stays visible. The default assignable pool grows to six entries (`worker`, `reader`, `researcher`, `reviewer`, `verifier`, `cordis`) with Chinese routing notes, and user-edited `lead-presets.json` files now only get new defaults appended, with the pre-merge file kept as `lead-presets.json.bak`. A new `roster-filter` component, Internal preset filter, wraps `agentPresets/list`."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 7 次，另有 15 次自动提交；v1.12.0 发布角色预设",
-      "summary": "当日活动集中在 `sogeisetsu/subagent-preset-select`，6 次本人提交促成了 `v1.12.0` 发布：新增 `researcher`、`reviewer`、`verifier` 三个角色预设，将内部预设从选择器隐藏，并在用户改过的预设池中追加新默认预设。文档提交记录了预设可见性评论，并为 `deepseek-ai/deepseek-harness` 的讨论 #15234 起草了证据，用户也在该讨论中发表了评论。`sogeisetsu/opencode-agent-sandbox` 的一次提交收录了火锅丸子含肉量标准与选购的知识笔记。`sogeisetsu/sogeisetsu` 中有 15 次由 `github-actions[bot]` 完成的自动提交。当日总计 **7** 次本人提交，0 个拉取请求，0 个 issue，0 次评审。",
+      "headline": "本人提交 23 次，另有 17 次自动提交，发布三个版本",
+      "summary": "当天工作集中在 `sogeisetsu/subagent-preset-select`，12 次本人提交发布了三个版本：`v1.12.0` 新增 `researcher`、`reviewer`、`verifier` 三个角色预设并把内部预设从选择器隐藏，`v1.13.0` 改为由 `subagent-only-presets.json` 用户名单决定可见性，`v1.14.0` 新增 `preset_visibility` 工具与 Lead persona 提示。`sogeisetsu/dsh-openchamber-plugins` 有 8 次本人提交，把 `composer-draft-refine` 推进到 0.3.0、0.4.0 和 0.5.0，加入改写风格、图片读取与相关工具上下文选择。`sogeisetsu/sogeisetsu` 有 2 次本人提交，为按仓库统计的数字标注近 30 天窗口与日期区间，另有 **17 次自动提交** 由 `github-actions[bot]` 完成。`sogeisetsu/opencode-agent-sandbox` 有一次文档提交，收录火锅丸子含肉量标准。用户还在 `deepseek-ai/deepseek-harness` 的讨论 #15234 中留言，谈及预设逐行显示元数据与仅委派预设的隐藏标记。当天合计 **23 次提交**，没有 pull request、issue 或 review。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.14.0",
+          "summary": "在 Lead 工具行新增 `preset_visibility` 工具（`list` / `set`），直接读写 profile 目录下的 `subagent-only-presets.json`；`list` 在文件缺失时回退到内置五项并标出未声明、非法或重复的 id。`set` 整份替换名单，拒绝非法 id、对重复 id 去重，且每次写入前都会请求用户批准。Lead 的 persona 新增关于 `preset_pool` 与 `preset_visibility` 的固定提示，插件描述与 README 同步更新。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.13.0",
+          "summary": "预设可见性完全由用户的 `subagent-only-presets.json` 数组决定：写入的 id 会从新建会话预设选择器与设置 → Agent 预设列表隐藏，未写入的预设（含自定义预设）仍可作为主智能体，写成 `[]` 则全部显示。文件缺失时首次挂载会播种五个队友 id（`worker`、`reader`、`researcher`、`reviewer`、`verifier`），JSON 无效时回退到内置五项且不改写文件。说明强调这是选择界面过滤而非 Host 权限，名单在 bundle 挂载时读取，需重载并新开会话才生效。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.12.0",
-          "summary": "新增三个内部角色预设：`researcher`（只读，可搜索与抓取网页，无 shell）、`reviewer`（只读审查，无 shell 与 web）和 `verifier`（只读文件工具加 shell，用于跑测试与构建），与 `worker`、`reader` 一起组成五个可通过 `agent_preset` 指派的队友预设。内部角色从新建会话的预设选择器和设置 → Agent 预设列表中隐藏，当前默认预设保持可见，Lead 指派、会话恢复与子智能体派发不受影响。可指派预设池默认扩展为六项（`worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`）；用户改过的 `lead-presets.json` 在升级时不再被整体覆盖，只追加新增的默认预设，合并前的文件保留为 `lead-presets.json.bak`。此外新增 Internal preset filter（`roster-filter`）组件与三个角色预设组件，并同步更新 README 与组件简介。"
+          "summary": "新增三个内部角色预设：`researcher`（只读，可搜索与抓取网页）、`reviewer`（只读审查）与 `verifier`（只读文件加 shell），与 `worker`、`reader` 一起可由 Lead 通过 `agent_preset` 指派。这五个内部角色从主智能体选择器与设置 → Agent 预设列表隐藏，当前默认预设保持可见。默认可指派池扩展为六项（`worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`）并附带中文路由说明；用户改过的 `lead-presets.json` 升级时只追加新默认预设，合并前文件保留为 `lead-presets.json.bak`。新增 `roster-filter` 组件 Internal preset filter，包装 `agentPresets/list`。"
         }
       ]
     }
@@ -261,5 +387,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "bce3dbb6d6e4e9fb030c0c326dcccf6651845bae292fd2c8588837909525c3a7"
+  "dataHash": "70c554ff178638d7ec50fdb4257003e1845859db86af0008a4ee0025cd598034"
 }
