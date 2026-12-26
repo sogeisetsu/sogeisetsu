@@ -335,6 +335,10 @@ function highlightsBody(ai) {
  *
  * 口径与页面其他数字一致：本人提交与自动提交是**相加**关系，不写「其中」；
  * issue 是动作数（新开 / 关闭 / 评论），不写成「新建 N 个 issue」。
+ *
+ * 这些数字是窗口（近 30 天）内的合计，不是仓库历史累计：段首用代码拼出精确
+ * 日期区间（summary.windowStart ~ summary.windowEnd），每行数字再以「近 30 天」
+ * 开头，避免读者把「本人提交 385 次」误读成该仓库的总提交数。
  */
 function repoNumbers(row) {
   const r = O(row);
@@ -366,6 +370,23 @@ function repoNumbers(row) {
   return { en: en.join(', '), zh: zh.join('，') };
 }
 
+/** 「按仓库」每行数字的口径前缀：明确是近 30 天窗口内的数字，而非历史累计。 */
+const REPO_WINDOW_LEAD = { en: 'Last 30 days: ', zh: '近 30 天：' };
+
+/**
+ * 「按仓库」段首的统计窗口（代码拼装，绝不取自 AI 文本）：
+ * `<p class="repo-window">` 里写精确日期区间；任一日期缺失 → 返回 ''（不渲染）。
+ */
+function repoWindowNote(start, end) {
+  const a = S(start).trim();
+  const b = S(end).trim();
+  if (!a || !b) return '';
+  return `<p class="repo-window">${i18n(
+    `Repository window: ${a} ~ ${b} (last 30 days, UTC+8)`,
+    `仓库统计窗口：${a} ~ ${b}（近 30 天，UTC+8）`
+  )}</p>`;
+}
+
 /** 把 AI 的 byRepo 按仓库名索引（同一仓库每种语言各留第一条非空文本）。 */
 function byRepoTextIndex(list) {
   const map = new Map();
@@ -388,7 +409,7 @@ function byRepoTextIndex(list) {
  * 兼容：summary.repos 缺失（旧 summary.json / --rerender 旧产物）时退回
  * 「只渲染 AI 列表」的老行为，避免旧文件渲染成空段。
  */
-function byRepoBody(ai, repos) {
+function byRepoBody(ai, repos, window = {}) {
   const listEn = A(O(ai.en).byRepo);
   const listZh = A(O(ai.zh).byRepo);
   const codeRows = A(repos).filter((r) => S(O(r).repo).trim());
@@ -407,12 +428,13 @@ function byRepoBody(ai, repos) {
       const text = bilingualBlock(enText.get(repo) ?? '', zhText.get(repo) ?? '', 'zh', 'ai-summary');
       rows.push(
         `<li><div class="repo byrepo-title">${esc(repo)}</div>` +
-          `<div class="byrepo-nums i18n" data-lang="en">${esc(nums.en)}</div>` +
-          `<div class="byrepo-nums i18n" data-lang="zh">${esc(nums.zh)}</div>` +
+          `<div class="byrepo-nums i18n" data-lang="en">${esc(REPO_WINDOW_LEAD.en + nums.en)}</div>` +
+          `<div class="byrepo-nums i18n" data-lang="zh">${esc(REPO_WINDOW_LEAD.zh + nums.zh)}</div>` +
           `${text}</li>`
       );
     }
-    return rows.length ? `<ul class="list">${rows.join('')}</ul>` : '';
+    const note = repoWindowNote(window.start, window.end);
+    return rows.length ? `${note}<ul class="list">${rows.join('')}</ul>` : '';
   }
 
   // summary.repos 缺失（旧产物 / 旧文件 --rerender）：退回只渲染 AI 列表的老行为
@@ -700,7 +722,7 @@ export function renderSummaryPage({ summary, username } = {}) {
   // By repository
   // 条数与行都由代码的 summary.repos 决定（AI 只提供叙述），别让两条板块一个有一个没有
   const codeRepos = A(s.repos).filter((r) => S(O(r).repo).trim());
-  const br = byRepoBody(ai || {}, codeRepos);
+  const br = byRepoBody(ai || {}, codeRepos, { start: s.windowStart, end: s.windowEnd });
   if (br) {
     parts.push(
       section(
@@ -744,6 +766,7 @@ export function renderSummaryPage({ summary, username } = {}) {
  *   .stats-note        —— 数字条下的机器人提交行（基础样式里 stats 自带 16px
  *                         下边距，此行要向上收紧再留出卡片间距）
  *   .foot-note         —— footer 之后的口径说明（基础样式没有对应类）
+ *   .repo-window       —— 「按仓库」段首的统计窗口（基础样式没有对应类）
  *   .ai-h3             —— overview 章节式渲染的 ### 小标题（splitBlocks → h3；
  *                         首页卡片不放 overview，故只在本页补）
  *   .card > .trunc-notice:first-child / .list .ai-summary / .byrepo-title
@@ -758,6 +781,7 @@ const EXTRA_CSS = `
 /* ---- 30-day summary (scripts/summary/render.mjs) ---- */
 .stats-note{margin:-8px 0 16px;font-size:.8rem;color:var(--on-surface-variant)}
 .foot-note{margin:10px 0 0;font-size:.78rem;color:var(--on-surface-variant);max-width:64em}
+.repo-window{margin:10px 0 0;font-size:.78rem;color:var(--on-surface-variant)}
 .ai-h3{margin:14px 0 6px;font-size:.95rem;font-weight:800;color:var(--on-surface)}
 .ai-h3:first-child{margin-top:0}
 /* hero 下方 meta 行：只把窗口区间圈出来强调，UTC+8 与「生成于 …」保持原样。
