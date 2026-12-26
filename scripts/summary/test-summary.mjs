@@ -938,11 +938,35 @@ await check("render: 「按仓库」的行由代码 repos 决定（AI 漏写也�
     ["droppedStillListed", html.includes("sogeisetsu/subagent-preset-select")],
     ["droppedEnNumbers", html.includes("64 own commits") && html.includes("4 releases")],
     ["droppedZhNumbers", html.includes("本人提交 64 次") && html.includes("版本发布 4 个")],
+    // 2026-12 用户要求：仓库的提交次数必须写清是「近 30 天」窗口内、不是历史累计
+    ["windowNoteEn", html.includes("Repository window: 2026-10-30 ~ 2026-11-28 (last 30 days, UTC+8)")],
+    ["windowNoteZh", html.includes("仓库统计窗口：2026-10-30 ~ 2026-11-28（近 30 天，UTC+8）")],
+    ["rowLeadEn", html.includes("Last 30 days: 64 own commits, 4 releases")],
+    ["rowLeadZh", html.includes("近 30 天：本人提交 64 次，版本发布 4 个")],
     ["aiTextAttached", html.includes("Sandbox work.") && html.includes("沙箱工作。")],
     ["pillUsesCodeCount", /<span class="pill">2<\/span>/.test(html)],
     ["noAiOnlyRepo", !html.includes("sogeisetsu/not-in-data")],
     ["noStaleAiRepo", !html.includes("sogeisetsu/pixel-logo-toolkit")],
     ["noStaleAiText", !html.includes("Old logo work.") && !html.includes("旧的 Logo 工作。")],
+  ];
+});
+
+await check("render: 「按仓库」窗口日期缺失时不渲染窗口行，但行仍标明近 30 天", () => {
+  const s = {
+    days: 30,
+    username: "tester",
+    generatedAt: "2026-11-29T03:08:09.446Z",
+    totals: { commits: 3, prs: 0, issues: 0, reviews: 0 },
+    automatedCommits: 0,
+    repos: [{ repo: "owner/no-window", commits: 3, automated: 0, prs: 0, issues: 0, reviews: 0, releases: 0 }],
+    ai: null,
+  };
+  const html = renderSummaryPage({ summary: s });
+  return [
+    ["noWindowRow", !html.includes('class="repo-window"')],
+    ["stillRows", html.includes("owner/no-window")],
+    ["rowLeadZh", html.includes("近 30 天：本人提交 3 次")],
+    ["rowLeadEn", html.includes("Last 30 days: 3 own commits")],
   ];
 });
 
