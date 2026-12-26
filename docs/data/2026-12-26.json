@@ -3,7 +3,7 @@
   "windowStart": "2026-12-26T00:00:00+08:00",
   "windowEnd": "2026-12-27T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T04:51:12.017Z",
+  "generatedAt": "2026-12-26T06:04:32.123Z",
   "empty": false,
   "totals": {
     "commits": 2,
@@ -36,13 +36,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 13,
+      "automated": 14,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 13,
+  "automatedCommits": 14,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -193,18 +193,18 @@
   ],
   "ai": {
     "en": {
-      "headline": "2 own commits plus 13 automated; comment on deepseek-harness discussion",
-      "summary": "On 2026-12-26 the user made **2 own commits** in `sogeisetsu/subagent-preset-select`, both documentation work on upstream preset-visibility evidence for discussion #15234: one drafted the evidence and the other recorded the preset-visibility comment. In `sogeisetsu/sogeisetsu`, **13 automated commits** were made by `github-actions[bot]`. The user also commented in the existing discussion #15234, \"Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets\", in `deepseek-ai/deepseek-harness`, which has 2 comments in total. No pull requests, reviews, issues, releases, or stars were recorded, and no collection section was truncated.",
+      "headline": "2 own commits plus 14 automated; comment on deepseek-harness discussion #15234",
+      "summary": "On 2026-12-26 the user made **2 own commits** in `sogeisetsu/subagent-preset-select`, both documentation work on preset visibility: one drafted evidence for discussion #15234 and the other recorded a comment from that thread. In `sogeisetsu/sogeisetsu` there were 0 own commits plus 14 automated commits by `github-actions[bot]`. The user also commented in the existing `deepseek-ai/deepseek-harness` discussion #15234, titled “Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets”, which has 2 comments. No pull requests, reviews, issues, releases, stars, replies or state changes were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "本人提交 2 次，另有 13 次自动提交；评论 deepseek-harness 讨论",
-      "summary": "2026-12-26，用户在 `sogeisetsu/subagent-preset-select` 完成 **2 次本人提交**，均为文档工作，围绕讨论 #15234 的预设可见性证据：一次起草证据，另一次记录预设可见性评论。在 `sogeisetsu/sogeisetsu`，由 `github-actions[bot]` 产生了 **13 次自动提交**。用户还在 `deepseek-ai/deepseek-harness` 的既有讨论 #15234（“Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets”）中发表了评论，该讨论共有 2 条评论。当天没有 pull request、评审、issue、发布或 star 记录，各采集分区均未截断。",
+      "headline": "本人提交 2 次，另有 14 次自动提交；评论 deepseek-harness 讨论 #15234",
+      "summary": "2026-12-26，用户在 `sogeisetsu/subagent-preset-select` 有 **2 次本人提交**，均为关于预设可见性的文档工作：一次为讨论 #15234 起草证据，另一次记录了该讨论中的一条评论。`sogeisetsu/sogeisetsu` 有 0 次本人提交，另有 14 次由 `github-actions[bot]` 完成的自动提交。用户还在 `deepseek-ai/deepseek-harness` 已有的讨论 #15234 中发表了评论，该讨论标题为“Agent presets: per-row display metadata in the plugin manager, and a hidden flag for delegation-only presets”，共有 2 条评论。当日没有 pull request、review、issue、release、star、回复或状态变更记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "e01a1ee0ee7073c3d37ba78140e5ff0a701020521e819752d9ed14d2a175a158"
+  "dataHash": "53edff53bab742a180e15647f0d43b8ab4e1ef027d83038deb21196c0202358c"
 }
