@@ -3,7 +3,7 @@
   "windowStart": "2026-12-26T00:00:00+08:00",
   "windowEnd": "2026-12-27T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T12:51:13.626Z",
+  "generatedAt": "2026-12-26T13:18:22.847Z",
   "empty": false,
   "totals": {
     "commits": 39,
@@ -226,7 +226,7 @@
           "ts": "2026-12-26T07:09:35Z"
         }
       ],
-      "automated": 21,
+      "automated": 22,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -246,7 +246,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 21,
+  "automatedCommits": 22,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -422,44 +422,44 @@
   ],
   "ai": {
     "en": {
-      "headline": "39 own commits plus 21 automated across four repositories",
-      "summary": "On 2026-12-26 the user made **39 own commits** plus 21 automated commits by `github-actions[bot]`, with no pull requests, issues, or reviews recorded. In `sogeisetsu/dsh-openchamber-plugins` (24 own commits), `markdown-table` gained output tokens per second in the turn timing dialog, a busy spinner for copy buttons, and auto-sized inline code and file links in answer export; `selection-tools` added MyMemory as the first automatic translation provider and hardened timeouts across 0.5.42–0.5.46, while `git-usage-report` now leads with usage and reads Host temp spills. In `sogeisetsu/subagent-preset-select` (12 own commits), the user shipped `v1.12.0`, `v1.13.0`, and `v1.14.0`, adding role team presets, a user-controlled subagent-only list, and the `preset_visibility` tool. In `sogeisetsu/sogeisetsu` (2 own commits), the summary's per-repository numbers were labeled with the 30-day window and date range. In `sogeisetsu/opencode-agent-sandbox` (1 own commit), a knowledge note on hotpot meatball meat-content standards was added. The user also commented in an existing discussion, #15234 in `deepseek-ai/deepseek-harness`, about per-row display metadata and a hidden flag for delegation-only presets.",
+      "headline": "39 own commits plus 22 automated; three subagent-preset-select releases",
+      "summary": "The day's work centered on `sogeisetsu/subagent-preset-select`, where 12 own commits produced three releases: `v1.12.0` added the `researcher`, `reviewer` and `verifier` presets, hid internal roles from the main selector and made pool upgrades append new defaults; `v1.13.0` moved visibility to a user-controlled `subagent-only-presets.json`; `v1.14.0` added the `preset_visibility` tool and a Lead persona hint. In `sogeisetsu/dsh-openchamber-plugins`, 24 own commits added a tokens-per-second row and copy-button spinner to `markdown-table`, fixed inline code sizing in answer export, and hardened `selection-tools` translation with MyMemory as first provider and per-provider 10s timeouts. `sogeisetsu/sogeisetsu` saw 2 own commits plus 22 automated commits by `github-actions[bot]`, and `sogeisetsu/opencode-agent-sandbox` got one docs commit on hotpot meatball standards. The user also commented in discussion #15234 in `deepseek-ai/deepseek-harness` on per-row preset metadata and a delegation-only flag. Totals were **39 own commits**, with no PRs, issues or reviews.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.0",
-          "summary": "Adds the `preset_visibility` tool (`list` / `set`) to the Lead tool row, reading and writing `subagent-only-presets.json` in the profile directory; `list` falls back to the five built-in ids when the file is missing and flags undeclared, invalid, or duplicate ids, while `set` replaces the whole list and requires user approval before each write. The Lead persona now carries a fixed tool hint explaining `preset_pool` and `preset_visibility`, the file location, the meaning of `[]`, and that this is selection-UI filtering rather than Host-level permission. Plugin copy and README were updated, and the notes say a bundle reload plus a new session is needed for changes to take effect."
+          "summary": "Adds a `preset_visibility` tool (`list` / `set`) registered alongside `preset_pool`, reading and writing `subagent-only-presets.json` in the profile directory. `list` falls back to the five built-in ids when the file is missing and flags undeclared, invalid or duplicate ids; `set` replaces the whole list, rejects invalid ids, deduplicates repeats and warns on undeclared ids. The Lead persona now carries a fixed tool hint, and each `set` requires user approval and a bundle reload plus new session to take effect."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.13.0",
-          "summary": "Makes preset visibility fully determined by the user's `subagent-only-presets.json` array: listed ids can only be used as subagents and are hidden from the new-session preset picker and the Settings → Agent presets list, while unlisted presets remain usable as the main agent, and `[]` shows everything. When the file is missing, first mount creates it with the five teammate ids (`worker`, `reader`, `researcher`, `reviewer`, `verifier`); invalid JSON falls back to those defaults without rewriting the file, and a preset that is currently the default stays visible. README, plugin card text, and locale strings were updated to describe the user-controlled list."
+          "summary": "Makes preset visibility fully user-controlled: ids in `subagent-only-presets.json` are hidden from the new-session preset selector and the Agent presets settings list, while `[]` shows all presets. When the file is missing, first mount seeds it with `worker`, `reader`, `researcher`, `reviewer` and `verifier`; invalid JSON falls back to those five without rewriting the file. The list is read at bundle mount, so changes need a bundle toggle or restart and a new session, and the filter is UI-level rather than a Host permission."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.12.0",
-          "summary": "Adds three internal role presets — `researcher` (read-only with web search and fetch), `reviewer` (read-only review), and `verifier` (read-only file tools plus shell) — joining `worker` and `reader`, and hides all five from the main agent picker and Settings → Agent presets list while keeping the current default visible. The default assignable pool expands to six entries (`worker`, `reader`, `researcher`, `reviewer`, `verifier`, `cordis`) with Chinese routing notes, and upgrades now append only newly added defaults to a user-edited `lead-presets.json`, keeping the pre-merge file as `lead-presets.json.bak`. A new Plugins page component, Internal preset filter (`roster-filter`), wraps `agentPresets/list` to apply the hidden list."
+          "summary": "Adds three internal role presets — `researcher` (read-only with web search and fetch), `reviewer` (read-only review) and `verifier` (read-only files plus shell) — alongside `worker` and `reader`, all assignable by Lead via `agent_preset`. These five are hidden from the main preset selector and settings list, and the default assignable pool grows to six entries including `cordis`. User-edited `lead-presets.json` files are no longer overwritten on upgrade: only new defaults are appended, with the previous file kept as `lead-presets.json.bak`."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 39 次，另有 21 次自动提交，涉及四个仓库",
-      "summary": "2026-12-26 当天，用户共 **39 次本人提交**，另有 21 次由 `github-actions[bot]` 自动提交，没有 pull request、issue 或 review 记录。在 `sogeisetsu/dsh-openchamber-plugins`（24 次本人提交）中，`markdown-table` 在回合计时对话框显示每秒输出 token 数、为复制按钮加上忙碌时的旋转指示，并让答案导出中的行内代码与文件链接保持自适应宽度；`selection-tools` 新增 MyMemory 作为首个自动翻译提供方，并在 0.5.42–0.5.46 中加固超时处理；`git-usage-report` 改为以用量开头并读取 Host 临时溢出文件。在 `sogeisetsu/subagent-preset-select`（12 次本人提交）中，用户发布了 `v1.12.0`、`v1.13.0` 和 `v1.14.0`，加入角色团队预设、由用户名单控制的仅作 subagent 列表以及 `preset_visibility` 工具。在 `sogeisetsu/sogeisetsu`（2 次本人提交）中，汇总页的按仓库数字标注了近 30 天窗口与日期区间。在 `sogeisetsu/opencode-agent-sandbox`（1 次本人提交）中，新增了一条关于火锅丸子含肉量标准与选购的知识笔记。用户还在 `deepseek-ai/deepseek-harness` 的既有讨论 #15234 中留言，内容涉及插件管理器的逐行显示元数据与仅委派预设的隐藏标记。",
+      "headline": "本人提交 39 次，另有 22 次自动提交；subagent-preset-select 发布三版",
+      "summary": "当天工作集中在 `sogeisetsu/subagent-preset-select`，12 次本人提交产出三个版本：`v1.12.0` 新增 `researcher`、`reviewer`、`verifier` 预设，把内部角色从主选择器隐藏，并让预设池升级时只追加新默认项；`v1.13.0` 将可见性改为由用户维护的 `subagent-only-presets.json` 决定；`v1.14.0` 新增 `preset_visibility` 工具与 Lead persona 提示。`sogeisetsu/dsh-openchamber-plugins` 的 24 次本人提交为 `markdown-table` 增加每秒输出 token 行与复制按钮加载动画，修复回答导出中行内代码与文件链接的自适应尺寸，并加固 `selection-tools` 翻译：MyMemory 作为首个自动翻译提供方，每个提供方 10 秒超时。`sogeisetsu/sogeisetsu` 有 2 次本人提交，另有 22 次由 `github-actions[bot]` 自动提交；`sogeisetsu/opencode-agent-sandbox` 有一次文档提交，收录火锅丸子含肉量标准。用户还在 `deepseek-ai/deepseek-harness` 的讨论 #15234 中评论，涉及预设逐行显示元数据与仅用于委派的隐藏标记。总计 **39 次本人提交**，无 PR、issue 或评审。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.0",
-          "summary": "在 Lead 工具行新增 `preset_visibility` 工具（`list` / `set`），直接读写 profile 目录下的 `subagent-only-presets.json`；`list` 在文件缺失时回退到内置五项并说明原因，同时标出未声明、非法或重复的 id，`set` 整份替换名单且每次写入前需用户批准。Lead 的 persona 附带固定工具提示，说明 `preset_pool` 与 `preset_visibility` 的用途、文件位置、`[]` 的含义，以及这是选择界面过滤而非 Host 级权限。插件文案与 README 同步更新，说明需重载 bundle 并新开会话才生效。"
+          "summary": "新增 `preset_visibility` 工具（`list` / `set`），与 `preset_pool` 一同注册，读写 profile 目录下的 `subagent-only-presets.json`。`list` 在文件缺失时回退到内置五项，并标出未声明、非法或重复的 id；`set` 整份替换名单，拒绝非法 id、对重复 id 去重并对未声明的 id 给出警告。Lead 的 persona 附带固定工具提示，每次 `set` 前需用户批准，且需重载 bundle 并新开会话才生效。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.13.0",
-          "summary": "预设可见性完全由用户的 `subagent-only-presets.json` 数组决定：写入其中的 id 只能作为 subagent 使用，并从新建会话预设选择器与设置 → Agent 预设列表中隐藏；未写入的预设（含自定义预设）仍可作为主智能体，写成 `[]` 则全部显示。文件缺失时首次挂载会创建它并填入五个队友 id（`worker`、`reader`、`researcher`、`reviewer`、`verifier`），JSON 无效时回退到内置五项且不改写文件，当前默认预设即使在名单中也保持显示。README、插件卡片简介与中英文 locale 文案同步说明该用户名单。"
+          "summary": "预设可见性完全由用户名单决定：写入 `subagent-only-presets.json` 的 id 会从新建会话预设选择器与 Agent 预设设置列表隐藏，写成 `[]` 则全部显示。文件缺失时首次挂载会播种 `worker`、`reader`、`researcher`、`reviewer`、`verifier` 五项；JSON 无效时回退到内置五项且不改写文件。名单在 bundle 挂载时读取，修改后需重载 bundle 或重启并新开会话，且这是界面过滤而非 Host 级权限。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.12.0",
-          "summary": "新增三个内部角色预设：`researcher`（只读，可搜索与抓取网页）、`reviewer`（只读审查）和 `verifier`（只读文件工具加 shell），与 `worker`、`reader` 组成五个队友预设，并全部从主智能体选择器与设置 → Agent 预设列表中隐藏，当前默认预设保持可见。默认可指派预设池扩展为六项（`worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`）并附带中文路由说明；升级时若 `lead-presets.json` 被用户改过，只追加新增默认预设，合并前文件保留为 `lead-presets.json.bak`。新增 Plugins 页组件 Internal preset filter（`roster-filter`），通过包装 `agentPresets/list` 应用隐藏名单。"
+          "summary": "新增三个内部角色预设：`researcher`（只读，可搜索与抓取网页）、`reviewer`（只读审查）、`verifier`（只读文件加 shell），与 `worker`、`reader` 一起可由 Lead 通过 `agent_preset` 指派。这五项从主预设选择器与设置列表隐藏，默认可指派池扩展为含 `cordis` 的六项。用户改过的 `lead-presets.json` 在升级时不再被覆盖，只追加新默认预设，合并前文件保留为 `lead-presets.json.bak`。"
         }
       ]
     }
@@ -467,5 +467,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "444363d922eb0c4b7743c5549bf3422972e96472376463ad78f5cae3c1e832ed"
+  "dataHash": "a24e090656a8958c9541e31566f25e4f53428df2e65d2bc8d5d9bb015529653f"
 }
