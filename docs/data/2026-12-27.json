@@ -3,10 +3,10 @@
   "windowStart": "2026-12-27T00:00:00+08:00",
   "windowEnd": "2026-12-28T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T18:55:12.702Z",
+  "generatedAt": "2026-12-26T20:51:08.401Z",
   "empty": false,
   "totals": {
-    "commits": 12,
+    "commits": 21,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,39 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 12,
+      "count": 18,
       "own": true,
       "messages": [
+        {
+          "sha": "e695ec90a33658f9199ffd79cfba114fe3f03969",
+          "message": "chore(git-operations): release 2.9.6",
+          "ts": "2026-12-26T19:20:33Z"
+        },
+        {
+          "sha": "1686d487b497e41dcc1d2e5561b3b8318ea87d05",
+          "message": "fix(git-operations): accept compact and inline read-only tag filters",
+          "ts": "2026-12-26T19:20:27Z"
+        },
+        {
+          "sha": "7cf4c9f85aeb338273d2a29c88dba1a6e3276f57",
+          "message": "chore(git-operations): release 2.9.5",
+          "ts": "2026-12-26T19:15:58Z"
+        },
+        {
+          "sha": "b136e857d9159a12311a5be866da5bb3e1553a8b",
+          "message": "fix(git-operations): keep one-sided refspecs out of local path targets",
+          "ts": "2026-12-26T19:15:52Z"
+        },
+        {
+          "sha": "980b9099a3563844cdec7ac7b9d2d0a852224b37",
+          "message": "chore(model-favorites): release 2.4.17",
+          "ts": "2026-12-26T18:54:45Z"
+        },
+        {
+          "sha": "5a31b2c7c0b1fdecd299119308469dabc09d6bec",
+          "message": "fix(model-favorites): omit model badges from the composer trigger",
+          "ts": "2026-12-26T18:54:37Z"
+        },
         {
           "sha": "cf122d3f8ac95e6c8ed5dec25a701f73d643907e",
           "message": "docs(agents): document Windows local file link format",
@@ -82,21 +112,54 @@
       "automatedBots": []
     },
     {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "5d1ca69a1e58114ab4f1162351a0cc3eef226d69",
+          "message": "chore(release): 1.14.1",
+          "ts": "2026-12-26T20:07:36Z"
+        },
+        {
+          "sha": "eff238b515af718352e0a81d7e803fec6fb663b0",
+          "message": "docs: update DSH 0.4 compatibility and state display guidance",
+          "ts": "2026-12-26T19:54:25Z"
+        },
+        {
+          "sha": "25a94147f06c9c54aa9904fb399996eaf45b5334",
+          "message": "fix(preset): restore DSH 0.4 lead preset and child state display",
+          "ts": "2026-12-26T19:54:19Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 3,
+      "automated": 5,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 3,
+  "automatedCommits": 5,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v1.14.1",
+      "name": "v1.14.1",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v1.14.1",
+      "publishedAt": "2026-12-26T20:09:06Z",
+      "notes": "# v1.14.1\n\n## 中文\n\n### 这个版本在做什么\n\n- **修复 DSH 0.4.0-rc.1 下 Lead 预设无法加载**：`lead/preset.patch.yml` 不再挂载 DSH 0.4.0 已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，并按新版自带的 `standard` 对齐：补上 `progress-updates`，把 `tool-subagent-control` / `tool-subagent` / `tool-subagent-fork` 放回顶层（移除旧的 `delegation` 组），`tool-fs` 恢复 `standard` 的默认（不再关闭 `apply_patch`）。Lead 继续保留 `allowedAgentPresets`、persona 路由提示、`tool-preset-pool` 与旧版 Office 兼容行。\n- **修复「子智能体预设」在子智能体运行中显示「未运行」**：分组行现在按真实状态聚合（运行中、失败、已中断、已完成、未运行（尚无运行记录））。运行中的组显示进行中图标并写明「N 个运行中」；行文案列出各状态数量；悬浮卡逐条列出每个子智能体的状态与名字；没有运行记录的条目明确写「未运行（尚无运行记录）」。中英文文案同步。\n- **为状态区分增加轻量 Host 摘要投影**：在 `sessionProjections` 注册 `presetSelectTurnOutcome`（记录最后一次 `turn/end` 的 completed / aborted / blocked / error / other，忽略 fork 继承事件），并新增 `zod` 运行时依赖。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-1.14.1.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、dependencies（zod）、版本 1.14.1\n├── README.md / README.zh.md # 双语说明；同时是插件详情页\n├── assets/ # README 图片（插件详情页在 README 旁解析并显示）\n│ └── subagent-row-preset-hover.png # 子智能体行悬浮卡显示预设的界面截图\n├── LICENSE # MIT\n├── icon.svg # 插件图标（透明背景，36×36）\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：根智能体预设，暴露 agent_preset + preset_pool + preset_visibility\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：0.4.0 standard 工具列表（含 progress-updates）+ office/document 兼容行 + allowedAgentPresets + persona（含工具提示）+ 工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # researcher 单元：只读调研，可搜索与抓取网页\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # reviewer 单元：只读审查队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # verifier 单元：只读文件 + shell 的验证队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # 预设可见性过滤单元：读用户名单并包装 agentPresets/list\n│ ├── index.js # 读取 profile 的 subagent-only-presets.json；缺失时播种五项默认、损坏回退；保留当前默认预设\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl；hidden 为默认/回退名单\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # 状态/标签单元：会话面板预设分区与子智能体行悬浮卡预设\n│ ├── index.js # 包根行的宿主半边：在 sessionProjections 注册 presetSelectTurnOutcome 摘要投影\n│ ├── client.js # 浏览器产物：按真实状态聚合预设分区、注册 subagents 键的 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种、升级合并 + Agent 编辑工具\n ├── index.js # 首次挂载播种；未编辑时整份更新；用户改过时只追加新默认预设\n ├── tool.js # `preset_pool`（预设池）与 `preset_visibility`（subagent-only 名单）工具\n ├── format.js # 共享的 id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 更新后请**完全退出并重新打开 DeepSeek Harness**，再新开一个 **Lead** 会话：Lead 的预设组合在会话启动时绑定，「子智能体预设」的浏览器产物只在页面加载时进入模块图，已打开的会话与页面不会获得本次修改。\n- 本次新增 `zod` 运行时依赖，通过插件页或 npm 正常升级会自动安装，不需要手动处理。\n- `lead-presets.json` 与 `subagent-only-presets.json` 不受影响，无需迁移。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@1.14.1`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@1.14.1`\n- Release 压缩包：下载 `dsh-subagent-preset-select-1.14.1.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v1.14.1`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.2.2-rc.5` 或更高版本（`engines.dsh`: `>=0.2.2-rc.5`，没有上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`（用户状态不归插件清理）。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Fixes the Lead preset failing to load on DSH 0.4.0-rc.1**: `lead/preset.patch.yml` no longer mounts `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, which DSH 0.4.0 removed, and now matches the new shipped `standard`: `progress-updates` is included, `tool-subagent-control` / `tool-subagent` / `tool-subagent-fork` are back at top level (the old `delegation` group is gone), and `tool-fs` returns to the `standard` default (no longer disables `apply_patch`). Lead keeps `allowedAgentPresets`, the persona routing hint, `tool-preset-pool` and the legacy Office compatibility row.\n- **Fixes the 「未运行」 / \"Not running\" label in Subagent presets while subagents are running**: each group row now aggregates the real child states (running, failed, interrupted, done, not running (no run recorded yet)). A running group carries the in-progress icon and states `N running`; the row text names the count of every state; the hover card lists each child's state and name; a child with no run record explicitly says `未运行（尚无运行记录）` / `Not running (no run recorded yet)`. English and Chinese copy are in sync.\n- **Adds a small Host summary projection for state accuracy**: it registers `presetSelectTurnOutcome` on `sessionProjections` (the last `turn/end` outcome: completed / aborted / blocked / error / other, ignoring fork-inherited events) and declares `zod` as a runtime dependency.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-1.14.1.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, dependencies (zod), version 1.14.1\n├── README.md / README.zh.md # bilingual docs; also the plugin detail page\n├── assets/ # README images (the detail page resolves them beside the README)\n│ └── subagent-row-preset-hover.png # subagent row hover card showing its preset\n├── LICENSE # MIT\n├── icon.svg # bundle icon (transparent, 36×36)\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -231,18 +294,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "12 own commits in dsh-openchamber-plugins plus 3 automated",
-      "summary": "All of the day's work was in `sogeisetsu/dsh-openchamber-plugins`, with **12 own commits** and no pull requests, issues, reviews, or releases. The `model-favorites` plugin was released as `2.4.16`, and a fix made catalog model badges render in the label fallback. In `selection-tools`, the MyMemory source was clarified and a translation spinner was shown. The `git-operations` plugin received `2.9.4` failure-hint notes, and failure hints are now classified only on failed runs. Documentation work covered the Windows local file link format, comparing releases against the previous `v*` baseline, simplifying the decoupling philosophy, compressing rules with a synced Chinese translation, and requiring spinners for waiting states. Separately, `sogeisetsu/sogeisetsu` received 3 automated commits by `github-actions[bot]`.",
-      "releaseNotes": []
+      "headline": "21 own commits across two repos, plus 5 automated commits",
+      "summary": "On 2026-12-27 the user made **21 own commits** across two repositories, with 5 additional automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 18 commits covered the git-operations and model-favorites plugins: read-only tag filters now accept compact and inline forms, one-sided refspecs are kept out of local path targets, model badges are omitted from the composer trigger and rendered in the label fallback, and releases 2.9.5, 2.9.6, 2.4.16 and 2.4.17 were cut alongside docs on the Windows local file link format and changelog comparison against the previous v* baseline. In `sogeisetsu/subagent-preset-select`, 3 commits restored the DSH 0.4 lead preset and child state display, updated the DSH 0.4 compatibility and state display guidance, and released 1.14.1. One release was published: `v1.14.1` of `sogeisetsu/subagent-preset-select`. No pull requests, issues, reviews, discussions or stars were recorded.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.14.1",
+          "summary": "Fixes the Lead preset failing to load under DSH 0.4.0-rc.1: `lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control`, `tool-subagent` and `tool-subagent-fork` back to the top level (dropping the old `delegation` group), and restores `tool-fs` defaults so `apply_patch` is no longer disabled. Fixes the subagent preset view showing “not running” while a subagent runs: group rows now aggregate real states (running, failed, aborted, completed, not running with no run record), show a running icon and “N running”, list per-state counts, and the hover card lists each subagent's state and name, with English and Chinese text updated. Adds a lightweight host summary projection `presetSelectTurnOutcome` in `sessionProjections` recording the last `turn/end` outcome (completed, aborted, blocked, error, other) while ignoring fork-inherited events, plus a new `zod` runtime dependency."
+        }
+      ]
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 12 次本人提交，另有 3 次自动提交",
-      "summary": "当天的工作全部集中在 `sogeisetsu/dsh-openchamber-plugins`，共 **12 次本人提交**，没有 pull request、issue、review 或发布。`model-favorites` 插件发布了 `2.4.16`，并修复了标签回退时目录模型徽章的渲染。`selection-tools` 中澄清了 MyMemory 来源并显示翻译加载动画。`git-operations` 插件补充了 `2.9.4` 的失败提示说明，失败提示现在只在运行失败时进行分类。文档方面涉及 Windows 本地文件链接格式、按上一个 `v*` 基线比较发布、简化解耦理念、压缩规则并同步中文翻译，以及要求等待状态显示加载动画。另外，`sogeisetsu/sogeisetsu` 有 3 次由 `github-actions[bot]` 完成的自动提交。",
-      "releaseNotes": []
+      "headline": "本人提交 21 次，另有 5 次自动提交",
+      "summary": "2026-12-27，用户在两个仓库共完成 **21 次本人提交**，另有 5 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 18 次提交涉及 git-operations 与 model-favorites 两个插件：只读标签过滤支持紧凑与内联写法，单边 refspec 不再进入本地路径目标，模型徽标从输入框触发器中移除并在标签回退中渲染，同时发布了 2.9.5、2.9.6、2.4.16 与 2.4.17，并补充了 Windows 本地文件链接格式与按上一个 v* 基线对比变更日志的文档。在 `sogeisetsu/subagent-preset-select` 的 3 次提交恢复了 DSH 0.4 的 lead 预设与子智能体状态显示，更新了 DSH 0.4 兼容性与状态显示说明，并发布 1.14.1。当天发布了一个版本：`sogeisetsu/subagent-preset-select` 的 `v1.14.1`。没有记录到拉取请求、issue、评审、讨论或星标。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v1.14.1",
+          "summary": "修复 DSH 0.4.0-rc.1 下 Lead 预设无法加载的问题：`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，把 `tool-subagent-control`、`tool-subagent` 与 `tool-subagent-fork` 放回顶层（移除旧的 `delegation` 组），并恢复 `tool-fs` 默认值，不再关闭 `apply_patch`。修复子智能体运行中预设视图显示「未运行」的问题：分组行按真实状态聚合（运行中、失败、已中断、已完成、未运行（尚无运行记录）），显示运行中图标与「N 个运行中」，列出各状态数量，悬浮卡逐条列出每个子智能体的状态与名字，中英文文案同步更新。新增轻量 Host 摘要投影 `presetSelectTurnOutcome`，在 `sessionProjections` 中记录最后一次 `turn/end` 的结果（completed、aborted、blocked、error、other）并忽略 fork 继承事件，同时新增 `zod` 运行时依赖。"
+        }
+      ]
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "dbbe3465722440ba60616bdc14c048eb772726842014b4b7d83a295aba27557e"
+  "dataHash": "85acafa51e22c0dd3c847aefdb4ca7eb2911773a676f795b1a150c3630a2e173"
 }
