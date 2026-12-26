@@ -3,10 +3,10 @@
   "windowStart": "2026-12-27T00:00:00+08:00",
   "windowEnd": "2026-12-28T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T20:51:08.401Z",
+  "generatedAt": "2026-12-26T22:51:11.374Z",
   "empty": false,
   "totals": {
-    "commits": 21,
+    "commits": 38,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,94 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 18,
+      "count": 35,
       "own": true,
       "messages": [
+        {
+          "sha": "3d5a8889f9b2ceb329a8baa71d1a710573d1f50f",
+          "message": "docs(readme): move DSH compatibility badge to the top and include 0.4.0-rc.1",
+          "ts": "2026-12-26T22:34:09Z"
+        },
+        {
+          "sha": "c1f916ef0216e31dfe3aec9cf8b92ebfb89ae9cb",
+          "message": "docs: update DSH compatibility notes to 0.4.0-rc.1",
+          "ts": "2026-12-26T22:29:40Z"
+        },
+        {
+          "sha": "321fe8f31ede1324258ad97c513b2900915d83f0",
+          "message": "chore(plugins): declare top-level engines.dsh >=0.4.0-rc.1 and bump patch versions",
+          "ts": "2026-12-26T22:28:04Z"
+        },
+        {
+          "sha": "1e9c9fa43e93fa8f039fe1b2d3216d62e07ef9da",
+          "message": "docs(readme): add DSH 0.4.0 compatibility badge to plugin READMEs",
+          "ts": "2026-12-26T22:27:29Z"
+        },
+        {
+          "sha": "063686028960be68ba56a331a4e3d8dfaf72b9db",
+          "message": "docs(style-switcher): document 1.19.2 palette fixes",
+          "ts": "2026-12-26T22:07:20Z"
+        },
+        {
+          "sha": "c380820e0792006bd8a4fb766f4a838312da3d4d",
+          "message": "fix(style-switcher): align previews and theme surfaces",
+          "ts": "2026-12-26T22:07:20Z"
+        },
+        {
+          "sha": "b6c4ecdafc9758a05ab1edc7232c4442687e0a38",
+          "message": "docs(mermaid): refresh README, plugin metadata and detail for 1.1.2",
+          "ts": "2026-12-26T21:50:40Z"
+        },
+        {
+          "sha": "d0f67e09eede5519e8c2e1292c9da58cda91a5e9",
+          "message": "docs(mermaid): bump to 1.1.1 and document image preview takeover",
+          "ts": "2026-12-26T21:34:30Z"
+        },
+        {
+          "sha": "a88306cf130ce7920081ce068c4fc4504c777d89",
+          "message": "fix(mermaid): open normal images in the plain preview surface",
+          "ts": "2026-12-26T21:34:22Z"
+        },
+        {
+          "sha": "a4acb3b3fbc9c9c88a42e96ad5cae9e4035f620f",
+          "message": "docs(mermaid): document preview copy and bump to 1.1.0",
+          "ts": "2026-12-26T21:16:42Z"
+        },
+        {
+          "sha": "94e95ef750263a92ad7ecce16b126b1a0d04fdf4",
+          "message": "feat(mermaid): copy previews from the opened context menu",
+          "ts": "2026-12-26T21:15:05Z"
+        },
+        {
+          "sha": "c8be2f97a991c140d034785d8b815de03677c5fc",
+          "message": "refactor(mermaid): extract reusable preview surface and viewers",
+          "ts": "2026-12-26T21:11:06Z"
+        },
+        {
+          "sha": "3b4e837c6de4291287eed89cb4da9e04bc2ed83a",
+          "message": "chore: remove stale route auth, inline summary icon, fix token-snapshot docs",
+          "ts": "2026-12-26T20:46:33Z"
+        },
+        {
+          "sha": "c658ba7b96c3ed46955b944b3c914a68f7489e1a",
+          "message": "fix(style-switcher): refresh host token snapshot for DSH 0.4",
+          "ts": "2026-12-26T19:45:14Z"
+        },
+        {
+          "sha": "e43f156827c1630783e792b2afcf57b4dac1661c",
+          "message": "fix(mermaid): follow DSH 0.4 content font variable rename",
+          "ts": "2026-12-26T19:41:31Z"
+        },
+        {
+          "sha": "647a679b19dd4b3a8924d8516ca4f4693c2f0cf6",
+          "message": "fix(model-favorites): declare and render DSH 0.4 teamIcon child slot",
+          "ts": "2026-12-26T19:40:43Z"
+        },
+        {
+          "sha": "aaa63ac5e91ccfb10b6994c7682306b5599c0051",
+          "message": "fix(markdown-table): rebuild turn timing breakdown from durable events for DSH 0.4",
+          "ts": "2026-12-26T19:33:17Z"
+        },
         {
           "sha": "e695ec90a33658f9199ffd79cfba114fe3f03969",
           "message": "chore(git-operations): release 2.9.6",
@@ -140,13 +225,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 5,
+      "automated": 8,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 5,
+  "automatedCommits": 8,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -294,24 +379,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "21 own commits across two repos, plus 5 automated commits",
-      "summary": "On 2026-12-27 the user made **21 own commits** across two repositories, with 5 additional automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 18 commits covered the git-operations and model-favorites plugins: read-only tag filters now accept compact and inline forms, one-sided refspecs are kept out of local path targets, model badges are omitted from the composer trigger and rendered in the label fallback, and releases 2.9.5, 2.9.6, 2.4.16 and 2.4.17 were cut alongside docs on the Windows local file link format and changelog comparison against the previous v* baseline. In `sogeisetsu/subagent-preset-select`, 3 commits restored the DSH 0.4 lead preset and child state display, updated the DSH 0.4 compatibility and state display guidance, and released 1.14.1. One release was published: `v1.14.1` of `sogeisetsu/subagent-preset-select`. No pull requests, issues, reviews, discussions or stars were recorded.",
+      "headline": "38 own commits plus 8 automated across 3 repos; v1.14.1 released",
+      "summary": "On 2026-12-27 the user made **38 own commits** across three repositories, with no pull requests, issues, or reviews. Most activity was in `sogeisetsu/dsh-openchamber-plugins` (35 commits): README and compatibility notes were updated for DSH `0.4.0-rc.1`, top-level `engines.dsh` was declared as `>=0.4.0-rc.1` with patch version bumps, and the style-switcher plugin got palette fixes plus aligned previews and theme surfaces. The mermaid plugin was documented and bumped through `1.1.0`, `1.1.1`, and `1.1.2`, including a fix so normal images open in the plain preview surface. In `sogeisetsu/subagent-preset-select`, three commits restored the DSH 0.4 lead preset and child state display, updated compatibility docs, and cut release `1.14.1`. Separately, `sogeisetsu/sogeisetsu` received 8 automated commits by `github-actions[bot]`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.1",
-          "summary": "Fixes the Lead preset failing to load under DSH 0.4.0-rc.1: `lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control`, `tool-subagent` and `tool-subagent-fork` back to the top level (dropping the old `delegation` group), and restores `tool-fs` defaults so `apply_patch` is no longer disabled. Fixes the subagent preset view showing “not running” while a subagent runs: group rows now aggregate real states (running, failed, aborted, completed, not running with no run record), show a running icon and “N running”, list per-state counts, and the hover card lists each subagent's state and name, with English and Chinese text updated. Adds a lightweight host summary projection `presetSelectTurnOutcome` in `sessionProjections` recording the last `turn/end` outcome (completed, aborted, blocked, error, other) while ignoring fork-inherited events, plus a new `zod` runtime dependency."
+          "summary": "This release fixes the Lead preset failing to load under DSH `0.4.0-rc.1`: `lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control`, `tool-subagent`, and `tool-subagent-fork` back to the top level, and restores `tool-fs` defaults so `apply_patch` is no longer disabled. It also fixes the subagent preset panel showing “not running” while subagents are active, aggregating rows by real state (running, failed, aborted, completed, not running) with per-status counts and hover cards. A lightweight host projection `presetSelectTurnOutcome` was registered in `sessionProjections` to record the last `turn/end` outcome, and `zod` was added as a runtime dependency."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 21 次，另有 5 次自动提交",
-      "summary": "2026-12-27，用户在两个仓库共完成 **21 次本人提交**，另有 5 次由 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 18 次提交涉及 git-operations 与 model-favorites 两个插件：只读标签过滤支持紧凑与内联写法，单边 refspec 不再进入本地路径目标，模型徽标从输入框触发器中移除并在标签回退中渲染，同时发布了 2.9.5、2.9.6、2.4.16 与 2.4.17，并补充了 Windows 本地文件链接格式与按上一个 v* 基线对比变更日志的文档。在 `sogeisetsu/subagent-preset-select` 的 3 次提交恢复了 DSH 0.4 的 lead 预设与子智能体状态显示，更新了 DSH 0.4 兼容性与状态显示说明，并发布 1.14.1。当天发布了一个版本：`sogeisetsu/subagent-preset-select` 的 `v1.14.1`。没有记录到拉取请求、issue、评审、讨论或星标。",
+      "headline": "本人提交 38 次，另有 8 次自动提交，发布 v1.14.1",
+      "summary": "2026-12-27，用户在三个仓库中共有 **38 次本人提交**，没有 pull request、issue 或 review 活动。大部分工作集中在 `sogeisetsu/dsh-openchamber-plugins`（35 次提交）：更新了 README 与 DSH `0.4.0-rc.1` 兼容性说明，声明顶层 `engines.dsh` 为 `>=0.4.0-rc.1` 并提升补丁版本，style-switcher 插件修复了调色板问题并对齐了预览与主题表面。mermaid 插件文档与版本依次更新到 `1.1.0`、`1.1.1`、`1.1.2`，其中包含让普通图片在纯预览界面打开的修复。在 `sogeisetsu/subagent-preset-select` 中，三次提交恢复了 DSH 0.4 的 Lead 预设与子智能体状态显示、更新兼容性文档，并发布了 `1.14.1`。此外，`sogeisetsu/sogeisetsu` 收到由 `github-actions[bot]` 完成的 8 次自动提交。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.1",
-          "summary": "修复 DSH 0.4.0-rc.1 下 Lead 预设无法加载的问题：`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，把 `tool-subagent-control`、`tool-subagent` 与 `tool-subagent-fork` 放回顶层（移除旧的 `delegation` 组），并恢复 `tool-fs` 默认值，不再关闭 `apply_patch`。修复子智能体运行中预设视图显示「未运行」的问题：分组行按真实状态聚合（运行中、失败、已中断、已完成、未运行（尚无运行记录）），显示运行中图标与「N 个运行中」，列出各状态数量，悬浮卡逐条列出每个子智能体的状态与名字，中英文文案同步更新。新增轻量 Host 摘要投影 `presetSelectTurnOutcome`，在 `sessionProjections` 中记录最后一次 `turn/end` 的结果（completed、aborted、blocked、error、other）并忽略 fork 继承事件，同时新增 `zod` 运行时依赖。"
+          "summary": "本版本修复了 DSH `0.4.0-rc.1` 下 Lead 预设无法加载的问题：`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，将 `tool-subagent-control`、`tool-subagent`、`tool-subagent-fork` 放回顶层，并恢复 `tool-fs` 默认值，不再关闭 `apply_patch`。同时修复了子智能体运行中「子智能体预设」显示「未运行」的问题，分组行按真实状态聚合（运行中、失败、已中断、已完成、未运行）并显示各状态数量与悬浮卡。还新增了轻量 Host 摘要投影 `presetSelectTurnOutcome`，在 `sessionProjections` 中记录最后一次 `turn/end` 的结果，并新增 `zod` 运行时依赖。"
         }
       ]
     }
@@ -319,5 +404,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "85acafa51e22c0dd3c847aefdb4ca7eb2911773a676f795b1a150c3630a2e173"
+  "dataHash": "0bd3fea524d0898a0a68cc5f6d8840cee99d72050168d62c4412ce26fbe3e130"
 }
