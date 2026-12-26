@@ -3,27 +3,96 @@
   "windowStart": "2026-12-27T00:00:00+08:00",
   "windowEnd": "2026-12-28T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T16:54:27.250Z",
-  "empty": true,
+  "generatedAt": "2026-12-26T18:51:08.003Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 12,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 12,
+      "own": true,
+      "messages": [
+        {
+          "sha": "cf122d3f8ac95e6c8ed5dec25a701f73d643907e",
+          "message": "docs(agents): document Windows local file link format",
+          "ts": "2026-12-26T18:49:51Z"
+        },
+        {
+          "sha": "d34a8173107d69117ada3ce03d9b193cd98ac4fa",
+          "message": "docs(changelog): compare releases against the previous v* baseline",
+          "ts": "2026-12-26T18:45:20Z"
+        },
+        {
+          "sha": "0f31ee3d5447558fe4f5b8d3eec1ec4e7c6432c7",
+          "message": "chore(model-favorites): release 2.4.16",
+          "ts": "2026-12-26T18:38:20Z"
+        },
+        {
+          "sha": "a7e32ff508c9ab558220e732a27b0501dfb3a3a7",
+          "message": "fix(model-favorites): render catalog model badges in the label fallback",
+          "ts": "2026-12-26T18:38:14Z"
+        },
+        {
+          "sha": "a305c52795f4c802930bd6b7280f2298d0020312",
+          "message": "docs(agents): simplify decoupling philosophy",
+          "ts": "2026-12-26T18:00:46Z"
+        },
+        {
+          "sha": "a91bbe356e9afaefaf42dfe409b1e230e57d42b4",
+          "message": "docs(agents): compress rules and sync Chinese translation",
+          "ts": "2026-12-26T17:55:42Z"
+        },
+        {
+          "sha": "580e2d40a801147913ed2968134c077917515237",
+          "message": "docs(agents): require spinners for waiting states",
+          "ts": "2026-12-26T17:37:59Z"
+        },
+        {
+          "sha": "21dfde8e534fab40afc6a520f18875aa535197c7",
+          "message": "fix(selection-tools): clarify MyMemory source and show translation spinner",
+          "ts": "2026-12-26T17:33:17Z"
+        },
+        {
+          "sha": "f998ed5b3b144b85a543659b173fff5b6b62fad9",
+          "message": "docs(git-operations): release 2.9.4 failure-hint notes",
+          "ts": "2026-12-26T17:11:58Z"
+        },
+        {
+          "sha": "00daed04ce8d6f24cac60d25865e058ff50292c4",
+          "message": "fix(git-operations): only classify failure hints on failed runs",
+          "ts": "2026-12-26T17:11:49Z"
+        },
+        {
+          "sha": "07f7fc7ac7210a6ccb105bf2a93e818af2afc0da",
+          "message": "docs(git-operations): release 2.9.3 context notes",
+          "ts": "2026-12-26T17:02:42Z"
+        },
+        {
+          "sha": "0af6833de841a5ef1f082a200d40b8bf78dde45d",
+          "message": "fix(git-operations): slim model-facing prompt context",
+          "ts": "2026-12-26T17:02:35Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
       "repo": "sogeisetsu/sogeisetsu",
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 1,
+      "automated": 2,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 1,
+  "automatedCommits": 2,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -160,9 +229,20 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "12 own commits in dsh-openchamber-plugins plus 2 automated commits",
+      "summary": "On 2026-12-27, `sogeisetsu` made **12 own commits** in `sogeisetsu/dsh-openchamber-plugins`, plus 2 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. The plugin work included releasing `model-favorites` 2.4.16 and fixing catalog model badges in the label fallback, as well as clarifying the MyMemory source and showing a translation spinner in `selection-tools`. In `git-operations`, the commits added release 2.9.4 failure-hint notes and limited failure-hint classification to failed runs. Documentation changes covered the Windows local file link format, comparing releases against the previous `v*` baseline, simplifying the decoupling philosophy, compressing rules with a synced Chinese translation, and requiring spinners for waiting states. No pull requests, reviews, issues, releases, stars, replies, or discussions were recorded.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "dsh-openchamber-plugins 本人提交 12 次，另有 2 次自动提交",
+      "summary": "2026-12-27，`sogeisetsu` 在 `sogeisetsu/dsh-openchamber-plugins` 完成 **12 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 2 次。插件相关改动包括发布 `model-favorites` 2.4.16、修复标签回退中目录模型徽章的渲染，以及在 `selection-tools` 中明确 MyMemory 来源并显示翻译加载状态。`git-operations` 方面补充了 2.9.4 发布失败提示说明，并将失败提示分类限定为仅针对失败的运行。文档改动涉及 Windows 本地文件链接格式、按上一个 `v*` 基线比较发布、简化解耦理念、压缩规则并同步中文翻译，以及要求等待状态显示加载指示器。当天没有记录拉取请求、评审、issue、发布、星标、回复或讨论。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "096b310018c192b874d4923bafa57e94ecc40fc5bd8e195ffb06cd75207cee49"
+  "dataHash": "f4bf12d75319ac4e287cc83891078dcca029e534202c81c2ef2754bae4cdc080"
 }
