@@ -3,16 +3,41 @@
   "windowStart": "2026-12-28T00:00:00+08:00",
   "windowEnd": "2026-12-29T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-27T16:54:15.080Z",
-  "empty": true,
+  "generatedAt": "2026-12-27T18:51:08.594Z",
+  "empty": false,
   "totals": {
-    "commits": 0,
+    "commits": 1,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
-  "commits": [],
-  "automatedCommits": 0,
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "a4b252b4734dca89208a45a2294ff2b4fe9ca11c",
+          "message": "feat(release): authenticate npm publishing with OIDC trusted publishing",
+          "ts": "2026-12-27T17:34:36Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 0,
+      "own": true,
+      "messages": [],
+      "automated": 2,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
+    }
+  ],
+  "automatedCommits": 2,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -149,9 +174,20 @@
     }
   },
   "discussions": [],
-  "ai": null,
-  "aiProvider": null,
-  "aiModel": null,
+  "ai": {
+    "en": {
+      "headline": "1 own commit plus 2 automated commits on 2026-12-28",
+      "summary": "On 2026-12-28 the user made **1 own commit** in `sogeisetsu/dsh-openchamber-plugins`, a `feat(release)` change that authenticates npm publishing with OIDC trusted publishing. In `sogeisetsu/sogeisetsu`, 2 automated commits were created by `github-actions[bot]`. No pull requests, reviews, issues, releases, stars, replies, or discussions were recorded, and no collection section hit its cap.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "2026-12-28：1 次本人提交，另有 2 次自动提交",
+      "summary": "2026-12-28，用户在 `sogeisetsu/dsh-openchamber-plugins` 完成了 **1 次本人提交**，是一次 `feat(release)` 变更，通过 OIDC 可信发布为 npm 发布进行身份认证。在 `sogeisetsu/sogeisetsu` 中，`github-actions[bot]` 创建了 2 次自动提交。当天没有 pull request、评审、issue、发布、star、回复或讨论记录，各采集分区均未达到上限。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "be6513f23c97ade4f30aec18bbad9ac3dcb51d22a6f86bc44c24b47dafb56d3c"
+  "dataHash": "ed22cf12ec04025344a68130e485072a46b3bc1badda4819420211dafe3129bd"
 }
