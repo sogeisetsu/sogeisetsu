@@ -3,7 +3,7 @@
   "windowStart": "2026-12-27T00:00:00+08:00",
   "windowEnd": "2026-12-28T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-26T23:43:19.869Z",
+  "generatedAt": "2026-12-27T00:51:08.518Z",
   "empty": false,
   "totals": {
     "commits": 40,
@@ -235,13 +235,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 11,
+      "automated": 12,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 11,
+  "automatedCommits": 12,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -389,24 +389,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "40 own commits plus 11 automated across two plugin repos",
-      "summary": "On 2026-12-27, `sogeisetsu` made **40 own commits** across two repositories, with 11 additional automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 35 commits moved the plugins to DSH `0.4.0-rc.1`: README compatibility badges and notes were updated, top-level `engines.dsh` was declared as `>=0.4.0-rc.1` with patch version bumps, and the style-switcher received palette fixes and aligned previews and theme surfaces. The mermaid plugin was documented and bumped through 1.1.0, 1.1.1 and 1.1.2, including image preview takeover and opening normal images in the plain preview surface. In `sogeisetsu/subagent-preset-select`, 5 commits raised the minimum DSH version to `0.4.0-rc.1`, added a support badge, restored the DSH 0.4 lead preset and child state display, and released `v1.14.1`. No pull requests, issues, reviews or discussions were recorded.",
+      "headline": "40 own commits across two plugin repos plus 12 automated commits",
+      "summary": "The day's work centered on DSH 0.4.0-rc.1 compatibility. In `sogeisetsu/dsh-openchamber-plugins` the user made 35 own commits: README and compatibility notes were updated to 0.4.0-rc.1, top-level `engines.dsh` was declared as `>=0.4.0-rc.1` with patch version bumps, and the style-switcher got palette fixes plus aligned previews and theme surfaces. The mermaid plugin was documented and bumped through 1.1.0, 1.1.1 and 1.1.2, including a fix so normal images open in the plain preview surface. In `sogeisetsu/subagent-preset-select` 5 own commits raised the minimum DSH version to 0.4.0-rc.1, restored the DSH 0.4 lead preset and child state display, and shipped release **v1.14.1**. `sogeisetsu/sogeisetsu` received 12 automated commits by `github-actions[bot]`, bringing the day to **40 own commits** plus 12 automated ones. No pull requests, issues, reviews or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.1",
-          "summary": "Fixes the Lead preset failing to load under DSH `0.4.0-rc.1`: `lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control`, `tool-subagent` and `tool-subagent-fork` back to the top level, and restores the `standard` default for `tool-fs`. It also fixes the subagent preset display showing “not running” while subagents run, aggregating real states (running, failed, aborted, completed, not running) with counts and hover-card details, and adds a lightweight `presetSelectTurnOutcome` host projection plus a `zod` runtime dependency. The notes advise fully restarting DeepSeek Harness and opening a new Lead session after upgrading."
+          "summary": "Fixes the Lead preset failing to load under DSH 0.4.0-rc.1: `lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control`, `tool-subagent` and `tool-subagent-fork` to the top level, and restores the `standard` default for `tool-fs`. Subagent preset rows now aggregate real states (running, failed, aborted, completed, no run record) with counts, hover cards listing each subagent, and synced English and Chinese text. A new `presetSelectTurnOutcome` session projection records the last `turn/end` outcome and adds `zod` as a runtime dependency. Upgrading requires fully restarting DeepSeek Harness and opening a new Lead session."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 40 次，另有 11 次自动提交，涉及两个插件仓库",
-      "summary": "2026-12-27，`sogeisetsu` 在两个仓库共完成 **40 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生的 11 次自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 的 35 次提交将插件适配到 DSH `0.4.0-rc.1`：更新 README 兼容性徽章与说明，声明顶层 `engines.dsh` 为 `>=0.4.0-rc.1` 并提升补丁版本，style-switcher 修复调色板并对齐预览与主题表面。mermaid 插件文档与版本依次推进到 1.1.0、1.1.1 和 1.1.2，记录了图片预览接管以及普通图片在纯预览界面打开的行为。在 `sogeisetsu/subagent-preset-select` 的 5 次提交将最低 DSH 版本提升到 `0.4.0-rc.1`，添加支持徽章，恢复 DSH 0.4 的 lead 预设与子智能体状态显示，并发布 `v1.14.1`。当天没有 pull request、issue、review 或讨论记录。",
+      "headline": "两个插件仓库共 40 次本人提交，另有 12 次自动提交",
+      "summary": "当天工作集中在 DSH 0.4.0-rc.1 兼容性上。在 `sogeisetsu/dsh-openchamber-plugins` 中本人提交 35 次：README 与兼容性说明更新到 0.4.0-rc.1，顶层声明 `engines.dsh` 为 `>=0.4.0-rc.1` 并提升补丁版本，style-switcher 修复了调色板并对齐预览与主题表面。mermaid 插件文档与版本推进到 1.1.0、1.1.1 和 1.1.2，其中包含让普通图片在纯预览界面打开的修复。在 `sogeisetsu/subagent-preset-select` 中本人提交 5 次，将最低 DSH 版本提升到 0.4.0-rc.1，恢复 DSH 0.4 的 Lead 预设与子智能体状态显示，并发布 **v1.14.1**。`sogeisetsu/sogeisetsu` 收到 `github-actions[bot]` 的 12 次自动提交，全天共 **40 次本人提交**，另有 12 次自动提交。当天没有 pull request、issue、review 或讨论活动。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.1",
-          "summary": "修复 DSH `0.4.0-rc.1` 下 Lead 预设无法加载的问题：`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，将 `tool-subagent-control`、`tool-subagent` 和 `tool-subagent-fork` 放回顶层，并恢复 `tool-fs` 的 `standard` 默认。同时修复子智能体运行中却显示“未运行”的问题，按真实状态（运行中、失败、已中断、已完成、未运行）聚合数量并在悬浮卡列出详情，还新增 `presetSelectTurnOutcome` 宿主摘要投影和 `zod` 运行时依赖。说明建议升级后完全退出并重新打开 DeepSeek Harness，再新建 Lead 会话。"
+          "summary": "修复 DSH 0.4.0-rc.1 下 Lead 预设无法加载的问题：`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，把 `tool-subagent-control`、`tool-subagent`、`tool-subagent-fork` 放回顶层，并恢复 `tool-fs` 的 `standard` 默认。子智能体预设行改为按真实状态聚合（运行中、失败、已中断、已完成、尚无运行记录），显示各状态数量，悬浮卡逐条列出子智能体，中英文文案同步。新增 `presetSelectTurnOutcome` 会话投影记录最后一次 `turn/end` 结果，并加入 `zod` 运行时依赖。升级后需完全重启 DeepSeek Harness 并新开 Lead 会话。"
         }
       ]
     }
@@ -414,5 +414,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "6203196f7d746344045f5bce1ba5049788a7f3a5bb05da2571d3e07ea9e44cf3"
+  "dataHash": "b56ae89ee3b7ceccf0f313553adafcbed11673e7413bfb7dc7e520bedafbedf1"
 }
