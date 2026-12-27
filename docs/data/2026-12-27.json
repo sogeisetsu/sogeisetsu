@@ -3,10 +3,10 @@
   "windowStart": "2026-12-27T00:00:00+08:00",
   "windowEnd": "2026-12-28T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-27T06:51:11.621Z",
+  "generatedAt": "2026-12-27T08:51:14.432Z",
   "empty": false,
   "totals": {
-    "commits": 45,
+    "commits": 54,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,54 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 37,
+      "count": 46,
       "own": true,
       "messages": [
+        {
+          "sha": "16baf62b6161090350fd9886612a082d91c26a3f",
+          "message": "chore(ai-rename): release 0.2.14",
+          "ts": "2026-12-27T07:37:12Z"
+        },
+        {
+          "sha": "12cba39a2900854b951701d5b84ee9a72401f860",
+          "message": "docs(ai-rename): document in-progress turn sampling",
+          "ts": "2026-12-27T07:36:32Z"
+        },
+        {
+          "sha": "3e4b4b59ff760f1cd641dabca7924d0988d5dce6",
+          "message": "fix(ai-rename): include in-progress turns in title generation",
+          "ts": "2026-12-27T07:34:23Z"
+        },
+        {
+          "sha": "2e1430008261c12beee78a81814e594308daf6db",
+          "message": "docs(changelog): expand Unreleased update summaries",
+          "ts": "2026-12-27T07:21:37Z"
+        },
+        {
+          "sha": "bb6097a77374ffecdd9befa3d2506e3391e0e9eb",
+          "message": "docs(changelog): add overall update content column",
+          "ts": "2026-12-27T07:19:07Z"
+        },
+        {
+          "sha": "3fa73146fcf682a24261666f8beec121f4d27185",
+          "message": "docs(markdown-table): clarify line-break row scope and limits",
+          "ts": "2026-12-27T07:09:57Z"
+        },
+        {
+          "sha": "bd9a265eebbbaecb668abe6cc919533cc8a2a92c",
+          "message": "fix(markdown-table): restore exact rewritten cell text on cleanup",
+          "ts": "2026-12-27T07:09:52Z"
+        },
+        {
+          "sha": "be40cf677827ec742f128d335e975ad987c3f10a",
+          "message": "docs(markdown-table): document table-cell line breaks",
+          "ts": "2026-12-27T07:02:57Z"
+        },
+        {
+          "sha": "f1273bb277ed9965f457e5813eacb1bb20c206f4",
+          "message": "feat(markdown-table): render literal br tags in table cells",
+          "ts": "2026-12-27T07:02:51Z"
+        },
         {
           "sha": "27be9dc44302f466672aa1c812c5a23f1b044020",
           "message": "fix(style-switcher): keep Noto Sans SC as the IBM look's Chinese fallback",
@@ -260,13 +305,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 18,
+      "automated": 19,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 19,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -430,44 +475,44 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "45 own commits plus 18 automated; three subagent-preset-select releases",
-      "summary": "On 2026-12-27 the user made **45 own commits plus 18 automated commits** by `github-actions[bot]`, all in the `sogeisetsu/sogeisetsu` repository. In `sogeisetsu/dsh-openchamber-plugins` there were 37 own commits: style-switcher fixes keeping Noto Sans SC as the IBM look's Chinese fallback, softening the IBM light look and completing its Plex fonts, aligning previews and theme surfaces, plus README and metadata updates for DSH `0.4.0-rc.1` compatibility, a top-level `engines.dsh` declaration with patch version bumps, and mermaid documentation for 1.1.1 and 1.1.2. In `sogeisetsu/subagent-preset-select` there were 8 own commits: releases `1.14.1`, `2.0.0` and `2.0.1`, raising the minimum DSH version to `0.4.0-rc.1`, restoring the DSH 0.4 lead preset and child state display, renaming the Chinese README to `README-zh.md`, and adding the DSH `0.4.0-rc.1` support badge. Three releases were published from that repository: `v1.14.1`, `v2.0.0` and `v2.0.1`. No pull requests, reviews, issues, discussions or stars were recorded.",
+      "headline": "54 own commits plus 19 automated; three subagent-preset-select releases",
+      "summary": "On 2026-12-27 the user made **54 own commits** across two repositories, plus 19 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins` (46 commits), work covered `ai-rename` title generation now including in-progress turns, `markdown-table` rendering literal `br` tags in cells with restored exact cell text on cleanup, a Noto Sans SC fallback fix for the IBM look in `style-switcher`, changelog documentation, and the `0.2.14` release. In `sogeisetsu/subagent-preset-select` (8 commits), the user raised the minimum DSH version to `0.4.0-rc.1`, restored the DSH 0.4 lead preset and child state display, renamed the Chinese README to `README-zh.md`, and cut three releases: `v1.14.1`, `v2.0.0` and `v2.0.1`. No pull requests, reviews, issues or discussions were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.0.1",
-          "summary": "The npm package page README returns to English `README.md`, with the Chinese file renamed from `README.zh.md` to `README-zh.md` so npm 11 no longer picks the Chinese file as the first `README.*` match. The language switch link in `README.md` and the Chinese plugin detail in `locale/zh.json` were updated to point at `README-zh.md`, and `package.json` `files` still ships both READMEs. Presets, tools, UI text, package layout and the `engines.dsh` requirement are unchanged from 2.0.0."
+          "summary": "The Chinese README was renamed from `README.zh.md` to `README-zh.md` so npm 11's `README.*` matching selects the English `README.md` again, since 2.0.0's registry record had picked up the Chinese file. The language-switch link in `README.md` now points to `README-zh.md`, the Chinese plugin detail in `locale/zh.json` still points to the Chinese docs, and `package.json` `files` still ships both READMEs. Presets, tools, UI text, package layout and the `engines.dsh` requirement are unchanged from 2.0.0."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.0.0",
-          "summary": "The minimum supported DSH version is raised to `0.4.0-rc.1`: `engines.dsh` and the `@deepseek-ai/dsh-agent-preset` peer range move from `>=0.2.2-rc.5` to `>=0.4.0-rc.1`, still without an upper bound. This is because the 1.14.1 `lead` preset already uses the top-level `progress-updates` row from `@deepseek-ai/dsh-progress-updates`, which does not exist on older DSH registries and made the whole `lead` preset fail to load. `README.md` and `README.zh.md` gained a DSH support `0.4.0-rc.1` badge and updated minimum version text; presets, tools, UI text and the `lead-presets.json` / `subagent-only-presets.json` state files are unchanged from 1.14.1."
+          "summary": "The minimum supported DSH version was raised to `0.4.0-rc.1`: `engines.dsh` and the `@deepseek-ai/dsh-agent-preset` peer range moved from `>=0.2.2-rc.5` to `>=0.4.0-rc.1`, because the 1.14.1 `lead` preset already uses the top-level `progress-updates` row from `@deepseek-ai/dsh-progress-updates`, which older DSH registries lack. `README.md` and `README.zh.md` gained a DSH support `0.4.0-rc.1` badge and updated minimum version text. Preset declarations, tools, UI text, `lead-presets.json` and `subagent-only-presets.json` are otherwise identical to 1.14.1."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.1",
-          "summary": "Fixes Lead preset loading under DSH 0.4.0-rc.1: `lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control` / `tool-subagent` / `tool-subagent-fork` back to the top level, and restores `tool-fs` defaults so `apply_patch` is no longer disabled. Subagent preset rows now aggregate real states (running, failed, aborted, completed, not run with no run record), with running groups showing an in-progress icon and counts, hover cards listing each subagent's state and name, and matching English and Chinese text. A lightweight host summary projection `presetSelectTurnOutcome` is registered in `sessionProjections` to record the last `turn/end` outcome, adding a `zod` runtime dependency."
+          "summary": "`lead/preset.patch.yml` no longer mounts the removed `@deepseek-ai/dsh-workflow-ptc` and `@deepseek-ai/dsh-tool-workflow`, adds `progress-updates`, moves `tool-subagent-control`, `tool-subagent` and `tool-subagent-fork` back to the top level, and restores `tool-fs` defaults so `apply_patch` is no longer disabled. The subagent preset grouping now aggregates real states (running, failed, aborted, completed, not run), with running icons, per-state counts and per-subagent hover details. A new `presetSelectTurnOutcome` projection in `sessionProjections` records the last `turn/end` outcome and adds a `zod` runtime dependency."
         }
       ]
     },
     "zh": {
-      "headline": "45 次本人提交，另有 18 次自动提交；三个 subagent-preset-select 发布",
-      "summary": "2026-12-27 当天共有 **45 次本人提交，另有 18 次由 `github-actions[bot]` 自动提交**，自动提交全部位于 `sogeisetsu/sogeisetsu` 仓库。`sogeisetsu/dsh-openchamber-plugins` 有 37 次本人提交：style-switcher 保留 Noto Sans SC 作为 IBM 外观的中文回退字体、柔化 IBM 浅色外观并补全 Plex 字体、对齐预览与主题表面，同时更新 README 与元数据以适配 DSH `0.4.0-rc.1`，声明顶层 `engines.dsh` 并提升补丁版本，还更新了 mermaid 1.1.1 与 1.1.2 的文档。`sogeisetsu/subagent-preset-select` 有 8 次本人提交：发布 `1.14.1`、`2.0.0` 与 `2.0.1`，将最低 DSH 版本提升到 `0.4.0-rc.1`，恢复 DSH 0.4 的 lead 预设与子智能体状态显示，把中文 README 改名为 `README-zh.md`，并添加 DSH `0.4.0-rc.1` 支持徽章。该仓库当天发布了三个版本：`v1.14.1`、`v2.0.0` 与 `v2.0.1`。当天没有 pull request、review、issue、discussion 或 star 记录。",
+      "headline": "54 次本人提交，另有 19 次自动提交；subagent-preset-select 发布三版",
+      "summary": "2026-12-27，用户在两个仓库共完成 **54 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 自动提交 19 次。`sogeisetsu/dsh-openchamber-plugins` 的 46 次提交涉及 `ai-rename` 标题生成纳入进行中的轮次、`markdown-table` 在单元格中渲染字面 `br` 标签并在清理时恢复单元格原文、`style-switcher` 保留 Noto Sans SC 作为 IBM 风格的中文回退字体、更新 changelog 文档，以及发布 `0.2.14`。`sogeisetsu/subagent-preset-select` 的 8 次提交把最低 DSH 版本提升到 `0.4.0-rc.1`，恢复 DSH 0.4 的 lead 预设与子智能体状态显示，将中文 README 改名为 `README-zh.md`，并发布 `v1.14.1`、`v2.0.0` 和 `v2.0.1` 三个版本。当日没有 pull request、review、issue 或 discussion 记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.0.1",
-          "summary": "npm 包页的 README 改回英文 `README.md`，中文说明文件由 `README.zh.md` 改名为 `README-zh.md`，避免 npm 11 按 `README.*` 匹配时把中文文件选为第一个匹配项。`README.md` 顶部的语言切换链接与 `locale/zh.json` 中的中文插件详情同步指向 `README-zh.md`，`package.json` 的 `files` 仍包含两份 README。预设、工具、界面文案、安装包布局与 `engines.dsh` 要求均与 2.0.0 相同。"
+          "summary": "中文说明文件由 `README.zh.md` 改名为 `README-zh.md`，使 npm 11 的 `README.*` 匹配重新选中英文 `README.md`，因为 2.0.0 的 registry 记录此前取到了中文文件。`README.md` 顶部的语言切换链接改为指向 `README-zh.md`，`locale/zh.json` 的中文插件详情仍指向中文说明，`package.json` 的 `files` 仍包含两份 README。预设、工具、界面文案、安装包布局与 `engines.dsh` 要求均与 2.0.0 相同。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.0.0",
-          "summary": "最低支持的 DSH 版本提升到 `0.4.0-rc.1`：`engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` peer 范围由 `>=0.2.2-rc.5` 改为 `>=0.4.0-rc.1`，仍无上限。原因是 1.14.1 的 `lead` 预设已使用 DSH 0.4.0-rc.1 才提供的顶层 `progress-updates` 行（包 `@deepseek-ai/dsh-progress-updates`），旧版 DSH 的 registry 中没有该包，会导致整个 `lead` 预设加载失败。`README.md` 与 `README.zh.md` 新增 DSH support `0.4.0-rc.1` 徽章并同步最低版本说明；预设、工具、界面文案与 `lead-presets.json` / `subagent-only-presets.json` 状态文件均与 1.14.1 相同。"
+          "summary": "最低支持的 DSH 版本提升到 `0.4.0-rc.1`：`engines.dsh` 与 `@deepseek-ai/dsh-agent-preset` peer 范围由 `>=0.2.2-rc.5` 改为 `>=0.4.0-rc.1`，因为 1.14.1 的 `lead` 预设已使用来自 `@deepseek-ai/dsh-progress-updates` 的顶层 `progress-updates` 行，而旧版 DSH 的 registry 中没有该包。`README.md` 与 `README.zh.md` 新增 DSH 支持 `0.4.0-rc.1` 徽章并同步最低版本说明。预设声明、工具、界面文案、`lead-presets.json` 与 `subagent-only-presets.json` 其余部分与 1.14.1 相同。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v1.14.1",
-          "summary": "修复 DSH 0.4.0-rc.1 下 Lead 预设无法加载的问题：`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，把 `tool-subagent-control` / `tool-subagent` / `tool-subagent-fork` 放回顶层，并恢复 `tool-fs` 默认值，不再关闭 `apply_patch`。子智能体预设分组行改为按真实状态聚合（运行中、失败、已中断、已完成、未运行（尚无运行记录）），运行中的组显示进行中图标与数量，悬浮卡逐条列出每个子智能体的状态与名字，中英文文案同步。另在 `sessionProjections` 注册轻量 Host 摘要投影 `presetSelectTurnOutcome` 记录最后一次 `turn/end` 结果，并新增 `zod` 运行时依赖。"
+          "summary": "`lead/preset.patch.yml` 不再挂载已删除的 `@deepseek-ai/dsh-workflow-ptc` 与 `@deepseek-ai/dsh-tool-workflow`，补上 `progress-updates`，把 `tool-subagent-control`、`tool-subagent`、`tool-subagent-fork` 放回顶层，并恢复 `tool-fs` 默认值，不再关闭 `apply_patch`。子智能体预设分组改为按真实状态聚合（运行中、失败、已中断、已完成、未运行），显示进行中图标、各状态数量与逐条悬浮卡详情。`sessionProjections` 新增 `presetSelectTurnOutcome` 投影记录最后一次 `turn/end` 结果，并新增 `zod` 运行时依赖。"
         }
       ]
     }
@@ -475,5 +520,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "239ef754f349d1b3910e498e4d15c9a490f1eb35b1e24be28c3246ffcd496ed5"
+  "dataHash": "ec25fb8e67df338858ed024663c6289ed20fa4793e6279e6404cd83a03b2e5a8"
 }
