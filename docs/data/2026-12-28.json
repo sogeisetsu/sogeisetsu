@@ -3,10 +3,10 @@
   "windowStart": "2026-12-28T00:00:00+08:00",
   "windowEnd": "2026-12-29T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-27T22:51:20.533Z",
+  "generatedAt": "2026-12-27T23:59:14.874Z",
   "empty": false,
   "totals": {
-    "commits": 1,
+    "commits": 2,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,14 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 1,
+      "count": 2,
       "own": true,
       "messages": [
+        {
+          "sha": "de3fcd0b95141dd7f60d1ca2918678b6f5eb4d09",
+          "message": "docs(npm): record verified OIDC publish and remaining token cleanup",
+          "ts": "2026-12-27T23:32:32Z"
+        },
         {
           "sha": "a4b252b4734dca89208a45a2294ff2b4fe9ca11c",
           "message": "feat(release): authenticate npm publishing with OIDC trusted publishing",
@@ -31,13 +36,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 6,
+      "automated": 8,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 6,
+  "automatedCommits": 8,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -176,18 +181,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "1 own commit plus 6 automated commits on 2026-12-28",
-      "summary": "On 2026-12-28 the user made **1 own commit** in `sogeisetsu/dsh-openchamber-plugins`, a `feat(release)` change that authenticates npm publishing with OIDC trusted publishing. In `sogeisetsu/sogeisetsu`, 6 automated commits were made by `github-actions[bot]`. No pull requests, reviews, issues, releases, stars, replies, or discussions were recorded. The totals for the day are 1 commit, 0 pull requests, 0 issues, and 0 reviews. No section hit its collection cap, so the data is complete.",
+      "headline": "2 own commits plus 8 automated commits on 2026-12-28",
+      "summary": "Activity on 2026-12-28 centered on `sogeisetsu/dsh-openchamber-plugins`, where the user made **2 own commits** switching npm publishing to OIDC trusted publishing and documenting the verified publish along with the remaining token cleanup. In `sogeisetsu/sogeisetsu`, 8 automated commits were made by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded, and no section hit its collection cap.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "2026-12-28：1 次本人提交，另有 6 次自动提交",
-      "summary": "2026-12-28，用户在 `sogeisetsu/dsh-openchamber-plugins` 完成了 **1 次本人提交**，内容为 `feat(release)`，通过 OIDC trusted publishing 为 npm 发布做身份认证。在 `sogeisetsu/sogeisetsu` 中，`github-actions[bot]` 完成了 6 次自动提交。当天没有 pull request、review、issue、release、star、回复或讨论记录。当日总计为 1 次提交、0 个 pull request、0 个 issue、0 次 review。各板块均未触及采集上限，数据完整。",
+      "headline": "2026-12-28：2 次本人提交，另有 8 次自动提交",
+      "summary": "2026-12-28 的活动集中在 `sogeisetsu/dsh-openchamber-plugins`，用户在此完成 **2 次本人提交**，将 npm 发布改为使用 OIDC 可信发布，并记录了已验证的发布过程及剩余的 token 清理事项。在 `sogeisetsu/sogeisetsu` 中，`github-actions[bot]` 产生了 8 次自动提交。当日没有 pull request、issue、review、release 或 discussion 记录，各板块均未触及采集上限。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "97933371f6095b03fcecd211ba32270dc57132e5e78740946e68712d677f10a6"
+  "dataHash": "8853a3b298e6882ad0129a15a3d70c7b0b14ebadc2479181374c4d3655615d46"
 }
