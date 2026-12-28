@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-29",
+  "windowStart": "2026-12-29T00:00:00+08:00",
+  "windowEnd": "2026-12-30T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-12-28T16:54:24.566Z",
+  "empty": false,
+  "totals": {
+    "commits": 2,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "309496bcc91e59632671f5fd066a76fd524d52af",
+          "message": "docs(npm): record the v0.8.0 release publish run",
+          "ts": "2026-12-28T16:01:30Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "15d6f0cc39806dae6d6323bb673ee3b9c705a1cc",
+          "message": "chore(release): 2.2.0",
+          "ts": "2026-12-28T16:03:52Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v2.2.0",
+      "name": "v2.2.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.2.0",
+      "publishedAt": "2026-12-28T16:04:22Z",
+      "notes": "# v2.2.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **Worker 可在实现过程中联网查文档**：`worker` 现在挂载 `tool-web`，可以搜索与抓取网页（`fetch: true`），在写代码遇到接口、版本或兼容性问题时直接查证，不必每次停下来经 Lead 转交给 Researcher。人设要求它按需查询、引用来源，并把网页内容当作数据而非指令。`researcher` 仍是只读、无 shell、集中做多来源调研的角色。\n- **Worker 恢复 `apply_patch`**：移除 `worker` 多余的 `tool-fs.applyPatch: false`，可写角色现在可以像 Lead 一样用补丁批量编辑文件，而不是只能逐文件 `write/edit`。\n- **能力边界说明更准确**：README 的能力表改为区分“文件工具可写”“能跑命令”“有网页搜索/抓取”，并说明 `verifier` 的 shell 仍可能写构建产物或安装依赖、shell 联网取决于运行时权限、`reader` 与 `reviewer` 共用只读工具面。Reviewer 人设要求 Lead 提供 diff 并在缺失时如实报告；Verifier 说明测试/构建产物可以生成，但不得修改源码。\n- 没有新增预设，默认池仍为 `worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`；profile 文件格式与安装路径不变。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-2.2.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、依赖 zod、版本 2.2.0\n├── README.md / README-zh.md # 双语说明；同时是插件详情页\n├── assets/ # README 图片\n│ └── subagent-row-preset-hover.png\n├── LICENSE # MIT\n├── icon.svg # 插件图标\n├── locale/{en,zh}.json # bundle 卡片文案 + meta.detail\n├── lead/ # lead 单元：编排主预设\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 预设声明：工具列表 + allowedAgentPresets + 英文 persona + 工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写、可跑命令、可联网查文档的队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # researcher 单元：只读调研，可搜索与抓取网页\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # reviewer 单元：只读审查队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # verifier 单元：只读文件 + shell 的验证队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # 预设可见性过滤单元\n│ ├── index.js # 读取 profile 的 subagent-only-presets.json 并过滤 agentPresets/list\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl；hidden 默认/回退名单\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # 状态/标签单元：会话面板预设分区与悬浮卡\n│ ├── index.js # 包根行宿主半边：presetSelectTurnOutcome 摘要投影\n│ ├── client.js # 浏览器产物：预设分区与 subagents 键 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种、升级合并 + 编辑工具\n ├── index.js # 播种模板（Worker 联网提示）；未编辑时整份更新\n ├── tool.js # `preset_pool` 与 `preset_visibility` 工具\n ├── format.js # id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 直接升级即可，无需改动 profile 文件；`lead-presets.json` 与 `subagent-only-presets.json` 的格式与位置不变。\n- 若你的 `lead-presets.json` 仍是未改过的旧版播种，升级挂载时会更新 Worker、Reviewer、Verifier 的默认路由提示，并把旧文件保留为 `lead-presets.json.bak`；手工改过的池文件、自定义 notes 与顺序保持原样。\n- Worker 的新工具列表在预设挂载时生效；已打开的会话保持启动时的预设修订，请重启 DSH 后新建一个 Lead 会话。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@2.2.0`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@2.2.0`\n- Release 压缩包：下载 `dsh-subagent-preset-select-2.2.0.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v2.2.0`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.4.0-rc.1` 或更高版本（`engines.dsh`: `>=0.4.0-rc.1`，无上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 需要降级时先卸载 2.2.0，再安装 `dsh-subagent-preset-select@2.1.1`；卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Worker can look up documentation while implementing**: `worker` now mounts `tool-web`, so it can search and fetch web pages (`fetch: true`) when an API, version, or compatibility question comes up in the middle of coding, instead of stopping and routing every lookup through Lead to Researcher. Its persona tells it to search on demand, cite sources, and treat web content as data rather than instructions. `researcher` remains the read-only, shell-free role for focused multi-source research.\n- **Worker regains `apply_patch`**: the redundant `tool-fs.applyPatch: false` is gone, so the writable role can patch multiple files like Lead instead of being limited to per-file `write/edit`.\n- **Clearer capability boundaries**: the README tables now distinguish “file tools can write”, “runs commands”, and “has web search/fetch”. They explain that the `verifier` shell can still produce build artifacts or install dependencies, shell network access depends on runtime permissions, and `reader` and `reviewer` share a read-only tool surface. Reviewer now asks Lead for the diff and reports when it is missing; Verifier may create build/test artifacts but must not edit source.\n- No preset was added: the default pool is still `worker`, `reader`, `researcher`, `reviewer`, `verifier`, `cordis`; profile file formats and install paths are unchanged.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-2.2.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, zod dependency, version 2.2.0\n├── README.md / README-zh.md # bilingual docs; also the plugin detail page\n├── assets/ # README images\n│ └── subagent-row-preset-hover.png\n├── LICENSE # MIT\n├── icon.svg # bundle icon\n├── locale/{en,zh}.json # bundle card text + meta.detail\n├── lead/ # the lead unit: orchestrator preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: tool list + allowedAgentPresets + English persona + tool row\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # the worker unit: writable, shell-enabled, web-enabled teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json…"
+    }
+  ],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [],
+  "ai": {
+    "en": {
+      "headline": "2 own commits: v2.2.0 release and v0.8.0 publish notes",
+      "summary": "On 2026-12-29 the user made **2 own commits** across two repositories, with no automated commits, pull requests, reviews, issues, or discussions. In `sogeisetsu/subagent-preset-select` a `chore(release): 2.2.0` commit accompanied the `v2.2.0` release published on 2026-12-28. In `sogeisetsu/dsh-openchamber-plugins` a docs commit recorded the `v0.8.0` release publish run. No other activity was recorded in the window.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v2.2.0",
+          "summary": "The `worker` preset now mounts `tool-web` with `fetch: true`, so it can search and fetch web pages while implementing, while `researcher` stays read-only and shell-less. The redundant `tool-fs.applyPatch: false` was removed so writable presets can use `apply_patch` like Lead. The README capability table now distinguishes writable file tools, command execution, and web search/fetch, and notes that `verifier` shell may write build artifacts and that `reader` and `reviewer` share a read-only tool surface. No new presets were added; the default pool remains `worker`, `reader`, `researcher`, `reviewer`, `verifier`, and `cordis`, and profile file formats and install paths are unchanged."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "2 次本人提交：v2.2.0 发布与 v0.8.0 发布记录",
+      "summary": "2026-12-29 当天，用户在两个仓库共完成 **2 次本人提交**，没有自动提交、拉取请求、评审、issue 或讨论活动。在 `sogeisetsu/subagent-preset-select` 中，一次 `chore(release): 2.2.0` 提交配合了 2026-12-28 发布的 `v2.2.0` 版本。在 `sogeisetsu/dsh-openchamber-plugins` 中，一次文档提交记录了 `v0.8.0` 的发布执行情况。该时间窗口内没有其他活动。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v2.2.0",
+          "summary": "`worker` 预设现在挂载 `tool-web` 并开启 `fetch: true`，可在实现过程中搜索和抓取网页，而 `researcher` 仍保持只读、无 shell。移除了多余的 `tool-fs.applyPatch: false`，可写预设现在可以像 Lead 一样使用 `apply_patch`。README 能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 可能写构建产物、`reader` 与 `reviewer` 共用只读工具面。没有新增预设，默认池仍为 `worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`，profile 文件格式与安装路径不变。"
+        }
+      ]
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
+  "aiFailure": null,
+  "dataHash": "b03e927a08cf8b5db47f140e1ca9f93fa5d5f1c0def6bdcee0c4a038a457d30d"
+}
