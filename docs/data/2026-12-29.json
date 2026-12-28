@@ -3,7 +3,7 @@
   "windowStart": "2026-12-29T00:00:00+08:00",
   "windowEnd": "2026-12-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-28T18:51:11.303Z",
+  "generatedAt": "2026-12-28T19:09:52.603Z",
   "empty": false,
   "totals": {
     "commits": 2,
@@ -45,13 +45,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 2,
+      "automated": 4,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 2,
+  "automatedCommits": 4,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -199,24 +199,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "2 own commits plus 2 automated; v2.2.0 of subagent-preset-select released",
-      "summary": "On 2026-12-29 the user made **2 own commits** across two repositories, plus 2 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins` a docs commit recorded the publish run for the `v0.8.0` release. In `sogeisetsu/subagent-preset-select` a chore commit prepared the `2.2.0` release, which was published as `v2.2.0`. No pull requests, reviews, issues, discussions, stars or state changes were recorded in the window.",
+      "headline": "2 own commits plus 4 automated; v2.2.0 of subagent-preset-select released",
+      "summary": "On 2026-12-29 the user made **2 own commits** across two repositories, plus 4 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins` one commit recorded the npm publish run for the v0.8.0 release. In `sogeisetsu/subagent-preset-select` one commit was the `chore(release): 2.2.0` release commit. That repository published release `v2.2.0`, which gives `worker` the `tool-web` mount with web search and fetch, restores `apply_patch` for `worker`, and revises the README capability table. No pull requests, issues, reviews, discussions or replies were recorded.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.0",
-          "summary": "The `worker` preset now mounts `tool-web` with `fetch: true`, so it can search and fetch web pages during implementation instead of routing every lookup through the Lead to the Researcher. `worker` also regains `apply_patch` after the redundant `tool-fs.applyPatch: false` was removed, letting writable roles batch-edit files like the Lead. The README capability table now separates writable file tools, command execution and web search/fetch, and notes that `verifier` shell may write build artifacts or install dependencies, that shell networking depends on runtime permissions, and that `reader` and `reviewer` share a read-only tool surface. No new presets were added; the default pool remains `worker`, `reader`, `researcher`, `reviewer`, `verifier` and `cordis`, and the profile file format and install paths are unchanged."
+          "summary": "`worker` now mounts `tool-web` so it can search and fetch web pages (`fetch: true`) during implementation, with persona guidance to cite sources and treat page content as data. The redundant `tool-fs.applyPatch: false` was removed, restoring `apply_patch` for writable roles. The README capability table now separates writable file tools, command execution and web search/fetch, and notes that `verifier` shell may write build artifacts, that shell networking depends on runtime permissions, and that `reader` and `reviewer` share a read-only tool surface. No new presets were added and the profile file format and install paths are unchanged."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 2 次，另有 2 次自动提交；subagent-preset-select 发布 v2.2.0",
-      "summary": "2026-12-29，用户在两个仓库共完成 **2 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生的 2 次自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，一次文档提交记录了 `v0.8.0` 版本的发布运行情况。在 `sogeisetsu/subagent-preset-select` 中，一次 chore 提交为 `2.2.0` 版本做准备，该版本随后以 `v2.2.0` 发布。该时间窗口内没有 pull request、评审、issue、讨论、star 或状态变更记录。",
+      "headline": "本人提交 2 次，另有 4 次自动提交；subagent-preset-select 发布 v2.2.0",
+      "summary": "2026-12-29，用户在两个仓库共完成 **2 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生的 4 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 的一次提交记录了 v0.8.0 版本的 npm 发布运行。`sogeisetsu/subagent-preset-select` 的一次提交为 `chore(release): 2.2.0` 发布提交。该仓库发布了 `v2.2.0`，为 `worker` 挂载 `tool-web` 以支持网页搜索与抓取，恢复 `worker` 的 `apply_patch`，并修订了 README 能力表。当日没有 pull request、issue、review、讨论或回复记录。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.0",
-          "summary": "`worker` 预设现在挂载 `tool-web` 并启用 `fetch: true`，可在实现过程中直接搜索和抓取网页，不必每次经 Lead 转交给 Researcher。`worker` 还恢复了 `apply_patch`：移除了多余的 `tool-fs.applyPatch: false`，使可写角色能像 Lead 一样用补丁批量编辑文件。README 的能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 仍可能写构建产物或安装依赖、shell 联网取决于运行时权限，以及 `reader` 与 `reviewer` 共用只读工具面。本次没有新增预设，默认池仍为 `worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`，profile 文件格式与安装路径不变。"
+          "summary": "`worker` 现在挂载 `tool-web`，可在实现过程中搜索与抓取网页（`fetch: true`），人设要求其引用来源并把网页内容当作数据。移除了多余的 `tool-fs.applyPatch: false`，可写角色恢复 `apply_patch`。README 能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 可能写构建产物、shell 联网取决于运行时权限、`reader` 与 `reviewer` 共用只读工具面。未新增预设，profile 文件格式与安装路径不变。"
         }
       ]
     }
@@ -224,5 +224,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "cdee47a10bec46442c442ee1f1b0155053740709cd5b1342967241691e932601"
+  "dataHash": "392c81f49df2b764b1dbc7661d75b09148c3cb2fa733227c91b96274ab94a931"
 }
