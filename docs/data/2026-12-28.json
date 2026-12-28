@@ -3,15 +3,44 @@
   "windowStart": "2026-12-28T00:00:00+08:00",
   "windowEnd": "2026-12-29T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-28T12:51:09.812Z",
+  "generatedAt": "2026-12-28T14:51:13.209Z",
   "empty": false,
   "totals": {
-    "commits": 3,
+    "commits": 7,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "378ada94154db633a510d9bd2bca90ff3f205b22",
+          "message": "docs(knowledge): 目录章节补一级领域总览表",
+          "ts": "2026-12-28T14:33:44Z"
+        },
+        {
+          "sha": "a7a3b25673717ba82ad7d7cb5c09ccde096ecca0",
+          "message": "chore(knowledge): 重组为两级领域目录并同步全部链接与索引",
+          "ts": "2026-12-28T14:26:22Z"
+        },
+        {
+          "sha": "dda1a5fbe5540d36066be57422a4834d7a6668b9",
+          "message": "docs(knowledge): 以一手文献核实拉丁文与圣经两篇笔记",
+          "ts": "2026-12-28T14:16:17Z"
+        },
+        {
+          "sha": "04f79b8ba99b506c78fcc71d96d650234398d5ab",
+          "message": "docs(knowledge): 收录拉丁文礼仪语言与圣经语言作者查证",
+          "ts": "2026-12-28T13:59:27Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
       "count": 3,
@@ -41,13 +70,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 19,
+      "automated": 21,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 19,
+  "automatedCommits": 21,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -186,18 +215,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "3 own commits plus 19 automated in dsh-openchamber-plugins and sogeisetsu",
-      "summary": "Activity on 2026-12-28 centered on `sogeisetsu/dsh-openchamber-plugins`, where **3 own commits** landed. The work switched npm publishing to OIDC trusted publishing, then recorded the verified OIDC publish and the remaining token cleanup in the docs. A final docs commit synced the README install versions with the published bundles. In `sogeisetsu/sogeisetsu` there were no own commits, but 19 automated commits by `github-actions[bot]`. No pull requests, issues, reviews, releases, or discussions were recorded.",
+      "headline": "7 own commits across two repos plus 21 automated commits",
+      "summary": "On 2026-12-28 the user made **7 own commits** across two repositories, with no pull requests, issues, reviews, or releases. In `sogeisetsu/opencode-agent-sandbox`, 4 commits reorganized the knowledge directory into a two-level domain structure, synced all links and indexes, added a top-level domain overview table, and verified two notes on Latin and biblical languages against primary sources. In `sogeisetsu/dsh-openchamber-plugins`, 3 commits added OIDC trusted publishing for npm releases, recorded the verified OIDC publish and remaining token cleanup, and synced the README install versions with the published bundles. In `sogeisetsu/sogeisetsu`, 21 automated commits were made by `github-actions[bot]`. No discussions, replies, or state changes were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "dsh-openchamber-plugins 与 sogeisetsu 共 3 次本人提交，另有 19 次自动提交",
-      "summary": "2026-12-28 的活动集中在 `sogeisetsu/dsh-openchamber-plugins`，共有 **3 次本人提交**。这些提交把 npm 发布改为使用 OIDC 可信发布，随后在文档中记录了已验证的 OIDC 发布以及剩余的 token 清理事项。最后一次文档提交将 README 中的安装版本与已发布的 bundle 同步。`sogeisetsu/sogeisetsu` 没有本人提交，但有 19 次由 `github-actions[bot]` 完成的自动提交。当天没有 pull request、issue、review、release 或 discussion 记录。",
+      "headline": "两个仓库共 7 次本人提交，另有 21 次自动提交",
+      "summary": "2026-12-28，用户在两个仓库中共完成 **7 次本人提交**，当天没有 pull request、issue、review 或发布。在 `sogeisetsu/opencode-agent-sandbox` 中，4 次提交将知识目录重组为两级领域结构，同步了全部链接与索引，补充了一级领域总览表，并以一手文献核实了拉丁文与圣经语言两篇笔记。在 `sogeisetsu/dsh-openchamber-plugins` 中，3 次提交为 npm 发布接入 OIDC trusted publishing，记录了已验证的 OIDC 发布与剩余 token 清理事项，并将 README 中的安装版本与已发布的 bundle 同步。在 `sogeisetsu/sogeisetsu` 中，由 `github-actions[bot]` 完成了 21 次自动提交。当天没有讨论、回复或状态变更记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "4e86fb5733068617b0284257a7941c7f550ed946bf185df04c7436b60a2b8ee9"
+  "dataHash": "4c8f751200b5f574e3d3c50dbb135c137e38c96ffcc586eecbe8206db594fd19"
 }
