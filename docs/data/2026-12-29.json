@@ -3,20 +3,84 @@
   "windowStart": "2026-12-29T00:00:00+08:00",
   "windowEnd": "2026-12-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-29T14:51:27.453Z",
+  "generatedAt": "2026-12-29T16:51:03.133Z",
   "empty": false,
   "totals": {
-    "commits": 4,
+    "commits": 14,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
     {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "count": 2,
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 8,
       "own": true,
       "messages": [
+        {
+          "sha": "0dc17a178ccc0c257846a381b40363204789446f",
+          "message": "docs(npm): record the v0.8.1 release publish run",
+          "ts": "2026-12-29T15:57:30Z"
+        },
+        {
+          "sha": "8be929c012b4c1e22e19a4fca771c636aaf44f4b",
+          "message": "docs(changelog): cut v0.8.1 release entry",
+          "ts": "2026-12-29T15:37:17Z"
+        },
+        {
+          "sha": "02b743367cd46b31fd9f1ea6cfb6df016e6daf22",
+          "message": "chore(plugins): bound engines.dsh to 0.4.x and bump patch versions",
+          "ts": "2026-12-29T15:30:09Z"
+        },
+        {
+          "sha": "029271eeb0a973b2e5a164af89e8f9079f5df2af",
+          "message": "fix(install-review): resolve current DSH node executable",
+          "ts": "2026-12-29T15:21:28Z"
+        },
+        {
+          "sha": "c413cfd11fae6330edc0fb17235f64cdfd706ef0",
+          "message": "fix(verification-planning): use current enter_worktree tool",
+          "ts": "2026-12-29T15:20:51Z"
+        },
+        {
+          "sha": "af6f728a66911ba8f65cb09943b913e4648eb658",
+          "message": "fix(deepwork): drop removed workflow and worktree tool names",
+          "ts": "2026-12-29T15:20:34Z"
+        },
+        {
+          "sha": "72ae7e6f30c1d5d1f205e98b9192500b79b93a12",
+          "message": "fix(handoff-review): drop removed subagent cwd parameter",
+          "ts": "2026-12-29T15:20:16Z"
+        },
+        {
+          "sha": "309496bcc91e59632671f5fd066a76fd524d52af",
+          "message": "docs(npm): record the v0.8.0 release publish run",
+          "ts": "2026-12-28T16:01:30Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 5,
+      "own": true,
+      "messages": [
+        {
+          "sha": "90aefb63f4ba1b8ba68ff181f98ea2906863ccca",
+          "message": "chore(release): 2.2.1",
+          "ts": "2026-12-29T15:32:01Z"
+        },
+        {
+          "sha": "02f7708e7b9cf73de3aeeeb3bd9f61a611ca5c9c",
+          "message": "docs(dsh): record user-confirmed 0.4.0-rc.2 UI check",
+          "ts": "2026-12-29T15:28:03Z"
+        },
+        {
+          "sha": "fa7679ce7f8a4b5e6868f9d9a64575a72a38c28b",
+          "message": "docs(dsh): record 0.4.0-rc.2 compatibility audit",
+          "ts": "2026-12-29T15:25:48Z"
+        },
         {
           "sha": "27fb6305810c8c8ad81bebb77c801c762b733a01",
           "message": "fix(validate): fail fast when the project skill file is missing",
@@ -26,20 +90,6 @@
           "sha": "15d6f0cc39806dae6d6323bb673ee3b9c705a1cc",
           "message": "chore(release): 2.2.0",
           "ts": "2026-12-28T16:03:52Z"
-        }
-      ],
-      "automated": 0,
-      "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 1,
-      "own": true,
-      "messages": [
-        {
-          "sha": "309496bcc91e59632671f5fd066a76fd524d52af",
-          "message": "docs(npm): record the v0.8.0 release publish run",
-          "ts": "2026-12-28T16:01:30Z"
         }
       ],
       "automated": 0,
@@ -64,17 +114,33 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 18,
+      "automated": 20,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 20,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
   "releases": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "tag": "v0.8.1",
+      "name": "v0.8.1 — DSH 0.4.x compatibility and skill fixes",
+      "url": "https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.8.1",
+      "publishedAt": "2026-12-29T15:40:58Z",
+      "notes": "# v0.8.1 — DSH 0.4.x compatibility and skill fixes\n\n**English**\n\nThis is a compatibility and metadata patch release. No plugin runtime code\nchanged. Every bundle now declares its DSH requirement as `^0.4.0-rc.1` (the\n0.4.x line; checked against DSH 0.4.0-rc.2) instead of an open-ended\n`>=0.4.0-rc.1`, so a future breaking 0.5 release is not accepted automatically.\nREADME badges now read `0.4.x (>=0.4.0-rc.1)`.\n\nFour user-level skills receive fixes for the current DSH tool contracts:\n`handoff-review` drops the removed `subagent` `cwd` parameter, `deepwork` drops\nthe removed Workflow capability and uses the current `enter_worktree` tool,\n`verification-planning` uses `enter_worktree`, and `install-review` resolves the\ncurrent DSH Node executable without a hard-coded install path.\n\nHighlights:\n\n- `dsh-ai-rename` **0.2.15** — metadata refresh only; no runtime change.\n- `dsh-collapse-long-user-messages` **0.1.21** — metadata refresh only; no runtime change.\n- `dsh-composer-draft-refine` **0.5.5** — metadata refresh only; no runtime change.\n- `dsh-files-show-hidden` **0.2.2** — metadata refresh only; no runtime change.\n- `dsh-git-operations` **2.10.1** — metadata refresh only; no runtime change.\n- `dsh-large-text-paste` **0.4.15** — metadata refresh only; no runtime change.\n- `dsh-markdown-table-to-clipboard` **0.6.2** — metadata refresh only; no runtime change.\n- `@sogeisetsu/dsh-mermaid` **1.1.4** — metadata refresh only; no runtime change.\n- `dsh-model-favorites` **2.4.21** — metadata refresh only; no runtime change.\n- `dsh-selection-tools` **0.5.52** — metadata refresh only; no runtime change.\n- `dsh-style-switcher` **1.19.8** — metadata refresh only; no runtime change.\n- `dsh-summary-command` **2.1.10** — metadata refresh only; no runtime change.\n\nThirteen assets ship: one tarball per bundle plus `dsh-skills-0.8.1.tar.gz`.\n\n## Bundles in this release\n\n| Bundle | Version | What it does |\n| --- | --- | --- |\n| `dsh-ai-rename` | 0.2.15 | AI rename in the sidebar session menu; the title comes from recent turns. |\n| `dsh-collapse-long-user-messages` | 0.1.21 | Folds long user messages to a configurable number of lines, with an expand control. |\n| `dsh-composer-draft-refine` | 0.5.5 | Sparkle button beside the composer that rewrites your draft into a clearer prompt, with undo. |\n| `dsh-files-show-hidden` | 0.2.2 | Eye toggle on the files page header to show or hide dotfiles. |\n| `dsh-git-operations` | 2.10.1 | Git operations (clone/fetch/pull/push/local) on workspace-write permission only, with proxy-aware network hints/retries, plus usage-report and Windows workspace-write repair skills. |\n| `dsh-large-text-paste` | 0.4.15 | Turns large pasted text into a file attachment instead of filling the composer. |\n| `dsh-markdown-table-to-clipboard` | 0.6.2 | Table copy buttons in chat and the right-sidebar preview; an answer footer with exact turn duration, a clickable model/tool breakdown, and whole-answer image copy; and a General setting to hide like/dislike buttons. |\n| `@sogeisetsu/dsh-mermaid` | 1.1.4 | Renders Mermaid fences as diagrams plus a reusable zoom/copy preview for ordinary images, with right-click copy and SVG/PNG export. |\n| `dsh-model-favorites` | 2.4.21 | Model picker with row stars, favorites, provider groups and search. |\n| `dsh-selection-tools` | 0.5.52 | Quoted comments, word lookup and chunked/AI translation for selected text in chat and Markdown previews. |\n| `dsh-style-switcher` | 1.19.8 | Visual styles panel with curated looks and bundled fonts for five text roles. |\n| `dsh-summary-command` | 2.1.10 | `/summary` row in the slash menu that produces a hand-off-ready session summary. |\n\n## Install\n\nEvery bundle installs straight from npm. Replace `<profile>` with your DSH\nprofile name, then restart DSH once:\n\n```sh\ndsh plugin --profile <profile> add dsh-ai-rename@0.2.15\ndsh plugin --profile <profile> add dsh-collapse-long-user-messages@0.1.21\ndsh plugin --profile <profile> add dsh-composer-draft-refine@0.5.5\ndsh plugin --profile <profile> add dsh-files-show-hidden@0.2.2\ndsh plugin --profile <profile> add dsh-git-operations@2.10.1\ndsh plugin --profile <profile> add dsh-large-text-paste@0.4.15\ndsh plugin --profile <profile> add dsh-markdown-table-to-clipboard@0.6.2\ndsh plugin --profile <profile> add @sogeisetsu/dsh-mermaid@1.1.4\ndsh plugin --profile <profile> add dsh-model-favorites@2.4.21\ndsh plugin --profile <profile> add dsh-selection-tools@0.5.52\ndsh plugin --profile <profile> add dsh-style-switcher@1.19.8\ndsh plugin --profile <profile> add dsh-summary-command@2.1.10\n```\n\nPrefer an offline install? Download the `.tgz` asset for a bundle and pass its\npath to the same command:\n\n```sh\ndsh plugin --profile <profile> add <downloaded .tgz>\n```\n\nRequires DSH `^0.4.0-rc.1` (the 0.4.x line; checked against 0.4.0-rc.2).\n`dsh-git-operations` also registers the `git-usage-report` and\n`windows-workspace-write-repair` skills; see each bundle's README for settings\nand limits.\n\n## Skills\n\n`dsh-skills-0.8.1.tar.gz` contains the thirteen user-level skills under\n`skills/`. Extract it, copy the skill directories into `<dshHome>/skills/`, and\nopen a new session to refresh the skill catalog:\n\n```sh\ntar -xzf dsh-skills-0.8.1.tar.gz\n```\n\n- `reflect` — review recent work and turn repeated friction into the smallest reusable asset.\n- `grilling` — stress-test a plan or decision with a design-tree interview.\n- `install-review` — read-only pre-install PASS/WARN/BLOCK review of third-party skills, plugins, npm packages and tarballs.\n- `init` — scan a repository and create or improve its project-root `AGENTS.md`.\n- `catch-up` — orient after time away: git state, recent work and one substantive next step.\n- `verification-planning` — design a credible evidence path when existing checks cannot decide a change.\n- `simplify` — behaviour-preserving code cleanup, one verified change at a time.\n- `deepwork` — run large work in passes with lanes, focused checks and an independent review gate.…"
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v2.2.1",
+      "name": "v2.2.1",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.2.1",
+      "publishedAt": "2026-12-29T15:33:01Z",
+      "notes": "# v2.2.1\n\n## 中文\n\n### 这个版本在做什么\n\n- **记录 DSH `0.4.0-rc.2` 兼容性验证**：README 与插件详情页的 DSH 支持徽章更新为 `0.4.0-rc.1+`，并写明已在 `0.4.0-rc.1` 与 `0.4.0-rc.2` 验证；仓库验收报告补充了 rc.2 的审计条目（`0.4.0-rc.2` 没有改动本插件使用的 DSH 接口、内置 `standard` 预设行或 profile 文件格式）。\n- **rc.2 Desktop 界面复核通过**：完整重启后，Session 面板的「子智能体预设」分区、`subagents` 行悬浮卡预设行，以及新建会话与设置页的预设选择器隐藏效果均正常。\n- **无运行时变化**：没有修改插件代码、预设定义、工具列表、profile 文件格式或 `engines.dsh` 下限；从 `2.2.0` 升级无需改动配置。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-2.2.1.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、依赖 zod、版本 2.2.1\n├── README.md / README-zh.md # 双语说明；同时是插件详情页\n├── assets/ # README 图片（插件详情页在 README 旁解析并显示）\n│ └── subagent-row-preset-hover.png\n├── LICENSE # MIT\n├── icon.svg # 插件图标\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：编排主预设\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：工具列表 + allowedAgentPresets + 英文 persona + 池工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写、可跑命令、可联网查文档的队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # researcher 单元：只读调研，可搜索与抓取网页\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # reviewer 单元：只读审查队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # verifier 单元：只读文件 + shell 的验证队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # 预设可见性过滤单元\n│ ├── index.js # 读取 profile 的 subagent-only-presets.json 并过滤 agentPresets/list\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl；hidden 默认/回退名单\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # 状态/标签单元：会话面板预设分区与悬浮卡\n│ ├── index.js # 包根行宿主半边：presetSelectTurnOutcome 摘要投影\n│ ├── client.js # 浏览器产物：预设分区与 subagents 键 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种、升级合并 + 编辑工具\n ├── index.js # 首次挂载播种与升级判断\n ├── tool.js # `preset_pool` 与 `preset_visibility` 工具\n ├── format.js # id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 直接升级即可，无需改动 profile 文件；`lead-presets.json`、`subagent-only-presets.json` 的格式与位置不变。\n- 本版本不含插件代码、预设、工具或 UI 逻辑变更；从 `2.2.0` 升级后现有会话行为不变。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@2.2.1`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@2.2.1`\n- Release 压缩包：下载 `dsh-subagent-preset-select-2.2.1.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v2.2.1`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.4.0-rc.1` 或更高版本（`engines.dsh`: `>=0.4.0-rc.1`，无上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 需要降级时先卸载 2.2.1，再安装 `dsh-subagent-preset-select@2.2.0`；卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **Records DSH `0.4.0-rc.2` compatibility verification**: the README / plugin detail page badge moves to `0.4.0-rc.1+` and states verification on `0.4.0-rc.1` and `0.4.0-rc.2`; the repository verification report gains the rc.2 audit entry (`0.4.0-rc.2` did not change the DSH interfaces, shipped `standard` preset rows, or profile file formats this bundle uses).\n- **rc.2 Desktop UI re-check passed**: after a full restart, the Session panel's preset section, the `subagents` row hover-card preset line, and the new-session/Settings picker filtering all looked right.\n- **No runtime changes**: no plugin code, preset definition, tool list, profile format, or `engines.dsh` floor changes; upgrading from `2.2.0` needs no config edits.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-2.2.1.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, zod dependency, version 2.2.1\n├── README.md / README-zh.md # bilingual docs; also the plugin detail page\n├── assets/ # README images (the plugin detail page resolves them beside the README)\n│ └── subagent-row-preset-hover.png\n├── LICENSE # MIT\n├── icon.svg # bundle icon\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: orchestrator preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: tool list + allowedAgentPresets + English persona + pool tool row\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # the worker unit: writable, shell-enabled, web-enabled teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # the researcher unit: read-only research with web search and fetch\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # the reviewer unit: read-only review teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # the verifier unit: read-only files plus shell verification teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # preset visibility filter unit\n│ ├── index.js # reads profile subagent-only-presets.json and filters agentPresets/list\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl; hidden default/fallback list\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # state/label unit: Session panel preset section and hover cards\n│ ├── index.js # package-root host half: presetSelectTurnOutcome summary projection…"
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "tag": "v2.2.0",
@@ -218,24 +284,44 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "4 own commits plus 18 automated; v2.2.0 released",
-      "summary": "On 2026-12-29 the user made **4 own commits** across three repositories, plus 18 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/subagent-preset-select`, two commits fixed validation to fail fast when the project skill file is missing and prepared the 2.2.0 release, which was published as `v2.2.0`. In `sogeisetsu/dsh-openchamber-plugins`, one commit recorded the v0.8.0 release publish run in the npm documentation. In `sogeisetsu/opencode-agent-sandbox`, one commit added the DSH×Pi cross-host bridging research to the knowledge base. No pull requests, issues, reviews, or discussions were recorded.",
+      "headline": "14 own commits plus 20 automated; v0.8.1 and v2.2.1 released",
+      "summary": "The day's work centered on DSH 0.4.x compatibility. In `sogeisetsu/dsh-openchamber-plugins` the user made **8 own commits**, bounding `engines.dsh` to 0.4.x with patch bumps, fixing `install-review` to resolve the current DSH Node executable, switching `verification-planning` and `deepwork` to the current `enter_worktree` tool, dropping the removed `subagent` `cwd` parameter in `handoff-review`, and recording the `v0.8.0` and `v0.8.1` publish runs. `v0.8.1` was published, a metadata-only patch that declares `^0.4.0-rc.1` and ships 13 assets. In `sogeisetsu/subagent-preset-select` the user made 5 own commits: a `validate` fix that fails fast when the project skill file is missing, rc.2 compatibility audit and UI check notes, and the `2.2.0` and `2.2.1` releases. `v2.2.0` gave `worker` web search/fetch via `tool-web` and restored `apply_patch`; `v2.2.1` only recorded rc.2 verification. One commit in `sogeisetsu/opencode-agent-sandbox` added research notes on a DSH×Pi cross-host bridge. `sogeisetsu/sogeisetsu` received 20 automated commits by `github-actions[bot]`. No pull requests, reviews, issues or discussions were recorded.",
       "releaseNotes": [
+        {
+          "repo": "sogeisetsu/dsh-openchamber-plugins",
+          "tag": "v0.8.1",
+          "summary": "A compatibility and metadata patch with no plugin runtime code changes: every bundle now declares its DSH requirement as `^0.4.0-rc.1` instead of an open-ended `>=0.4.0-rc.1`, and README badges read `0.4.x (>=0.4.0-rc.1)`. Four user-level skills were fixed for current DSH tool contracts: `handoff-review` drops the removed `subagent` `cwd` parameter, `deepwork` drops the removed Workflow capability and uses `enter_worktree`, `verification-planning` uses `enter_worktree`, and `install-review` resolves the current DSH Node executable without a hard-coded install path. Twelve bundles received metadata-only version bumps, and thirteen assets ship, one tarball per bundle plus `dsh-skills-0.8.1.tar.gz`."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v2.2.1",
+          "summary": "This release records DSH `0.4.0-rc.2` compatibility verification: the README and plugin detail page badge moves to `0.4.0-rc.1+`, and the verification report gains an rc.2 audit entry noting that `0.4.0-rc.2` did not change the DSH interfaces, shipped `standard` preset rows, or profile file formats the bundle uses. The rc.2 Desktop UI re-check passed for the Session panel preset section, the `subagents` row hover-card preset line, and new-session/Settings picker filtering. There are no runtime changes, so upgrading from `2.2.0` needs no configuration edits."
+        },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.0",
-          "summary": "The `worker` preset now mounts `tool-web` with `fetch: true`, letting it search and fetch web pages during implementation, while `researcher` stays read-only with no shell. The redundant `tool-fs.applyPatch: false` was removed so `worker` can use `apply_patch` for batch edits. The README capability table now distinguishes writable file tools, command execution, and web search/fetch, and notes that `verifier`'s shell may write build artifacts or install dependencies and that `reader` and `reviewer` share a read-only tool surface. No new presets were added, and the profile file format and install paths are unchanged."
+          "summary": "`worker` now mounts `tool-web` with `fetch: true`, so it can search and fetch web pages while implementing instead of routing every lookup through the Lead to `researcher`. `worker` also regains `apply_patch` by removing the extra `tool-fs.applyPatch: false`, so it can batch-edit files like the Lead. The README capability table now separates writable file tools, command execution, and web search/fetch, and notes that `verifier` shell may write build artifacts or install dependencies while `reader` and `reviewer` share a read-only tool surface. No new presets were added and the profile file format and install paths are unchanged."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 4 次，另有 18 次自动提交；发布 v2.2.0",
-      "summary": "2026-12-29，用户在三个仓库中共有 **4 次本人提交**，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生的 18 次自动提交。在 `sogeisetsu/subagent-preset-select` 中，两次提交分别修复了项目 skill 文件缺失时校验应快速失败的问题，并准备了 2.2.0 发布，最终发布为 `v2.2.0`。在 `sogeisetsu/dsh-openchamber-plugins` 中，一次提交在 npm 文档里记录了 v0.8.0 的发布运行情况。在 `sogeisetsu/opencode-agent-sandbox` 中，一次提交将 DSH×Pi 跨宿主桥接方案调研收录进知识库。当天没有 pull request、issue、review 或 discussion 记录。",
+      "headline": "本人提交 14 次，另有 20 次自动提交；发布 v0.8.1 与 v2.2.1",
+      "summary": "当天工作集中在 DSH 0.4.x 兼容性上。在 `sogeisetsu/dsh-openchamber-plugins` 中，本人提交 **8 次**：把 `engines.dsh` 限定到 0.4.x 并提升补丁版本，修复 `install-review` 解析当前 DSH Node 可执行文件，让 `verification-planning` 与 `deepwork` 改用当前的 `enter_worktree` 工具，在 `handoff-review` 中移除已删除的 `subagent` `cwd` 参数，并记录了 `v0.8.0` 与 `v0.8.1` 的发布运行。随后发布了 `v0.8.1`，这是仅涉及元数据的补丁版本，声明 `^0.4.0-rc.1`，共 13 个附件。在 `sogeisetsu/subagent-preset-select` 中本人提交 5 次：`validate` 在项目 skill 文件缺失时快速失败，补充 rc.2 兼容性审计与界面复核记录，并发布 `2.2.0` 与 `2.2.1`。`v2.2.0` 为 `worker` 挂载 `tool-web` 以支持网页搜索与抓取，并恢复 `apply_patch`；`v2.2.1` 仅记录 rc.2 验证结果。`sogeisetsu/opencode-agent-sandbox` 有一次提交，收录了 DSH×Pi 跨宿主桥接方案调研。`sogeisetsu/sogeisetsu` 收到 `github-actions[bot]` 的 20 次自动提交。当天没有 pull request、评审、issue 或讨论记录。",
       "releaseNotes": [
+        {
+          "repo": "sogeisetsu/dsh-openchamber-plugins",
+          "tag": "v0.8.1",
+          "summary": "这是兼容性与元数据补丁版本，未改动插件运行时代码：每个 bundle 的 DSH 要求改为 `^0.4.0-rc.1`，不再使用无上限的 `>=0.4.0-rc.1`，README 徽章显示 `0.4.x (>=0.4.0-rc.1)`。四个用户级 skill 按当前 DSH 工具契约修复：`handoff-review` 移除已删除的 `subagent` `cwd` 参数，`deepwork` 移除已删除的 Workflow 能力并改用 `enter_worktree`，`verification-planning` 改用 `enter_worktree`，`install-review` 不再硬编码安装路径而是解析当前 DSH Node 可执行文件。十二个 bundle 仅做元数据版本提升，共发布 13 个附件，每个 bundle 一个 tarball 外加 `dsh-skills-0.8.1.tar.gz`。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v2.2.1",
+          "summary": "本版本记录 DSH `0.4.0-rc.2` 兼容性验证：README 与插件详情页徽章更新为 `0.4.0-rc.1+`，验收报告新增 rc.2 审计条目，说明 `0.4.0-rc.2` 未改动本插件使用的 DSH 接口、内置 `standard` 预设行或 profile 文件格式。rc.2 Desktop 界面复核通过，Session 面板预设分区、`subagents` 行悬浮卡预设行以及新建会话与设置页的预设选择器过滤均正常。本版本无运行时变化，从 `2.2.0` 升级无需改动配置。"
+        },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.0",
-          "summary": "`worker` 预设现在挂载 `tool-web` 并启用 `fetch: true`，可在实现过程中搜索和抓取网页，而 `researcher` 仍保持只读且无 shell。移除了多余的 `tool-fs.applyPatch: false`，使 `worker` 可以像 Lead 一样用 `apply_patch` 批量编辑文件。README 能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 仍可能写构建产物或安装依赖，`reader` 与 `reviewer` 共用只读工具面。没有新增预设，profile 文件格式与安装路径不变。"
+          "summary": "`worker` 现在挂载 `tool-web`（`fetch: true`），可在实现过程中搜索与抓取网页，不必每次经 Lead 转交 `researcher`。`worker` 还移除了多余的 `tool-fs.applyPatch: false`，恢复 `apply_patch`，可像 Lead 一样用补丁批量编辑文件。README 能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 可能写构建产物或安装依赖，`reader` 与 `reviewer` 共用只读工具面。没有新增预设，profile 文件格式与安装路径不变。"
         }
       ]
     }
@@ -243,5 +329,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "2e08a1ceaedc8a3f3940ad2e7e0f6238ee0a8e135e67dbfb2c166407acc97930"
+  "dataHash": "a9861c74a89d9812f5003dc56f7f710b01312e86f176abb7c411a3c13c74d07a"
 }

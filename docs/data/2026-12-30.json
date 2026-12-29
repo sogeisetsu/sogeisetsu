@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-30",
+  "windowStart": "2026-12-30T00:00:00+08:00",
+  "windowEnd": "2026-12-31T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-12-29T16:54:18.015Z",
+  "empty": false,
+  "totals": {
+    "commits": 9,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 6,
+      "own": true,
+      "messages": [
+        {
+          "sha": "522856ee19d61433c3b92f4c996e8aaf535d05b6",
+          "message": "docs(changelog): record user-level skill changes in releases",
+          "ts": "2026-12-29T16:35:18Z"
+        },
+        {
+          "sha": "abd1bc54ceedb815ce75fadd3ba1ee74ce5d3729",
+          "message": "docs(todo): record bundled skill description follow-up",
+          "ts": "2026-12-29T16:31:02Z"
+        },
+        {
+          "sha": "7a1f9c5dcb80b8cad2c6d7207b3f1a879ee7dd58",
+          "message": "fix(skills): trim verification-planning description below catalog limit",
+          "ts": "2026-12-29T16:27:19Z"
+        },
+        {
+          "sha": "65d08e4cb11db0e47423d561bee1781d4714fd79",
+          "message": "fix(skills): shorten plugin-name-audit description below catalog limit",
+          "ts": "2026-12-29T16:23:33Z"
+        },
+        {
+          "sha": "909ff6fa5eeda5f8c34e92b372251df69fd05de3",
+          "message": "feat(skills): add project dsh-upgrade-audit skill",
+          "ts": "2026-12-29T16:17:16Z"
+        },
+        {
+          "sha": "dc1d0a72c8c8340f1a2c6610ef519f32d51725b0",
+          "message": "docs(agents): delete temporary files once they are no longer needed",
+          "ts": "2026-12-29T16:09:17Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "c2c941fc25de85a1605940eb920de24e823331ec",
+          "message": "docs(agents): add DSH update compatibility checklist",
+          "ts": "2026-12-29T16:30:04Z"
+        },
+        {
+          "sha": "bbae7799983322f4708359178f77a8eff3fc7f08",
+          "message": "docs(changelog): record ImgBot image optimization",
+          "ts": "2026-12-29T16:13:48Z"
+        },
+        {
+          "sha": "3944459bb2ca3edb0b6079a8f9db10308d827e52",
+          "message": "docs(agents): require deleting temporary files when done",
+          "ts": "2026-12-29T16:11:00Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [],
+  "ai": {
+    "en": {
+      "headline": "9 own commits across two repos, no PRs, issues, or releases",
+      "summary": "On 2026-12-30 the user made **9 own commits** across two repositories, with no automated commits, pull requests, issues, reviews, or releases. In `sogeisetsu/dsh-openchamber-plugins` there were 6 commits: a new `dsh-upgrade-audit` project skill was added, the `verification-planning` and `plugin-name-audit` skill descriptions were shortened to stay under the catalog limit, and the changelog and todo were updated to record user-level skill changes and a bundled skill description follow-up. An agents note was also changed to delete temporary files once they are no longer needed. In `sogeisetsu/subagent-preset-select` there were 3 commits, all documentation: a DSH update compatibility checklist was added to the agents notes, the changelog recorded ImgBot image optimization, and the agents guidance now requires deleting temporary files when done.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "两个仓库共 9 次本人提交，无 PR、issue 或发布",
+      "summary": "2026-12-30 当天，用户共完成 **9 次本人提交**，分布在两个仓库，没有自动提交，也没有 PR、issue、评审或发布。`sogeisetsu/dsh-openchamber-plugins` 有 6 次提交：新增了 `dsh-upgrade-audit` 项目级 skill，将 `verification-planning` 和 `plugin-name-audit` 的 skill 描述缩短到目录限制以内，并在 changelog 和 todo 中记录了用户级 skill 变更及内置 skill 描述的后续事项。agents 说明也做了调整，要求临时文件用完后即删除。`sogeisetsu/subagent-preset-select` 有 3 次提交，均为文档类：在 agents 说明中新增 DSH 更新兼容性检查清单，在 changelog 中记录 ImgBot 图片优化，并要求完成后删除临时文件。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "opencode-go-deepseek",
+  "aiModel": "deepseek-v4.1-flash",
+  "aiFailure": null,
+  "dataHash": "67be932bea3fa3684f063a09721891f1526fbb950ca9a9df32591d4cdb13b933"
+}
