@@ -8,8 +8,8 @@ _Updated automatically: 2026-12-29_
 <details><summary>🔨 Owned repos</summary>
 
 - 📝 Pushed 613 commits to `sogeisetsu/dsh-openchamber-plugins`
-- 📝 Pushed 122 commits to `sogeisetsu/subagent-preset-select`
-- 📝 Pushed 27 commits to `sogeisetsu/opencode-agent-sandbox`
+- 📝 Pushed 124 commits to `sogeisetsu/subagent-preset-select`
+- 📝 Pushed 28 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 8 commits to `sogeisetsu/sogeisetsu`
 - 📦 Released [v2.2.0](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.2.0) in `sogeisetsu/subagent-preset-select`
 - 📦 Released [v0.8.0](https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.8.0) in `sogeisetsu/dsh-openchamber-plugins`
