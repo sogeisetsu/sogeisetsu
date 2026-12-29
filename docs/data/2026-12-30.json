@@ -3,7 +3,7 @@
   "windowStart": "2026-12-30T00:00:00+08:00",
   "windowEnd": "2026-12-31T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-29T16:54:18.015Z",
+  "generatedAt": "2026-12-29T18:51:12.459Z",
   "empty": false,
   "totals": {
     "commits": 9,
@@ -74,9 +74,19 @@
       ],
       "automated": 0,
       "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 0,
+      "own": true,
+      "messages": [],
+      "automated": 2,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
     }
   ],
-  "automatedCommits": 0,
+  "automatedCommits": 2,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -215,18 +225,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "9 own commits across two repos, no PRs, issues, or releases",
-      "summary": "On 2026-12-30 the user made **9 own commits** across two repositories, with no automated commits, pull requests, issues, reviews, or releases. In `sogeisetsu/dsh-openchamber-plugins` there were 6 commits: a new `dsh-upgrade-audit` project skill was added, the `verification-planning` and `plugin-name-audit` skill descriptions were shortened to stay under the catalog limit, and the changelog and todo were updated to record user-level skill changes and a bundled skill description follow-up. An agents note was also changed to delete temporary files once they are no longer needed. In `sogeisetsu/subagent-preset-select` there were 3 commits, all documentation: a DSH update compatibility checklist was added to the agents notes, the changelog recorded ImgBot image optimization, and the agents guidance now requires deleting temporary files when done.",
+      "headline": "9 own commits across two repos plus 2 automated commits",
+      "summary": "On 2026-12-30 the user made **9 own commits** across two repositories, with no pull requests, issues, reviews, or releases. In `sogeisetsu/dsh-openchamber-plugins` there were 6 commits: a new project skill `dsh-upgrade-audit` was added, the descriptions of the verification-planning and plugin-name-audit skills were trimmed below the catalog limit, and the changelog, todo list, and agent guidance were updated, including a rule to delete temporary files once they are no longer needed. In `sogeisetsu/subagent-preset-select` there were 3 commits, all documentation: an added DSH update compatibility checklist, a changelog entry recording ImgBot image optimization, and a requirement to delete temporary files when done. Separately, `sogeisetsu/sogeisetsu` received 2 automated commits by `github-actions[bot]`.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "两个仓库共 9 次本人提交，无 PR、issue 或发布",
-      "summary": "2026-12-30 当天，用户共完成 **9 次本人提交**，分布在两个仓库，没有自动提交，也没有 PR、issue、评审或发布。`sogeisetsu/dsh-openchamber-plugins` 有 6 次提交：新增了 `dsh-upgrade-audit` 项目级 skill，将 `verification-planning` 和 `plugin-name-audit` 的 skill 描述缩短到目录限制以内，并在 changelog 和 todo 中记录了用户级 skill 变更及内置 skill 描述的后续事项。agents 说明也做了调整，要求临时文件用完后即删除。`sogeisetsu/subagent-preset-select` 有 3 次提交，均为文档类：在 agents 说明中新增 DSH 更新兼容性检查清单，在 changelog 中记录 ImgBot 图片优化，并要求完成后删除临时文件。",
+      "headline": "两个仓库共 9 次本人提交，另有 2 次自动提交",
+      "summary": "2026-12-30，用户共完成 **9 次本人提交**，分布在两个仓库，当天没有 pull request、issue、review 或发布。`sogeisetsu/dsh-openchamber-plugins` 有 6 次提交：新增项目级技能 `dsh-upgrade-audit`，将 verification-planning 与 plugin-name-audit 两个技能的描述精简到目录长度限制以内，并更新了 changelog、todo 与 agent 指引，其中包括不再需要时删除临时文件的规则。`sogeisetsu/subagent-preset-select` 有 3 次提交，均为文档改动：新增 DSH 更新兼容性检查清单、在 changelog 中记录 ImgBot 图片优化，以及要求完成后删除临时文件。此外，`sogeisetsu/sogeisetsu` 收到 `github-actions[bot]` 的 2 次自动提交。",
       "releaseNotes": []
     }
   },
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "67be932bea3fa3684f063a09721891f1526fbb950ca9a9df32591d4cdb13b933"
+  "dataHash": "8dc0f33c8f368d0d583ad92bc91dbec86891b1d1481e6cd6adc1fc7e53ea762e"
 }
