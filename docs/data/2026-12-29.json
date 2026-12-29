@@ -3,7 +3,7 @@
   "windowStart": "2026-12-29T00:00:00+08:00",
   "windowEnd": "2026-12-30T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-29T08:51:12.869Z",
+  "generatedAt": "2026-12-29T10:51:10.318Z",
   "empty": false,
   "totals": {
     "commits": 2,
@@ -45,13 +45,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 14,
+      "automated": 15,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 14,
+  "automatedCommits": 15,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -199,24 +199,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "2 own commits plus 14 automated; v2.2.0 released",
-      "summary": "On 2026-12-29 the user made **2 own commits** across two repositories. In `sogeisetsu/dsh-openchamber-plugins` one commit recorded the v0.8.0 release publish run in the npm docs, and in `sogeisetsu/subagent-preset-select` one commit was the `chore(release): 2.2.0` release commit. Separately, `sogeisetsu/sogeisetsu` received 14 automated commits by `github-actions[bot]`. The `v2.2.0` release of `sogeisetsu/subagent-preset-select` was published, adding `tool-web` to the `worker` preset so it can search and fetch web pages, restoring `apply_patch` for `worker`, and clarifying the capability table in the README. No pull requests, reviews, issues, or discussions were recorded.",
+      "headline": "2 own commits plus 15 automated; v2.2.0 released for subagent-preset-select",
+      "summary": "The day's activity was limited to commits and one release: **2 own commits** across two repositories, plus 15 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, one commit recorded the v0.8.0 npm release publish run. In `sogeisetsu/subagent-preset-select`, one commit was the release commit for `v2.2.0`. That release was published on 2026-12-28T16:04:22Z and its notes describe giving `worker` the `tool-web` capability for web search and fetch, restoring `apply_patch` for `worker`, and clarifying the capability table in the README. The notes also state that no presets were added and the default pool remains `worker`, `reader`, `researcher`, `reviewer`, `verifier`, and `cordis`. No pull requests, issues, reviews, discussions, or stars were recorded, and no section was truncated.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.0",
-          "summary": "The `worker` preset now mounts `tool-web` with `fetch: true`, letting it search and fetch web pages while writing code; the persona requires citing sources and treating page content as data rather than instructions. `worker` regains `apply_patch` after removing the `tool-fs.applyPatch: false` setting, so it can batch-edit files like Lead. The README capability table now distinguishes writable file tools, command execution, and web search/fetch, and notes that `verifier`'s shell may write build artifacts or install dependencies, that shell networking depends on runtime permissions, and that `reader` and `reviewer` share a read-only tool surface. No new presets were added; the default pool remains `worker`, `reader`, `researcher`, `reviewer`, `verifier`, and `cordis`, and the profile file format and install paths are unchanged."
+          "summary": "The `worker` preset now mounts `tool-web` so it can search and fetch web pages (`fetch: true`) during implementation, while `researcher` remains read-only with no shell. The redundant `tool-fs.applyPatch: false` was removed from `worker`, restoring patch-based batch editing. The README capability table now distinguishes writable file tools, command execution, and web search/fetch, and notes that `verifier`'s shell may write build artifacts or install dependencies. No presets were added; the default pool stays `worker`, `reader`, `researcher`, `reviewer`, `verifier`, and `cordis`, and profile file formats and install paths are unchanged."
         }
       ]
     },
     "zh": {
-      "headline": "本人提交 2 次，另有 14 次自动提交；发布 v2.2.0",
-      "summary": "2026-12-29，用户共完成 **2 次本人提交**，分布在两个仓库。`sogeisetsu/dsh-openchamber-plugins` 的一次提交在 npm 文档中记录了 v0.8.0 的发布运行；`sogeisetsu/subagent-preset-select` 的一次提交为 `chore(release): 2.2.0` 发布提交。此外，`sogeisetsu/sogeisetsu` 收到 `github-actions[bot]` 的 14 次自动提交。`sogeisetsu/subagent-preset-select` 发布了 `v2.2.0`，为 `worker` 预设挂载 `tool-web` 以便搜索和抓取网页，恢复 `worker` 的 `apply_patch`，并更新了 README 的能力表。当天没有 pull request、review、issue 或 discussion 记录。",
+      "headline": "本人提交 2 次，另有 15 次自动提交；subagent-preset-select 发布 v2.2.0",
+      "summary": "当天活动仅涉及提交与一次发布：**2 次本人提交**分布在两个仓库，另有 `github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生的 15 次自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，一次提交记录了 v0.8.0 的 npm 发布运行。在 `sogeisetsu/subagent-preset-select` 中，一次提交是 `v2.2.0` 的发布提交。该版本于 2026-12-28T16:04:22Z 发布，说明中写到为 `worker` 挂载 `tool-web` 以支持网页搜索与抓取、恢复 `worker` 的 `apply_patch`，并更新 README 的能力表。说明还指出未新增预设，默认池仍为 `worker`、`reader`、`researcher`、`reviewer`、`verifier` 和 `cordis`。当天没有 pull request、issue、review、discussion 或 star 记录，各分区均未被截断。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.0",
-          "summary": "`worker` 预设现在挂载 `tool-web`（`fetch: true`），可在写代码时搜索与抓取网页；人设要求引用来源，并把网页内容当作数据而非指令。移除 `tool-fs.applyPatch: false` 后，`worker` 恢复 `apply_patch`，可像 Lead 一样用补丁批量编辑文件。README 能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 可能写构建产物或安装依赖、shell 联网取决于运行时权限、`reader` 与 `reviewer` 共用只读工具面。没有新增预设，默认池仍为 `worker`、`reader`、`researcher`、`reviewer`、`verifier`、`cordis`，profile 文件格式与安装路径不变。"
+          "summary": "`worker` 预设现在挂载 `tool-web`，可在实现过程中搜索与抓取网页（`fetch: true`），而 `researcher` 仍为只读且无 shell。移除了 `worker` 上多余的 `tool-fs.applyPatch: false`，恢复基于补丁的批量编辑。README 能力表改为区分文件工具可写、能跑命令、有网页搜索/抓取，并说明 `verifier` 的 shell 可能写入构建产物或安装依赖。未新增预设，默认池仍为 `worker`、`reader`、`researcher`、`reviewer`、`verifier` 和 `cordis`，profile 文件格式与安装路径不变。"
         }
       ]
     }
@@ -224,5 +224,5 @@
   "aiProvider": "opencode-go-deepseek",
   "aiModel": "deepseek-v4.1-flash",
   "aiFailure": null,
-  "dataHash": "750696b38e1da9e439d83851da68d9ac634c942da18b8471a8da7f58b67f12fd"
+  "dataHash": "5f7b51414b98d79e73894f8ea61fb9a2a16da7cc78f3e34ea1b0f4668931ef67"
 }
