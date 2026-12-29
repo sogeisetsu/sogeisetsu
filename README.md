@@ -3,20 +3,20 @@
 ![GitHub activity over the last 30 days](./assets/30-day-activity.svg)
 
 <!--START:activity-->
-_Updated automatically: 2026-12-29_
+_Updated automatically: 2026-12-30_
 
 <details><summary>🔨 Owned repos</summary>
 
-- 📝 Pushed 613 commits to `sogeisetsu/dsh-openchamber-plugins`
-- 📝 Pushed 124 commits to `sogeisetsu/subagent-preset-select`
-- 📝 Pushed 28 commits to `sogeisetsu/opencode-agent-sandbox`
+- 📝 Pushed 633 commits to `sogeisetsu/dsh-openchamber-plugins`
+- 📝 Pushed 134 commits to `sogeisetsu/subagent-preset-select`
+- 📝 Pushed 26 commits to `sogeisetsu/opencode-agent-sandbox`
 - 📝 Pushed 8 commits to `sogeisetsu/sogeisetsu`
+- 📦 Released [v0.8.1](https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.8.1) in `sogeisetsu/dsh-openchamber-plugins`
+- 📦 Released [v2.2.1](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.2.1) in `sogeisetsu/subagent-preset-select`
 - 📦 Released [v2.2.0](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.2.0) in `sogeisetsu/subagent-preset-select`
 - 📦 Released [v0.8.0](https://github.com/sogeisetsu/dsh-openchamber-plugins/releases/tag/v0.8.0) in `sogeisetsu/dsh-openchamber-plugins`
 - 📦 Released [v2.1.1](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.1.1) in `sogeisetsu/subagent-preset-select`
 - 📦 Released [v2.1.0](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.1.0) in `sogeisetsu/subagent-preset-select`
-- 📦 Released [v2.0.1](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.0.1) in `sogeisetsu/subagent-preset-select`
-- 📦 Released [v2.0.0](https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.0.0) in `sogeisetsu/subagent-preset-select`
 
 </details>
 
