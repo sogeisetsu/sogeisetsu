@@ -21,6 +21,7 @@
 import { sanitizeReason } from './lib/ai/prose.mjs';
 import { hasVisibleActivity } from '../lib/domain.mjs';
 import {
+  NOTES_SCRIPT,
   SEP,
   TOGGLE_SCRIPT,
   esc,
@@ -452,6 +453,11 @@ function releasesSection(items, ai) {
           `<span class="notes-toggle notes-close">${i18n('Collapse', '收起')}</span>` +
           `</summary>` +
           `<div class="release-notes">${mdBlockToHtml(full)}</div>` +
+          `<div class="notes-actions">` +
+          `<button type="button" class="notes-toggle notes-collapse" data-notes-collapse>` +
+          `${i18n('Collapse', '收起')}` +
+          `</button>` +
+          `</div>` +
           `</details>`
         : '';
       const title = String(it.name || '').trim() ? it.name : it.tag || UNTITLED();
@@ -724,7 +730,7 @@ export function renderReportPage({ data, ai } = {}) {
 
   const body =
     `<div class="wrap">\n${parts.join('\n')}\n</div>\n` +
-    `<script>${TOGGLE_SCRIPT}</script>`;
+    `<script>${TOGGLE_SCRIPT}${NOTES_SCRIPT}</script>`;
 
   const title = `GitHub activity · ${date || 'daily report'}`;
   return htmlDoc({ title, body, assetPrefix: '../' });

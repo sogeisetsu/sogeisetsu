@@ -277,21 +277,36 @@ html[data-lang="zh"] .chip{font-size:.76rem;letter-spacing:0}
   padding:.22em .6em;border-radius:9px;
 }
 /* Release notes: 默认收起（原生 <details>，无脚本），summary 里是两行纯文本摘录 +
-   展开开关；展开后是完整 body。以前用 12 行 line-clamp，长 notes 的后文永远看不到。 */
+   右侧的胶囊「展开全文」按钮；展开后是完整 body，summary 只剩「收起」按钮。
+   展开后的正文底部还有一个「收起」按钮（NOTES_SCRIPT 给 <html> 加
+   notes-collapsible 才出现，无脚本时隐藏、顶部 summary 照常可用），
+   长 notes 读到底不必滚回顶部。 */
 .release-notes-more{margin:12px 0 0}
 .release-notes-more>summary{
   cursor:pointer;list-style:none;
-  font-size:.9rem;color:var(--on-surface-variant);overflow-wrap:anywhere;
+  display:flex;flex-direction:column;align-items:flex-end;gap:8px;
+  font-size:.9rem;line-height:1.55;color:var(--on-surface-variant);overflow-wrap:anywhere;
 }
 .release-notes-more>summary::-webkit-details-marker{display:none}
 .release-notes-more>summary::marker{content:""}
-.notes-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.notes-toggle{display:block;margin-top:6px;font-size:.82rem;font-weight:650;color:var(--primary)}
+.notes-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;width:100%}
+.notes-toggle{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:4px 12px;border:0;border-radius:999px;
+  background:var(--secondary-container);color:var(--on-secondary-container);
+  font-family:inherit;font-size:.8rem;font-weight:650;line-height:1.4;
+  cursor:pointer;
+}
+.notes-toggle::after{content:"▾";font-size:.72em;line-height:1}
 .notes-toggle:hover{text-decoration:underline;text-underline-offset:2px}
+.notes-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .notes-close{display:none}
 .release-notes-more[open]>summary .notes-open{display:none}
-.release-notes-more[open]>summary .notes-close{display:block}
+.release-notes-more[open]>summary .notes-close{display:inline-flex}
 .release-notes-more[open]>summary .notes-preview{display:none}
+.notes-close::after,.notes-collapse::after{content:"▴"}
+.notes-actions{display:none;margin:10px 0 0;text-align:right}
+.notes-collapsible .release-notes-more[open] .notes-actions{display:block}
 .release-notes{
   margin:8px 0 0;font-size:.9rem;color:var(--on-surface-variant);
   overflow-wrap:anywhere;
