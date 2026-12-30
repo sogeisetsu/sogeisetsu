@@ -274,6 +274,20 @@ export const TOGGLE_SCRIPT =
   "set(b.getAttribute('data-set-lang'));});" +
   "sync(document.documentElement.getAttribute('data-lang')||'en');})();";
 
+/**
+ * Release notes 展开后底部的「收起」按钮（渐进增强）：
+ * 原生 <details> 的 summary 永远在正文上方，长 notes 读到底想收起只能滚回顶部。
+ * 脚本给 <html> 加 notes-collapsible，CSS 才显示底部按钮；没有脚本时该按钮
+ * 保持隐藏，顶部的 summary（展开/收起）照常工作。
+ */
+export const NOTES_SCRIPT =
+  "(function(){var r=document.documentElement;" +
+  "r.classList.add('notes-collapsible');" +
+  "document.addEventListener('click',function(ev){var t=ev.target;" +
+  "var b=(t&&t.closest)?t.closest('[data-notes-collapse]'):null;if(!b)return;" +
+  "var d=b.closest('details');if(!d)return;ev.preventDefault();d.open=false;" +
+  "var s=d.querySelector('summary');if(s&&s.focus)s.focus();});})();";
+
 export function htmlDoc({ title, body, assetPrefix = '', extraCss = '' }) {
   return `<!doctype html>
 <html lang="en" data-lang="en">

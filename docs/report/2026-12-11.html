@@ -248,21 +248,36 @@ html[data-lang="zh"] .chip{font-size:.76rem;letter-spacing:0}
   padding:.22em .6em;border-radius:9px;
 }
 /* Release notes: 默认收起（原生 <details>，无脚本），summary 里是两行纯文本摘录 +
-   展开开关；展开后是完整 body。以前用 12 行 line-clamp，长 notes 的后文永远看不到。 */
+   右侧的胶囊「展开全文」按钮；展开后是完整 body，summary 只剩「收起」按钮。
+   展开后的正文底部还有一个「收起」按钮（NOTES_SCRIPT 给 <html> 加
+   notes-collapsible 才出现，无脚本时隐藏、顶部 summary 照常可用），
+   长 notes 读到底不必滚回顶部。 */
 .release-notes-more{margin:12px 0 0}
 .release-notes-more>summary{
   cursor:pointer;list-style:none;
-  font-size:.9rem;color:var(--on-surface-variant);overflow-wrap:anywhere;
+  display:flex;flex-direction:column;align-items:flex-end;gap:8px;
+  font-size:.9rem;line-height:1.55;color:var(--on-surface-variant);overflow-wrap:anywhere;
 }
 .release-notes-more>summary::-webkit-details-marker{display:none}
 .release-notes-more>summary::marker{content:""}
-.notes-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.notes-toggle{display:block;margin-top:6px;font-size:.82rem;font-weight:650;color:var(--primary)}
+.notes-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;width:100%}
+.notes-toggle{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:4px 12px;border:0;border-radius:999px;
+  background:var(--secondary-container);color:var(--on-secondary-container);
+  font-family:inherit;font-size:.8rem;font-weight:650;line-height:1.4;
+  cursor:pointer;
+}
+.notes-toggle::after{content:"▾";font-size:.72em;line-height:1}
 .notes-toggle:hover{text-decoration:underline;text-underline-offset:2px}
+.notes-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .notes-close{display:none}
 .release-notes-more[open]>summary .notes-open{display:none}
-.release-notes-more[open]>summary .notes-close{display:block}
+.release-notes-more[open]>summary .notes-close{display:inline-flex}
 .release-notes-more[open]>summary .notes-preview{display:none}
+.notes-close::after,.notes-collapse::after{content:"▴"}
+.notes-actions{display:none;margin:10px 0 0;text-align:right}
+.notes-collapsible .release-notes-more[open] .notes-actions{display:block}
 .release-notes{
   margin:8px 0 0;font-size:.9rem;color:var(--on-surface-variant);
   overflow-wrap:anywhere;
@@ -506,9 +521,9 @@ html[data-lang="zh"] .chip{font-size:.76rem;letter-spacing:0}
  ├── format.js # shared id/note normalization rules
  ├── cordis.patch.yml # profileDir: !!js baseUrl
  ├── icon.svg
- └── locale/{en,zh}.json</code></pre><h5>Upgrade notes</h5><ul><li>This is a MINOR upgrade: no configuration has to change, and an existing <code>lead-presets.json</code> is kept as is.</li><li>After upgrading, <strong>reload the bundle (toggle it in Plugins) or restart DSH</strong> and start a <strong>new conversation</strong> (with Lead) so <code>preset_pool</code> appears in the agent&apos;s toolset.</li><li>Ask the agent to change the pool directly; it will tell you to reload and start a new conversation after writing.</li></ul><h5>Install</h5><p><strong>Install through the DeepSeek Harness UI (recommended):</strong></p><ol><li>Open <strong>Plugins</strong>, click <strong>Add plugin</strong>, paste <code>dsh-subagent-preset-select</code> or the GitHub repository address.</li><li>Confirm and enable it.</li><li>Choose <strong>Lead</strong> in <strong>Settings → Agent preset</strong> and start a new conversation.</li></ol><p>Other paths: <code>dsh plugin --profile desktop add dsh-subagent-preset-select</code> (add <code>@&lt;version&gt;</code> to pin), the <code>dsh-subagent-preset-select-1.8.0.tgz</code> tarball, or the Git address with <code>#v1.8.0</code>.</p><h5>Requirements</h5><ul><li>DSH <code>0.2.2-rc.5</code> or newer (<code>engines.dsh</code>: <code>&gt;=0.2.2-rc.5</code>, no upper bound).…</li></ul></div></details><p class="ai-note"><span class="ai-tag">AI</span> <span class="i18n" data-lang="en">The Lead preset gained a <code>preset_pool</code> tool with <code>list</code> and <code>set</code> actions, allowing the agent to inspect the child-preset pool or replace it entirely, including removing omitted IDs. The tool operates on <code>&lt;profile&gt;/lead-presets.json</code> from the Host process, leaves the seed sidecar unchanged so later upgrades do not overwrite user-owned state, and tells the user to reload the bundle or restart DSH and open a new conversation. A new <code>scripts/validate-pool-tool.cjs</code> check, runnable through <code>npm run validate:pool-tool</code> and included in <code>npm run validate</code>, covers registration, three <code>list</code> sources, <code>set</code> add/remove/normalization, and five invalid payloads that leave the file untouched; both tool schemas are validated with DSH&apos;s <code>assertSupportedJsonSchema</code>.</span><span class="i18n" data-lang="zh">Lead 预设新增 <code>preset_pool</code> 工具，提供 <code>list</code> 和 <code>set</code> 操作，允许智能体查看子智能体池或整份替换，包括删除未列出的 ID。该工具在 Host 进程中操作 <code>&lt;profile&gt;/lead-presets.json</code>，保持种子旁文件不变，使后续升级不会覆盖用户自有状态，并提示用户重载 bundle 或重启 DSH 后新开会话。新增 <code>scripts/validate-pool-tool.cjs</code> 校验脚本，可通过 <code>npm run validate:pool-tool</code> 运行并包含在 <code>npm run validate</code> 中，覆盖注册形态、三种 <code>list</code> 来源、<code>set</code> 的增删与归一化，以及五种不会改动文件的非法输入；两个工具 schema 均使用 DSH 的 <code>assertSupportedJsonSchema</code> 校验。</span></p></li></ul></section>
+ └── locale/{en,zh}.json</code></pre><h5>Upgrade notes</h5><ul><li>This is a MINOR upgrade: no configuration has to change, and an existing <code>lead-presets.json</code> is kept as is.</li><li>After upgrading, <strong>reload the bundle (toggle it in Plugins) or restart DSH</strong> and start a <strong>new conversation</strong> (with Lead) so <code>preset_pool</code> appears in the agent&apos;s toolset.</li><li>Ask the agent to change the pool directly; it will tell you to reload and start a new conversation after writing.</li></ul><h5>Install</h5><p><strong>Install through the DeepSeek Harness UI (recommended):</strong></p><ol><li>Open <strong>Plugins</strong>, click <strong>Add plugin</strong>, paste <code>dsh-subagent-preset-select</code> or the GitHub repository address.</li><li>Confirm and enable it.</li><li>Choose <strong>Lead</strong> in <strong>Settings → Agent preset</strong> and start a new conversation.</li></ol><p>Other paths: <code>dsh plugin --profile desktop add dsh-subagent-preset-select</code> (add <code>@&lt;version&gt;</code> to pin), the <code>dsh-subagent-preset-select-1.8.0.tgz</code> tarball, or the Git address with <code>#v1.8.0</code>.</p><h5>Requirements</h5><ul><li>DSH <code>0.2.2-rc.5</code> or newer (<code>engines.dsh</code>: <code>&gt;=0.2.2-rc.5</code>, no upper bound).…</li></ul></div><div class="notes-actions"><button type="button" class="notes-toggle notes-collapse" data-notes-collapse><span class="i18n" data-lang="en">Collapse</span><span class="i18n" data-lang="zh">收起</span></button></div></details><p class="ai-note"><span class="ai-tag">AI</span> <span class="i18n" data-lang="en">The Lead preset gained a <code>preset_pool</code> tool with <code>list</code> and <code>set</code> actions, allowing the agent to inspect the child-preset pool or replace it entirely, including removing omitted IDs. The tool operates on <code>&lt;profile&gt;/lead-presets.json</code> from the Host process, leaves the seed sidecar unchanged so later upgrades do not overwrite user-owned state, and tells the user to reload the bundle or restart DSH and open a new conversation. A new <code>scripts/validate-pool-tool.cjs</code> check, runnable through <code>npm run validate:pool-tool</code> and included in <code>npm run validate</code>, covers registration, three <code>list</code> sources, <code>set</code> add/remove/normalization, and five invalid payloads that leave the file untouched; both tool schemas are validated with DSH&apos;s <code>assertSupportedJsonSchema</code>.</span><span class="i18n" data-lang="zh">Lead 预设新增 <code>preset_pool</code> 工具，提供 <code>list</code> 和 <code>set</code> 操作，允许智能体查看子智能体池或整份替换，包括删除未列出的 ID。该工具在 Host 进程中操作 <code>&lt;profile&gt;/lead-presets.json</code>，保持种子旁文件不变，使后续升级不会覆盖用户自有状态，并提示用户重载 bundle 或重启 DSH 后新开会话。新增 <code>scripts/validate-pool-tool.cjs</code> 校验脚本，可通过 <code>npm run validate:pool-tool</code> 运行并包含在 <code>npm run validate</code> 中，覆盖注册形态、三种 <code>list</code> 来源、<code>set</code> 的增删与归一化，以及五种不会改动文件的非法输入；两个工具 schema 均使用 DSH 的 <code>assertSupportedJsonSchema</code> 校验。</span></p></li></ul></section>
 <footer class="foot"><span><span class="i18n" data-lang="en">Data from public GitHub activity; commit counts exclude merge commits.</span><span class="i18n" data-lang="zh">数据来自 GitHub 公开活动；提交统计不含合并提交。</span></span><span class="foot-gen"><span class="i18n" data-lang="en">Generated</span><span class="i18n" data-lang="zh">生成于</span> <time datetime="2026-12-12T12:51:01.784Z">2026-12-12 20:51 · UTC+8</time></span></footer>
 </div>
-<script>(function(){function sync(l){var a=document.querySelectorAll('[data-set-lang]');for(var i=0;i<a.length;i++){a[i].setAttribute('aria-pressed',a[i].getAttribute('data-set-lang')===l?'true':'false');}}function set(l){if(l!=='en'&&l!=='zh')return;var e=document.documentElement;e.setAttribute('data-lang',l);e.lang=(l==='zh')?'zh-CN':'en';try{localStorage.setItem('gh-report-lang',l);}catch(err){}sync(l);}document.addEventListener('click',function(ev){var t=ev.target;var b=(t&&t.closest)?t.closest('[data-set-lang]'):null;if(!b)return;set(b.getAttribute('data-set-lang'));});sync(document.documentElement.getAttribute('data-lang')||'en');})();</script>
+<script>(function(){function sync(l){var a=document.querySelectorAll('[data-set-lang]');for(var i=0;i<a.length;i++){a[i].setAttribute('aria-pressed',a[i].getAttribute('data-set-lang')===l?'true':'false');}}function set(l){if(l!=='en'&&l!=='zh')return;var e=document.documentElement;e.setAttribute('data-lang',l);e.lang=(l==='zh')?'zh-CN':'en';try{localStorage.setItem('gh-report-lang',l);}catch(err){}sync(l);}document.addEventListener('click',function(ev){var t=ev.target;var b=(t&&t.closest)?t.closest('[data-set-lang]'):null;if(!b)return;set(b.getAttribute('data-set-lang'));});sync(document.documentElement.getAttribute('data-lang')||'en');})();(function(){var r=document.documentElement;r.classList.add('notes-collapsible');document.addEventListener('click',function(ev){var t=ev.target;var b=(t&&t.closest)?t.closest('[data-notes-collapse]'):null;if(!b)return;var d=b.closest('details');if(!d)return;ev.preventDefault();d.open=false;var s=d.querySelector('summary');if(s&&s.focus)s.focus();});})();</script>
 </body>
 </html>

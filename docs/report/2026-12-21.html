@@ -248,21 +248,36 @@ html[data-lang="zh"] .chip{font-size:.76rem;letter-spacing:0}
   padding:.22em .6em;border-radius:9px;
 }
 /* Release notes: 默认收起（原生 <details>，无脚本），summary 里是两行纯文本摘录 +
-   展开开关；展开后是完整 body。以前用 12 行 line-clamp，长 notes 的后文永远看不到。 */
+   右侧的胶囊「展开全文」按钮；展开后是完整 body，summary 只剩「收起」按钮。
+   展开后的正文底部还有一个「收起」按钮（NOTES_SCRIPT 给 <html> 加
+   notes-collapsible 才出现，无脚本时隐藏、顶部 summary 照常可用），
+   长 notes 读到底不必滚回顶部。 */
 .release-notes-more{margin:12px 0 0}
 .release-notes-more>summary{
   cursor:pointer;list-style:none;
-  font-size:.9rem;color:var(--on-surface-variant);overflow-wrap:anywhere;
+  display:flex;flex-direction:column;align-items:flex-end;gap:8px;
+  font-size:.9rem;line-height:1.55;color:var(--on-surface-variant);overflow-wrap:anywhere;
 }
 .release-notes-more>summary::-webkit-details-marker{display:none}
 .release-notes-more>summary::marker{content:""}
-.notes-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.notes-toggle{display:block;margin-top:6px;font-size:.82rem;font-weight:650;color:var(--primary)}
+.notes-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;width:100%}
+.notes-toggle{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:4px 12px;border:0;border-radius:999px;
+  background:var(--secondary-container);color:var(--on-secondary-container);
+  font-family:inherit;font-size:.8rem;font-weight:650;line-height:1.4;
+  cursor:pointer;
+}
+.notes-toggle::after{content:"▾";font-size:.72em;line-height:1}
 .notes-toggle:hover{text-decoration:underline;text-underline-offset:2px}
+.notes-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .notes-close{display:none}
 .release-notes-more[open]>summary .notes-open{display:none}
-.release-notes-more[open]>summary .notes-close{display:block}
+.release-notes-more[open]>summary .notes-close{display:inline-flex}
 .release-notes-more[open]>summary .notes-preview{display:none}
+.notes-close::after,.notes-collapse::after{content:"▴"}
+.notes-actions{display:none;margin:10px 0 0;text-align:right}
+.notes-collapsible .release-notes-more[open] .notes-actions{display:block}
 .release-notes{
   margin:8px 0 0;font-size:.9rem;color:var(--on-surface-variant);
   overflow-wrap:anywhere;
@@ -462,6 +477,6 @@ html[data-lang="zh"] .chip{font-size:.76rem;letter-spacing:0}
 <section class="card"><header class="sec-head"><span class="sec-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.6"/><path d="M2 12h6.4M15.6 12H22"/></svg></span><h2 class="sec-title"><span class="i18n" data-lang="en">Commits</span><span class="i18n" data-lang="zh">提交</span></h2><span class="pill">3</span></header><ul class="list"><li class="row-block"><div class="row"><div class="row-lead"><span class="row-name">sogeisetsu/dsh-openchamber-plugins</span><span class="chip chip-own"><span class="i18n" data-lang="en">Owned</span><span class="i18n" data-lang="zh">自有</span></span></div><span class="row-count"><span class="num">3</span><span class="unit"><span class="i18n" data-lang="en">commits</span><span class="i18n" data-lang="zh">次提交</span></span></span></div><ul class="commit-msgs"><li class="commit-msg">fix(style-switcher): prepend custom fonts to the active look chain (1.18.5)</li><li class="commit-msg">feat(style-switcher): replace TeX Gyre Heros with Nimbus Sans L (1.18.3)</li><li class="commit-msg">feat(style-switcher): per-look font stacks, remote fonts and 1.18.2 font updates</li></ul></li><li class="row-block"><div class="row"><div class="row-lead"><span class="row-name">sogeisetsu/sogeisetsu</span><span class="chip chip-own"><span class="i18n" data-lang="en">Owned</span><span class="i18n" data-lang="zh">自有</span></span></div></div><p class="commit-auto"><span class="i18n" data-lang="en">26 automated commits by @github-actions[bot] · not counted in the total</span><span class="i18n" data-lang="zh">26 次自动提交，由 @github-actions[bot] 发起 · 不计入总提交数</span></p></li></ul></section>
 <footer class="foot"><span><span class="i18n" data-lang="en">Data from public GitHub activity; commit counts exclude merge commits.</span><span class="i18n" data-lang="zh">数据来自 GitHub 公开活动；提交统计不含合并提交。</span></span><span class="foot-gen"><span class="i18n" data-lang="en">Generated</span><span class="i18n" data-lang="zh">生成于</span> <time datetime="2026-12-21T23:04:32.958Z">2026-12-22 07:04 · UTC+8</time></span></footer>
 </div>
-<script>(function(){function sync(l){var a=document.querySelectorAll('[data-set-lang]');for(var i=0;i<a.length;i++){a[i].setAttribute('aria-pressed',a[i].getAttribute('data-set-lang')===l?'true':'false');}}function set(l){if(l!=='en'&&l!=='zh')return;var e=document.documentElement;e.setAttribute('data-lang',l);e.lang=(l==='zh')?'zh-CN':'en';try{localStorage.setItem('gh-report-lang',l);}catch(err){}sync(l);}document.addEventListener('click',function(ev){var t=ev.target;var b=(t&&t.closest)?t.closest('[data-set-lang]'):null;if(!b)return;set(b.getAttribute('data-set-lang'));});sync(document.documentElement.getAttribute('data-lang')||'en');})();</script>
+<script>(function(){function sync(l){var a=document.querySelectorAll('[data-set-lang]');for(var i=0;i<a.length;i++){a[i].setAttribute('aria-pressed',a[i].getAttribute('data-set-lang')===l?'true':'false');}}function set(l){if(l!=='en'&&l!=='zh')return;var e=document.documentElement;e.setAttribute('data-lang',l);e.lang=(l==='zh')?'zh-CN':'en';try{localStorage.setItem('gh-report-lang',l);}catch(err){}sync(l);}document.addEventListener('click',function(ev){var t=ev.target;var b=(t&&t.closest)?t.closest('[data-set-lang]'):null;if(!b)return;set(b.getAttribute('data-set-lang'));});sync(document.documentElement.getAttribute('data-lang')||'en');})();(function(){var r=document.documentElement;r.classList.add('notes-collapsible');document.addEventListener('click',function(ev){var t=ev.target;var b=(t&&t.closest)?t.closest('[data-notes-collapse]'):null;if(!b)return;var d=b.closest('details');if(!d)return;ev.preventDefault();d.open=false;var s=d.querySelector('summary');if(s&&s.focus)s.focus();});})();</script>
 </body>
 </html>
