@@ -3,15 +3,94 @@
   "windowStart": "2026-12-31T00:00:00+08:00",
   "windowEnd": "2027-01-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-30T16:51:19.121Z",
+  "generatedAt": "2026-12-30T17:48:22.557Z",
   "empty": false,
   "totals": {
-    "commits": 2,
+    "commits": 16,
     "prs": 0,
     "issues": 0,
     "reviews": 0
   },
   "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 14,
+      "own": true,
+      "messages": [
+        {
+          "sha": "b721e0a508e5a78a7acc200c20c88acb89ef6e30",
+          "message": "docs(plugin-docs): add Overview images to READMEs and per-plugin homepages",
+          "ts": "2026-12-30T17:27:46Z"
+        },
+        {
+          "sha": "650aee0a56c46f9399245518d19fa9945ed72220",
+          "message": "docs(git-operations): shorten the plugin description",
+          "ts": "2026-12-30T17:26:21Z"
+        },
+        {
+          "sha": "221e4da7e44f04e8dcb9c68eb84fa8f99f0989f2",
+          "message": "docs(git-operations): lead the plugin description with the escalation benefit",
+          "ts": "2026-12-30T17:21:37Z"
+        },
+        {
+          "sha": "024f1d7fa0bfa5c1468556bfb6961ebc8b6abd0a",
+          "message": "docs(git-operations): show the no-repeated-escalation outcome in the overview",
+          "ts": "2026-12-30T17:18:29Z"
+        },
+        {
+          "sha": "dedb03e238e918df3b6d34268eb999009674573a",
+          "message": "docs(plugin-docs): replace screenshots with bilingual Overview images",
+          "ts": "2026-12-30T17:11:52Z"
+        },
+        {
+          "sha": "4e034cedffaa6e90856a22fd1911beb77e2306af",
+          "message": "docs(files-show-hidden): merge before/after screenshots into labelled comparisons",
+          "ts": "2026-12-30T16:44:56Z"
+        },
+        {
+          "sha": "cc48909913e1bb70f384a90795b58ceb80807c8e",
+          "message": "docs(plugin-docs): add Mermaid and table-copy screenshots",
+          "ts": "2026-12-30T16:42:12Z"
+        },
+        {
+          "sha": "656ef7b8e99ad3db5a0b39848e8f2e56f7ef981f",
+          "message": "docs(plugin-docs): add files, styles, and model-picker screenshots",
+          "ts": "2026-12-30T16:40:24Z"
+        },
+        {
+          "sha": "3fc9944e0cb063fab3304f94a59689ec13e7d17b",
+          "message": "docs(plugin-docs): add Detail screenshots and validate packaged images",
+          "ts": "2026-12-30T16:31:34Z"
+        },
+        {
+          "sha": "e17f76e8f76e858bc07ad2eb6d5b1c284ff08a39",
+          "message": "chore(plugin-docs): bump patch versions and record the docs change",
+          "ts": "2026-12-30T16:08:05Z"
+        },
+        {
+          "sha": "43d9aa8829777379e32d7b55cf21cda7907c0c28",
+          "message": "docs(plugin-docs): cover third-party license wording",
+          "ts": "2026-12-30T16:01:56Z"
+        },
+        {
+          "sha": "98406ef69e87b8f88ebaa272fd32be688decbfe8",
+          "message": "docs(plugin-docs): migrate markdown-table-to-clipboard and model-favorites",
+          "ts": "2026-12-30T16:01:25Z"
+        },
+        {
+          "sha": "8376b794050409d30a73573a1963556b1b6f1703",
+          "message": "docs(plugin-docs): migrate large-text-paste, mermaid, summary-command",
+          "ts": "2026-12-30T16:01:04Z"
+        },
+        {
+          "sha": "03fe14c95a2fd8667fc228f24750a5b824667ebe",
+          "message": "docs(plugin-docs): migrate selection-tools and style-switcher",
+          "ts": "2026-12-30T16:00:22Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
       "count": 2,
@@ -36,13 +115,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 2,
+      "automated": 4,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 2,
+  "automatedCommits": 4,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -181,18 +260,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "2 own commits plus 2 automated by github-actions[bot]",
-      "summary": "The day produced **2** own commits in `sogeisetsu/opencode-agent-sandbox`, both updating documentation: one merged e-commerce budget picks and router OpenWrt notes into a single article, the other added the 2026 e-commerce budget reference list and cross-checked router OpenWrt support. In `sogeisetsu/sogeisetsu` there were **2 automated commits by github-actions[bot]** with no user-authored changes. No pull requests, issues, reviews, releases, stars, replies, or discussions were recorded.",
+      "headline": "16 own commits plus 4 automated by github-actions[bot]",
+      "summary": "Across three repositories, **16** own commits were made with no pull requests, issues, or reviews. In `sogeisetsu/dsh-openchamber-plugins`, 14 commits overhauled plugin documentation: added bilingual Overview images to READMEs and per-plugin homepages, shortened and reworded the git-operations plugin description to lead with the escalation benefit and show the no-repeated-escalation outcome, replaced legacy screenshots with labelled before/after comparisons, and added Mermaid, table-copy, files, styles, model-picker, and Detail screenshots while validating packaged images; a final chore commit bumped patch versions and recorded the docs change. In `sogeisetsu/opencode-agent-sandbox`, 2 commits merged e-commerce value picks and router OpenWrt notes into a single knowledge entry and added the 2026 e-commerce reference list with router OpenWrt support verification. In `sogeisetsu/sogeisetsu`, 4 automated commits were created by `github-actions[bot]` with no user-authored changes.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "2 次本人提交，另有 2 次由 github-actions[bot] 自动提交",
-      "summary": "当天在 `sogeisetsu/opencode-agent-sandbox` 产生 **2** 次本人提交，均为文档更新：一条将电商平价好物与路由器 OpenWrt 笔记合并为一篇，另一条收录 2026 电商平价好物参考榜并核对路由器 OpenWrt 支持情况。`sogeisetsu/sogeisetsu` 有 **2 次由 github-actions[bot] 自动提交**，无本人变更。当天无拉取请求、Issue、审查、发布、Star、回复或讨论记录。",
+      "headline": "16 次本人提交，另有 4 次由 github-actions[bot] 自动提交",
+      "summary": "跨三个仓库共完成 **16** 次本人提交，无拉取请求、Issue 或审查。在 `sogeisetsu/dsh-openchamber-plugins` 中，14 次提交全面更新插件文档：为 README 与各插件首页新增双语 Overview 图片，精简并重写 git-operations 插件描述以突出升级优势并展示无重复升级结果，用带标签的前后对比图替换旧截图，并新增 Mermaid、表格复制、文件、样式、模型选择器及 Detail 截图并校验打包图片；最后一次 chore 提交升级补丁版本并记录文档变更。在 `sogeisetsu/opencode-agent-sandbox` 中，2 次提交将电商平价好物与路由器 OpenWrt 笔记合并为单条知识条目，并收录 2026 电商参考榜与路由器 OpenWrt 支持核对。在 `sogeisetsu/sogeisetsu` 中，`github-actions[bot]` 产生 4 次自动提交，无本人变更。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "6e399f8bea82d5f35bba913a2c05351ce1c6949e8161650843822f53474ffc89"
+  "dataHash": "d971b79af53983a9d3e8e2413c3f372d11749291ed92ec8122f7b640c2ed9671"
 }

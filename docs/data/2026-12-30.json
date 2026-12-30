@@ -3,10 +3,10 @@
   "windowStart": "2026-12-30T00:00:00+08:00",
   "windowEnd": "2026-12-31T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-30T16:41:27.825Z",
+  "generatedAt": "2026-12-30T17:45:13.677Z",
   "empty": false,
   "totals": {
-    "commits": 12,
+    "commits": 16,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,29 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 6,
+      "count": 10,
       "own": true,
       "messages": [
+        {
+          "sha": "87dea9d3379040dbb058565271c9ca37ace59ba4",
+          "message": "docs(plugin-docs): migrate ai-rename, composer-draft-refine, files-show-hidden",
+          "ts": "2026-12-30T15:59:42Z"
+        },
+        {
+          "sha": "59a8aa509497b3f2128c71215925a977bed5d374",
+          "message": "docs(plugin-docs): migrate git-operations and add its Detail page",
+          "ts": "2026-12-30T15:57:16Z"
+        },
+        {
+          "sha": "5db3ac257f695485dc4e15adaf377498007150ef",
+          "message": "docs(plugin-docs): migrate collapse-long-user-messages as the template",
+          "ts": "2026-12-30T15:52:29Z"
+        },
+        {
+          "sha": "463ed39bb0636d52c53dd2bf1df696ab0f55ee73",
+          "message": "docs(plugin-docs): define bilingual plugin docs and checker",
+          "ts": "2026-12-30T15:50:42Z"
+        },
         {
           "sha": "522856ee19d61433c3b92f4c996e8aaf535d05b6",
           "message": "docs(changelog): record user-level skill changes in releases",
@@ -250,18 +270,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "12 own commits plus 19 automated commits by github-actions[bot]",
-      "summary": "Across four repositories, **12** own commits were made alongside 19 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, six commits updated documentation and skills: changelog entries for user-level skill changes and bundled skill follow-ups, trimmed `verification-planning` and `plugin-name-audit` descriptions to fit catalog limits, added the `dsh-upgrade-audit` skill, and documented deletion of temporary agent files. In `sogeisetsu/subagent-preset-select`, three commits added a DSH update compatibility checklist to agents, recorded an ImgBot image optimization in the changelog, and required temporary file cleanup. In `sogeisetsu/sogeisetsu`, two own commits re-rendered daily reports and summary pages with updated Release notes button styling and changed the Release notes expand/collapse control to an explicit capsule button; 19 automated commits by `github-actions[bot]` accompanied these. In `sogeisetsu/opencode-agent-sandbox`, one commit added a knowledge entry comparing 永艺新沃克 Pro+ and Max+ models. No PRs, issues, reviews, releases, stars, replies, or discussions were recorded.",
+      "headline": "16 own commits plus 19 automated by github-actions[bot]",
+      "summary": "Across four repositories, **16** own commits were made with an additional 19 automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 10 commits migrated plugin documentation for `ai-rename`, `composer-draft-refine`, `files-show-hidden`, and `git-operations`, defined bilingual plugin docs with a checker, recorded user-level skill changes in the changelog, trimmed `verification-planning` and `plugin-name-audit` descriptions below catalog limits, added the `dsh-upgrade-audit` skill, and updated agent docs to delete temporary files. In `sogeisetsu/subagent-preset-select`, 3 commits added a DSH update compatibility checklist, recorded ImgBot image optimization in the changelog, and required deleting temporary files when done. In `sogeisetsu/sogeisetsu`, 2 commits re-rendered daily reports and summary pages with updated Release notes button styles and changed the Release notes expand/collapse to explicit capsule buttons. In `sogeisetsu/opencode-agent-sandbox`, 1 commit added a knowledge entry comparing 永艺新沃克 Pro+ and Max+ models.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "12 次本人提交，另有 19 次由 github-actions[bot] 自动提交",
-      "summary": "在四个仓库中共完成 **12** 次本人提交，另有 19 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 六次提交更新了文档与技能：记录用户级技能变更与捆绑技能后续的 changelog 条目，将 `verification-planning` 与 `plugin-name-audit` 描述裁剪至目录限制内，新增 `dsh-upgrade-audit` 技能，并记录代理临时文件删除规范。`sogeisetsu/subagent-preset-select` 三次提交：在 agents 中加入 DSH 更新兼容性清单，在 changelog 记录 ImgBot 图片优化，要求完成后删除临时文件。`sogeisetsu/sogeisetsu` 两次本人提交：重渲染日报与总结页并调整 Release notes 按钮样式，将 Release notes 展开/收起改为明确的胶囊按钮；另有 19 次 `github-actions[bot]` 自动提交。`sogeisetsu/opencode-agent-sandbox` 一次提交收录永艺新沃克 Pro+ 与 Max+ 差异对比与选购知识条目。当天无 PR、Issue、Review、Release、Star、回复或 Discussion 记录。",
+      "headline": "16 次本人提交，另有 19 次由 github-actions[bot] 自动提交",
+      "summary": "跨四个仓库共完成 **16** 次本人提交，另有 19 次由 `github-actions[bot]` 自动提交（位于 `sogeisetsu/sogeisetsu`）。在 `sogeisetsu/dsh-openchamber-plugins` 中，10 次提交迁移了 `ai-rename`、`composer-draft-refine`、`files-show-hidden` 与 `git-operations` 的插件文档，定义了双语插件文档与检查器，在更新日志记录用户级技能变更，将 `verification-planning` 与 `plugin-name-audit` 描述缩减至目录限制以内，新增 `dsh-upgrade-audit` 技能，并更新 Agent 文档要求删除临时文件。在 `sogeisetsu/subagent-preset-select` 中，3 次提交新增 DSH 更新兼容性清单，在更新日志记录 ImgBot 图片优化，并要求完成后删除临时文件。在 `sogeisetsu/sogeisetsu` 中，2 次提交重渲染日报与总结页以更新 Release notes 按钮样式，并将 Release notes 展开/收起改为明确的胶囊按钮。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交收录永艺新沃克 Pro+ 与 Max+ 的差异对比与选购知识条目。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "d0fab2f9ca324be0d31dab6e6831e0358f5b58f7fc9b153e5dc1987786be5589"
+  "dataHash": "6fd3f2667b15ab082efeb8a5c4ea2c8690d06c93469b8cd8cdf8a99f6aa3a635"
 }
