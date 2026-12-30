@@ -3,10 +3,10 @@
   "windowStart": "2026-12-30T00:00:00+08:00",
   "windowEnd": "2026-12-31T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-30T14:51:13.139Z",
+  "generatedAt": "2026-12-30T16:41:27.825Z",
   "empty": false,
   "totals": {
-    "commits": 9,
+    "commits": 12,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -77,16 +77,41 @@
     },
     {
       "repo": "sogeisetsu/sogeisetsu",
-      "count": 0,
+      "count": 2,
       "own": true,
-      "messages": [],
-      "automated": 18,
+      "messages": [
+        {
+          "sha": "b51341bdf7e90c835f6a4c556ea5fef9d91c6168",
+          "message": "chore(docs): 重渲染日报与总结页（Release notes 按钮样式）",
+          "ts": "2026-12-30T15:57:38Z"
+        },
+        {
+          "sha": "c426a7d2de73c63375162885194ccf0f95587ca5",
+          "message": "fix(report): Release notes 的展开/收起改成明确的胶囊按钮",
+          "ts": "2026-12-30T15:57:36Z"
+        }
+      ],
+      "automated": 19,
       "automatedBots": [
         "github-actions[bot]"
       ]
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "873b3a73b7aa95e024d35eb242d9c0c9f80a2011",
+          "message": "docs(knowledge): 收录永艺新沃克 Pro+ 与 Max+ 差异对比与选购",
+          "ts": "2026-12-30T15:30:45Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 19,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -225,18 +250,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "9 own commits plus 18 automated by github-actions[bot]",
-      "summary": "Across two repositories, **9** own commits were made with no pull requests, issues, or reviews. In `sogeisetsu/dsh-openchamber-plugins`, six commits updated documentation and skills: changelog entries for user-level skill changes and bundled skill follow-up, trimming `verification-planning` and `plugin-name-audit` descriptions under catalog limits, adding the `dsh-upgrade-audit` skill, and removing temporary agent files once unused. In `sogeisetsu/subagent-preset-select`, three commits added a DSH update compatibility checklist to agents, recorded ImgBot image optimization in the changelog, and required deleting temporary files when done. Additionally, **18 automated commits** by `github-actions[bot]` appeared in `sogeisetsu/sogeisetsu` with no accompanying messages.",
+      "headline": "12 own commits plus 19 automated commits by github-actions[bot]",
+      "summary": "Across four repositories, **12** own commits were made alongside 19 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, six commits updated documentation and skills: changelog entries for user-level skill changes and bundled skill follow-ups, trimmed `verification-planning` and `plugin-name-audit` descriptions to fit catalog limits, added the `dsh-upgrade-audit` skill, and documented deletion of temporary agent files. In `sogeisetsu/subagent-preset-select`, three commits added a DSH update compatibility checklist to agents, recorded an ImgBot image optimization in the changelog, and required temporary file cleanup. In `sogeisetsu/sogeisetsu`, two own commits re-rendered daily reports and summary pages with updated Release notes button styling and changed the Release notes expand/collapse control to an explicit capsule button; 19 automated commits by `github-actions[bot]` accompanied these. In `sogeisetsu/opencode-agent-sandbox`, one commit added a knowledge entry comparing 永艺新沃克 Pro+ and Max+ models. No PRs, issues, reviews, releases, stars, replies, or discussions were recorded.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "9 次本人提交，另有 18 次由 github-actions[bot] 自动提交",
-      "summary": "在两个仓库中共完成 **9** 次本人提交，无拉取请求、Issue 或评审。`sogeisetsu/dsh-openchamber-plugins` 有六次提交：在变更日志记录用户级技能变更与捆绑技能后续、将 `verification-planning` 与 `plugin-name-audit` 描述裁剪至目录限制内、新增 `dsh-upgrade-audit` 技能、并在代理不再需要时删除临时文件。`sogeisetsu/subagent-preset-select` 有三次提交：为代理添加 DSH 更新兼容性清单、在变更日志记录 ImgBot 图片优化、要求完成后删除临时文件。此外，`sogeisetsu/sogeisetsu` 出现 **18 次自动提交**，由 `github-actions[bot]` 产生，无提交信息。",
+      "headline": "12 次本人提交，另有 19 次由 github-actions[bot] 自动提交",
+      "summary": "在四个仓库中共完成 **12** 次本人提交，另有 19 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 六次提交更新了文档与技能：记录用户级技能变更与捆绑技能后续的 changelog 条目，将 `verification-planning` 与 `plugin-name-audit` 描述裁剪至目录限制内，新增 `dsh-upgrade-audit` 技能，并记录代理临时文件删除规范。`sogeisetsu/subagent-preset-select` 三次提交：在 agents 中加入 DSH 更新兼容性清单，在 changelog 记录 ImgBot 图片优化，要求完成后删除临时文件。`sogeisetsu/sogeisetsu` 两次本人提交：重渲染日报与总结页并调整 Release notes 按钮样式，将 Release notes 展开/收起改为明确的胶囊按钮；另有 19 次 `github-actions[bot]` 自动提交。`sogeisetsu/opencode-agent-sandbox` 一次提交收录永艺新沃克 Pro+ 与 Max+ 差异对比与选购知识条目。当天无 PR、Issue、Review、Release、Star、回复或 Discussion 记录。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "d51c7d7c9509b40690bbd09561905f2e72fee7da95fdb64b882356d80ca1fae8"
+  "dataHash": "d0fab2f9ca324be0d31dab6e6831e0358f5b58f7fc9b153e5dc1987786be5589"
 }
