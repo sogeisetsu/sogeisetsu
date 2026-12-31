@@ -3,7 +3,7 @@
   "windowStart": "2026-12-31T00:00:00+08:00",
   "windowEnd": "2027-01-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-31T00:51:23.758Z",
+  "generatedAt": "2026-12-31T01:06:03.709Z",
   "empty": false,
   "totals": {
     "commits": 33,
@@ -200,13 +200,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 10,
+      "automated": 11,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 10,
+  "automatedCommits": 11,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -354,24 +354,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "33 own commits plus 10 automated across 3 repos; v0.8.2 released",
-      "summary": "The day centered on the `sogeisetsu/dsh-openchamber-plugins` v0.8.2 release and its supporting documentation work. **33** own commits were made across three repositories, plus **10** automated commits by `github-actions[bot]` in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 31 commits updated changelogs, refreshed Overview images, documented the retranslate button move, split word card translation UI sections, and fixed target-language selection in word and translation cards — culminating in the v0.8.2 tag. `sogeisetsu/opencode-agent-sandbox` received 2 commits merging e-commerce and router notes into a single knowledge entry and adding the 2026 budget picks and OpenWrt compatibility checklist. No PRs, issues, reviews, or discussions were recorded.",
+      "headline": "33 own commits plus 11 automated by github-actions[bot] across 3 repos",
+      "summary": "The day produced **33** own commits and 11 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 31 commits prepared the v0.8.2 release: updated changelog entries, refreshed Overview images for `dsh-selection-tools`, documented the retranslate button move and word-card translation UI split, and bumped `dsh-selection-tools` through versions 0.5.56 → 0.5.57 → 0.5.58. A fix moved the retranslate button into the machine-translation header. In `sogeisetsu/opencode-agent-sandbox`, 2 commits merged e-commerce and router notes into one article and added the 2026 budget picks with OpenWrt support checks. `sogeisetsu/sogeisetsu` received only the 11 automated commits. Release v0.8.2 of `sogeisetsu/dsh-openchamber-plugins` added bilingual three-layer docs to all twelve bundles, runtime fixes in `dsh-selection-tools` 0.5.58 for target-language selection, a word-card machine translation selector, separated machine/AI translation areas, a relocated Retranslate button, refreshed Overview images, and a trimmed `verification-planning` skill description; thirteen asset tarballs were published.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.8.2",
-          "summary": "Adds bilingual three-layer documentation to all twelve bundles: localized plugin descriptions, Detail-page Overviews with 16:9 banners, and EN/ZH READMEs with updated install commands and homepages. `dsh-selection-tools` 0.5.58 includes runtime fixes for target-language selection in word and translation cards, a target-language selector for dictionary lookups, clearer separation between machine and AI translation, a relocated Retranslate button, and refreshed Overview images. The `verification-planning` skill description is trimmed to fit the catalog limit. Thirteen asset tarballs ship, one per bundle plus `dsh-skills-0.8.2.tar.gz`."
+          "summary": "Adds bilingual three-layer documentation (localized descriptions, Overview pages with 16:9 banners, EN/ZH READMEs) to all twelve bundles. `dsh-selection-tools` 0.5.58 fixes target-language selection in word and translation cards, adds a word-card machine translation selector, separates machine and AI translation areas, moves the Retranslate button, and refreshes Overview images. The `verification-planning` skill description is trimmed to fit the catalog limit. Thirteen tarballs ship, one per bundle plus `dsh-skills-0.8.2.tar.gz`."
         }
       ]
     },
     "zh": {
-      "headline": "33 次本人提交，另有 10 次自动提交，跨 3 仓库；发布 v0.8.2",
-      "summary": "当天围绕 `sogeisetsu/dsh-openchamber-plugins` v0.8.2 发布及其配套文档工作展开。在三个仓库共完成 **33** 次本人提交，另有 **10** 次由 `github-actions[bot]` 自动提交至 `sogeisetsu/sogeisetsu`。`sogeisetsu/dsh-openchamber-plugins` 产生 31 次提交，更新变更日志、刷新概览图片、记录重译按钮移动、拆分词卡翻译 UI 区块，并修复词卡与翻译卡的目标语言选择问题，最终打上 v0.8.2 标签。`sogeisetsu/opencode-agent-sandbox` 新增 2 次提交，将电商平价好物与路由器 OpenWrt 笔记合并为一篇，并收录 2026 年平价好物参考榜与路由器兼容性核对清单。当天无 PR、Issue、Review 或 Discussion 记录。",
+      "headline": "33 次本人提交，另有 11 次由 github-actions[bot] 自动提交，涉及 3 个仓库",
+      "summary": "当天共产生 **33** 次本人提交和 11 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，31 次提交准备了 v0.8.2 发布：更新变更日志、刷新 `dsh-selection-tools` 的 Overview 图片、记录重译按钮移动与词卡翻译 UI 拆分，并将 `dsh-selection-tools` 版本从 0.5.56 依次推进到 0.5.57 再到 0.5.58。一项修复将重译按钮移入机器翻译标题栏。在 `sogeisetsu/opencode-agent-sandbox` 中，2 次提交将电商与路由器笔记合并为一篇，并收录 2026 年平价好物参考榜与 OpenWrt 支持核对。`sogeisetsu/sogeisetsu` 仅收到 11 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 发布 v0.8.2，为全部 12 个包提供双语三层文档，`dsh-selection-tools` 0.5.58 修复目标语言选择、新增词卡机器翻译选择器、分离机器/AI 翻译区域、调整重译按钮位置、刷新 Overview 图片，并精简 `verification-planning` 技能描述；共发布 13 个压缩包。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.8.2",
-          "summary": "为全部十二个捆绑包提供双语三层文档：本地化插件描述、带 16:9 横幅的详情页概览、中英文 README 并更新安装命令与主页链接。`dsh-selection-tools` 0.5.58 修复词卡与翻译卡的目标语言选择、新增字典查词目标语言选择器、更清晰地区分机器与 AI 翻译区域、重新定位重译按钮并刷新概览图片。`verification-planning` 技能描述精简以符合目录长度限制。共发布 13 个压缩包，每个捆绑包一个外加 `dsh-skills-0.8.2.tar.gz`。"
+          "summary": "为全部 12 个包新增双语三层文档（本地化描述、带 16:9 横幅的 Overview 页、中英 README）。`dsh-selection-tools` 0.5.58 修复词卡与翻译卡的目标语言选择、新增词卡机器翻译选择器、将机器翻译与 AI 翻译区域分离、移动重译按钮、刷新 Overview 图片。`verification-planning` 技能描述被精简以适配目录限制。共发布 13 个压缩包，每包一个加上 `dsh-skills-0.8.2.tar.gz`。"
         }
       ]
     }
@@ -379,5 +379,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "2ff8c6a857ed93df27f6b853326b42c81567e89cb163fb87aba33cfb2f16ecdd"
+  "dataHash": "37164c71134f398eaa3113130ea3851dabf0137a1bd2f6454f4ecfa1eb37c1b2"
 }
