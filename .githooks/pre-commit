@@ -16,7 +16,9 @@ if [ -z "$staged" ]; then
 fi
 
 echo "pre-commit: 当前在 main 上，拦住了直接提交（AGENTS.md 红线 #1：不在 main 上开发）"
-printf '%s\n' "$staged" | sed 's/^/  /'
+printf '%s\n' "$staged" | while IFS= read -r f; do
+  printf '  %s\n' "$f"
+done
 echo "  -> git switch -c <type>/<short-name> 后再提交；做完再合并回 main"
 echo "  -> 确需绕过：git commit --no-verify"
 exit 1
