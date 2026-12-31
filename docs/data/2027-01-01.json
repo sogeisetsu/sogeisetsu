@@ -1,0 +1,236 @@
+{
+  "date": "2027-01-01",
+  "windowStart": "2027-01-01T00:00:00+08:00",
+  "windowEnd": "2027-01-02T00:00:00+08:00",
+  "username": "sogeisetsu",
+  "generatedAt": "2026-12-31T16:54:24.788Z",
+  "empty": false,
+  "totals": {
+    "commits": 8,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0
+  },
+  "commits": [
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6371835d03e94e9646c2fa05dfbdecb0d92b93f7",
+          "message": "docs(release): add shared-update self-check before publishing",
+          "ts": "2026-12-31T16:28:49Z"
+        },
+        {
+          "sha": "c14f20eaca398cfcef7b301c87da2e91c0205a82",
+          "message": "docs(release): state shared updates once outside per-bundle notes",
+          "ts": "2026-12-31T16:27:12Z"
+        },
+        {
+          "sha": "ca7299022217cf2a6410ef1af8c9f495119aea02",
+          "message": "docs(agents): split plugin guidance into on-demand references",
+          "ts": "2026-12-31T16:19:19Z"
+        },
+        {
+          "sha": "29848d17a08a73f2f55c205acb9074a86fa94e58",
+          "message": "docs(agents): add context discipline rules",
+          "ts": "2026-12-31T16:11:26Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "count": 3,
+      "own": true,
+      "messages": [
+        {
+          "sha": "6716bfb9856268e32b2134b475176e19b1ecb85f",
+          "message": "fix(hooks): pre-commit 去掉 sed 依赖，改用 shell 内置 printf",
+          "ts": "2026-12-31T16:25:07Z"
+        },
+        {
+          "sha": "3401f5a2b0bce571e0fa015421639b195ea62bfe",
+          "message": "docs(agents): 收敛 AGENTS.md —— 顶部红线速查，纯事实指回权威来源",
+          "ts": "2026-12-31T16:20:34Z"
+        },
+        {
+          "sha": "ffeb53fb623e4b6a2b8e8a00f053140664eb7447",
+          "message": "chore(git): 加 pre-commit 闸门，拦截 main 上的直接提交",
+          "ts": "2026-12-31T16:20:30Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 1,
+      "own": true,
+      "messages": [
+        {
+          "sha": "fdd64e592d4d932ea2a7dacaa4410f19485c4436",
+          "message": "docs(agents): trim AGENTS.md, add verified-DSH source and drift checks",
+          "ts": "2026-12-31T16:21:40Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    }
+  ],
+  "automatedCommits": 0,
+  "pullRequests": [],
+  "reviews": [],
+  "issues": [],
+  "releases": [],
+  "stars": [],
+  "starInventory": [
+    {
+      "repo": "sogeisetsu/WOW-Csharp",
+      "total": 109
+    },
+    {
+      "repo": "sogeisetsu/shumeipai",
+      "total": 23
+    },
+    {
+      "repo": "sogeisetsu/OGFont",
+      "total": 3
+    },
+    {
+      "repo": "sogeisetsu/dsh-openchamber-plugins",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/lianxi",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-go-model-picker",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-management",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/springstudyy",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "total": 1
+    },
+    {
+      "repo": "sogeisetsu/-java-",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/asset-inventory",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/awesome-agent-skills",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/dsh-ecosystem-report",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/meld-deepresearch",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/myBlog",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-agent-sandbox",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/opencode-skill-creator",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ownsalesforcelearnbook",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/pixel-logo-toolkit",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/ruan-js",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sogeisetsu.github.io",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/sopen-translate",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/testhello",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/tuangou",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typora-support-apex",
+      "total": 0
+    },
+    {
+      "repo": "sogeisetsu/typoraimage",
+      "total": 0
+    }
+  ],
+  "replies": [],
+  "stateChanges": [],
+  "truncated": {
+    "events": {
+      "cap": 300,
+      "hits": false
+    },
+    "targets": {
+      "cap": 25,
+      "hits": false
+    },
+    "replies": {
+      "cap": 30,
+      "hits": false
+    },
+    "stateChanges": {
+      "cap": 100,
+      "hits": false
+    }
+  },
+  "discussions": [],
+  "ai": {
+    "en": {
+      "headline": "8 own commits across three repositories",
+      "summary": "The day produced **8** own commits with no automated commits, PRs, issues, reviews, releases, or discussions. In `sogeisetsu/dsh-openchamber-plugins`, four documentation commits tightened release workflow: a shared-update self-check before publishing, stating shared updates once outside per-bundle notes, splitting plugin guidance into on-demand references, and adding context discipline rules. In `sogeisetsu/sogeisetsu`, three commits removed the `sed` dependency from the pre-commit hook in favor of shell built-in `printf`, condensed `AGENTS.md` to a top-level red-line quick reference pointing only to authoritative sources, and added a pre-commit gate that blocks direct commits to `main`. In `sogeisetsu/subagent-preset-select`, one commit trimmed `AGENTS.md` and added a verified-DSH source reference plus drift checks.",
+      "releaseNotes": []
+    },
+    "zh": {
+      "headline": "三个仓库共 8 次本人提交",
+      "summary": "全天产出 **8** 次本人提交，无自动提交、PR、Issue、评审、发布或讨论。在 `sogeisetsu/dsh-openchamber-plugins` 中，四次文档提交收紧发布流程：发布前增加共享更新自检、在逐包说明外统一陈述一次共享更新、将插件指引拆分为按需参考、新增上下文纪律规则。在 `sogeisetsu/sogeisetsu` 中，三次提交将 pre-commit 钩子对 `sed` 的依赖改为 shell 内置 `printf`、将 `AGENTS.md` 压缩为顶部红线速查并仅指回权威来源、新增 pre-commit 闸门拦截对 `main` 的直接提交。在 `sogeisetsu/subagent-preset-select` 中，一次提交精简 `AGENTS.md` 并补充经验证的 DSH 来源引用与漂移检查。",
+      "releaseNotes": []
+    }
+  },
+  "aiProvider": "nvidia-nemotron-ultra",
+  "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
+  "aiFailure": null,
+  "dataHash": "f0cd9c1cf23f0bf81076d950ee6a5c53095877f15fffbc16751e8cb8a7e021df"
+}
