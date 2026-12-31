@@ -51,6 +51,8 @@
 | AI 失败诊断叙述 | `opencode-go/deepseek-v4.1-flash`（默认） | 仓库变量 `DIAG_MODEL`；商汤腿已下线，Go 整体挂掉时只留证据不叙述 |
 | 配置坏掉时的灾备链 | `opencode-go-deepseek` | `scripts/daily/lib/providers.mjs` 的 `FALLBACK_CHAIN`（**刻意不跟随配置改动**，只在 JSON 读不出 / schema 不合法时生效） |
 
+商汤（`sensenova` / `glm-5.2`）已下线：不再配置、不在任何 lane、也没有备用腿；历史产物里的 `aiProvider: sensenova` 只是旧记录，不要据此恢复它。
+
 诊断叙述走 `opencode run`，凭据用 `OPENCODE_CONFIG_CONTENT` 里的 `{env:OPENCODE_API_KEY}` 注入，不依赖 `auth.json`。
 
 ## 5. key 与接线

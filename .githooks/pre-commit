@@ -1,0 +1,22 @@
+#!/bin/sh
+# .githooks/pre-commit —— 本机提交闸门（一次性启用：git config core.hooksPath .githooks）
+# 规则来源：AGENTS.md「分支与提交粒度」——不在 main 上开发；生成物在分支上重渲染后合并。
+# 只拦「当前在 main 且有暂存改动」；CI 里 bot 的推送不经过本机 hook。
+# 逃生口：git commit --no-verify（不推荐）。若运行环境的 sh 本身起不来
+# （受限沙箱等），hook 会连带报错，同样用 --no-verify 绕过；分支规则不变。
+
+branch=$(git symbolic-ref --short HEAD 2>/dev/null || true)
+if [ "$branch" != "main" ]; then
+  exit 0
+fi
+
+staged=$(git diff --cached --name-only)
+if [ -z "$staged" ]; then
+  exit 0
+fi
+
+echo "pre-commit: 当前在 main 上，拦住了直接提交（AGENTS.md 红线 #1：不在 main 上开发）"
+printf '%s\n' "$staged" | sed 's/^/  /'
+echo "  -> git switch -c <type>/<short-name> 后再提交；做完再合并回 main"
+echo "  -> 确需绕过：git commit --no-verify"
+exit 1
