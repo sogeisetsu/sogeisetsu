@@ -3,10 +3,10 @@
   "windowStart": "2027-01-01T00:00:00+08:00",
   "windowEnd": "2027-01-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-31T17:56:18.010Z",
+  "generatedAt": "2026-12-31T18:51:09.703Z",
   "empty": false,
   "totals": {
-    "commits": 14,
+    "commits": 22,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,49 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 7,
+      "count": 15,
       "own": true,
       "messages": [
+        {
+          "sha": "67370c823907b0367baa7915ee6d616a4ee0de06",
+          "message": "docs(git-operations): align 2.11.0 notes with hardened spill policy",
+          "ts": "2026-12-31T18:45:21Z"
+        },
+        {
+          "sha": "7b3fd62737c1889beb3acfc817c942e11609c477",
+          "message": "fix(usage-report): honour explicit retention without a profile patch",
+          "ts": "2026-12-31T18:45:19Z"
+        },
+        {
+          "sha": "cc2fbd80196e88b6472b9aff444a683c7abd8812",
+          "message": "fix(git-operations): enforce spill cap per write and keep direct-batch markers",
+          "ts": "2026-12-31T18:45:18Z"
+        },
+        {
+          "sha": "0c0fd7d51051e41a4ffa7dae32550215ce79a44d",
+          "message": "docs(git-operations): document 2.11.0 and bump version",
+          "ts": "2026-12-31T18:38:20Z"
+        },
+        {
+          "sha": "852163e1e1abd9d5dd4b9f681b98ffc2aad8172b",
+          "message": "feat(usage-report): report effective spill retention and caps",
+          "ts": "2026-12-31T18:38:18Z"
+        },
+        {
+          "sha": "8ab9c1649599421475a42f6e88bfabac4e611122",
+          "message": "test(git-operations): cover spill policy, pruning, and split guidance",
+          "ts": "2026-12-31T18:38:06Z"
+        },
+        {
+          "sha": "b0f2db719dd6a24dde3aa3091ddb9a978c610906",
+          "message": "feat(git-operations): raise default batch limit and add split guidance",
+          "ts": "2026-12-31T18:38:04Z"
+        },
+        {
+          "sha": "b0921b89f9130dca35c1dcb0271fcec655c1a916",
+          "message": "feat(git-operations): make compaction spill retention configurable",
+          "ts": "2026-12-31T18:38:03Z"
+        },
         {
           "sha": "448ea0a5fb75ee8ab90861d489261bcdd98ea8b2",
           "message": "docs(agents): require exact patch context from fresh reads",
@@ -106,13 +146,13 @@
           "ts": "2026-12-31T16:20:30Z"
         }
       ],
-      "automated": 2,
+      "automated": 4,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 2,
+  "automatedCommits": 4,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -260,24 +300,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "14 own commits plus 2 automated across 3 repos",
-      "summary": "The day produced **14** own commits plus 2 automated commits by `github-actions[bot]` across three repositories. In `sogeisetsu/dsh-openchamber-plugins`, 7 commits updated agent documentation and added a `write-plugin-docs` skill. In `sogeisetsu/subagent-preset-select`, 4 commits prepared the v2.2.2 release, added bilingual Overview images, split Detail docs, and trimmed `AGENTS.md`. In `sogeisetsu/sogeisetsu`, 3 own commits removed the `sed` dependency from pre-commit hooks, condensed `AGENTS.md`, and added a pre-commit gate blocking direct commits to `main`. A release `v2.2.2` was published for `sogeisetsu/subagent-preset-select` with new bilingual Detail docs, Overview screenshots, rewritten short descriptions, and corrected README version references.",
+      "headline": "22 own commits plus 4 automated by github-actions[bot] across 3 repos",
+      "summary": "The day produced **22** own commits and 4 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 15 commits hardened the spill policy: aligned 2.11.0 notes, enforced a per-write spill cap while keeping direct-batch markers, made compaction spill retention configurable, raised the default batch limit with split guidance, and added tests covering spill policy, pruning, and split guidance. The usage-report feature now reports effective spill retention and caps and honours explicit retention without a profile patch. Agent docs were tightened to require exact patch context from fresh reads and to clarify `app.asar` source access in rules and the audit skill. In `sogeisetsu/subagent-preset-select`, 4 commits prepared the v2.2.2 release: added bilingual Overview images, split Detail docs with sharper short descriptions, and trimmed `AGENTS.md` while adding verified-DSH source and drift checks. In `sogeisetsu/sogeisetsu`, 3 own commits plus 4 automated ones removed the `sed` dependency from pre-commit in favour of shell built-in `printf`, converged `AGENTS.md` to a top red-line quick reference pointing to authoritative sources, and added a pre-commit gate blocking direct commits to `main`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.2",
-          "summary": "The plugin Overview now uses dedicated bilingual Detail docs (`docs/DETAIL.md` / `docs/DETAIL.zh.md`) instead of the full README. New bilingual Overview screenshots (`overview.png` / `overview.zh.png`, 1600×900) from a real DSH `0.4.0-rc.2` session are included. All plugin and component short descriptions were rewritten to two user-facing sentences. README version examples were corrected from `1.14.1` to `2.2.2` and Chinese terminology was unified."
+          "summary": "The plugin Overview now uses dedicated bilingual Detail docs (`docs/DETAIL.md` / `docs/DETAIL.zh.md`) so the plugin page shows user-facing features, usage, limits, and license instead of the full README. New bilingual Overview images (`docs/overview.png` / `docs/overview.zh.png`, 1600×900, captured from a real DSH `0.4.0-rc.2` session panel) are included in the package and referenced on the plugin page and README. Plugin and component short descriptions were rewritten to two user-facing sentences each, kept consistent across `package.json` `description` and `locale/en.json`. README copy was corrected: the stale version example `1.14.1` updated to `2.2.2`, Chinese terminology unified (预设、子智能体、Lead), and bilingual tables of contents added."
         }
       ]
     },
     "zh": {
-      "headline": "3 个仓库共 14 次本人提交，另有 2 次自动提交",
-      "summary": "当天在三个仓库共产生 **14** 次本人提交，另有 2 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 有 7 次提交，更新智能体文档并新增 `write-plugin-docs` 技能。`sogeisetsu/subagent-preset-select` 有 4 次提交，准备 v2.2.2 发布、新增双语 Overview 图片、拆分 Detail 文档、精简 `AGENTS.md`。`sogeisetsu/sogeisetsu` 有 3 次本人提交，移除 pre-commit 钩子对 `sed` 的依赖、收敛 `AGENTS.md`、新增拦截 `main` 直接提交的 pre-commit 闸门。`sogeisetsu/subagent-preset-select` 发布了 `v2.2.2`，包含新的双语 Detail 文档、Overview 截图、重写的短描述和修正后的 README 版本引用。",
+      "headline": "22 次本人提交，另有 4 次由 github-actions[bot] 自动提交，涉及 3 个仓库",
+      "summary": "当天产出 **22** 次本人提交，另有 4 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，15 次提交强化了溢出策略：对齐 2.11.0 说明、在保留直接批次标记的同时强制每次写入的溢出上限、让压缩溢出保留可配置、提高默认批次限制并加入拆分指引、新增覆盖溢出策略、修剪与拆分指引的测试。使用报告功能现在会汇报有效的溢出保留与上限，且无需 profile 补丁即可遵循显式保留设置。智能体文档收紧为要求从全新读取获取精确补丁上下文，并澄清规则与审计技能中的 `app.asar` 源码访问。在 `sogeisetsu/subagent-preset-select` 中，4 次提交准备了 v2.2.2 发布：新增中英文 Overview 图、拆分 Detail 文档并精简短描述、精简 `AGENTS.md` 同时加入经验证的 DSH 来源与漂移检查。在 `sogeisetsu/sogeisetsu` 中，3 次本人提交加上 4 次自动提交：预提交去掉 `sed` 依赖改用 shell 内置 `printf`、将 `AGENTS.md` 收敛为顶部红线速查并指回权威来源、新增预提交闸门拦截 `main` 分支上的直接提交。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.2",
-          "summary": "插件 Overview 改用独立的双语 Detail 文档（`docs/DETAIL.md` / `docs/DETAIL.zh.md`），不再直接展示完整 README。新增双语 Overview 截图（`overview.png` / `overview.zh.png`，1600×900，取自 DSH `0.4.0-rc.2` 真实会话）。所有插件与组件的短描述改为面向使用者的两句话。README 中的过期版本示例 `1.14.1` 修正为 `2.2.2`，中文术语统一为预设、子智能体、Lead。"
+          "summary": "插件概览改用独立的中英文 Detail 文档（`docs/DETAIL.md` / `docs/DETAIL.zh.md`），插件页不再展示整份 README，而是面向使用者的功能、用法、限制与许可证。随包新增中英文 Overview 图（`docs/overview.png` / `docs/overview.zh.png`，1600×900，取自真实 DSH `0.4.0-rc.2` 会话面板截图），在插件详情页与 README 顶部引用。插件与各组件的短描述重写为两句面向使用者的文案，`package.json` `description` 与 `locale/en.json` 保持一致。README 文案修正：过期版本示例 `1.14.1` 改为 `2.2.2`、中文术语统一（预设、子智能体、Lead）、补齐中英文目录。"
         }
       ]
     }
@@ -285,5 +325,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "f2a69e2c836d77e368bc24b24056d45ae9d5f3b823073cbfca2caa005f93ac06"
+  "dataHash": "2dbbe0f7486a6ff1d31501fb0aff091d5955113ea603f7a3d571e3234ac07c97"
 }
