@@ -3,7 +3,7 @@
   "windowStart": "2026-12-31T00:00:00+08:00",
   "windowEnd": "2027-01-01T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-31T08:51:06.893Z",
+  "generatedAt": "2026-12-31T09:31:23.767Z",
   "empty": false,
   "totals": {
     "commits": 33,
@@ -200,13 +200,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 17,
+      "automated": 18,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 17,
+  "automatedCommits": 18,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -354,24 +354,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "33 own commits plus 17 automated across 3 repos",
-      "summary": "The day produced **33** own commits and 17 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 31 commits updated documentation and fixed `dsh-selection-tools`: recorded the `v0.8.2` release publish run, refreshed changelog entries, bumped `selection-tools` to 0.5.58, refreshed Overview images with the new word card UI, documented the retranslate button move, updated retranslate layout docs and bumped to 0.5.57, moved retranslate into the machine-translation header, recorded the word card translation UI split, and described word card translation sections with a bump to 0.5.56. In `sogeisetsu/opencode-agent-sandbox`, 2 commits merged e-commerce budget picks and router OpenWrt notes into one article and added the 2026 e-commerce budget reference list with router OpenWrt support verification. The `sogeisetsu/sogeisetsu` repo received 17 automated commits only. A release `v0.8.2` was published for `sogeisetsu/dsh-openchamber-plugins`, adding bilingual three-layer docs to all twelve bundles, runtime fixes for target-language selection in word and translation cards, a target-language selector for dictionary lookups, clearer separation between machine and AI translation, a repositioned **Retranslate** button, refreshed Overview images, and a trimmed `verification-planning` skill description.",
+      "headline": "33 own commits plus 18 automated across three repos",
+      "summary": "The day produced **33** own commits and 18 automated commits by `github-actions[bot]` across three repositories. In `sogeisetsu/dsh-openchamber-plugins`, 31 commits updated documentation and fixed `dsh-selection-tools`: refreshed bilingual plugin docs for all twelve bundles, added target-language selection in word and translation cards, separated machine and AI translation areas, moved the **Retranslate** button into the machine-translation header, and refreshed Overview images. Version bumps went from 0.5.56 to 0.5.58. In `sogeisetsu/opencode-agent-sandbox`, 2 commits merged e-commerce and router notes into a single knowledge entry and added the 2026 budget picks with OpenWrt support checks. In `sogeisetsu/sogeisetsu`, 18 automated commits by `github-actions[bot]` were recorded with no own commits. A release `v0.8.2` was published for `sogeisetsu/dsh-openchamber-plugins` bundling the documentation refresh and the `dsh-selection-tools` runtime fixes.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.8.2",
-          "summary": "Adds bilingual three-layer documentation to all twelve bundles: localized plugin descriptions, a Detail-page Overview with a 16:9 banner image, and English/Chinese READMEs with refreshed install-command versions and per-package homepages. `dsh-selection-tools` 0.5.58 ships runtime fixes for target-language selection in word and translation cards, a target-language selector for dictionary lookups, clearer separation between machine and AI translation, a repositioned **Retranslate** button, and refreshed Overview images. The `verification-planning` skill description is trimmed to fit the catalog limit. Thirteen assets ship: one tarball per bundle plus `dsh-skills-0.8.2.tar.gz`."
+          "summary": "Release v0.8.2 adds bilingual three-layer documentation to all twelve bundles: localized plugin descriptions, Detail-page Overviews with 16:9 banner images, and English/Chinese READMEs with updated install commands and per-package homepages. `dsh-selection-tools` 0.5.58 includes runtime fixes for target-language selection in word and translation cards, a target-language selector for dictionary lookups, clearer separation between machine and AI translation, a repositioned **Retranslate** button, and refreshed Overview images. The `verification-planning` skill description is trimmed to fit the catalog limit. Thirteen assets ship: one tarball per bundle plus `dsh-skills-0.8.2.tar.gz`."
         }
       ]
     },
     "zh": {
-      "headline": "33 次本人提交，另有 17 次自动提交，涉及 3 个仓库",
-      "summary": "当天共产生 **33** 次本人提交，另有 17 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，31 次提交更新了文档并修复 `dsh-selection-tools`：记录 `v0.8.2` 发布运行、刷新更新日志条目、将 `selection-tools` 版本升至 0.5.58、刷新带有新词卡 UI 的概览图片、记录重译按钮移动、更新重译布局文档并升至 0.5.57、将重译移入机器翻译标题、记录词卡翻译 UI 拆分、描述词卡翻译分区并升至 0.5.56。在 `sogeisetsu/opencode-agent-sandbox` 中，2 次提交将电商平价好物与路由器 OpenWrt 笔记合并为一篇，并收录 2026 电商平价好物参考榜与路由器 OpenWrt 支持核对。`sogeisetsu/sogeisetsu` 仅收到 17 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 发布了 `v0.8.2`，为全部十二个包新增双语三层文档，修复词卡与翻译卡的目标语言选择、新增词典查询目标语言选择器、更清晰地区分机器与 AI 翻译、重新定位**重译**按钮、刷新概览图片，并裁剪 `verification-planning` 技能描述以符合目录限制。共 13 个资产：每包一个压缩包加上 `dsh-skills-0.8.2.tar.gz`。",
+      "headline": "33 次本人提交，另有 18 次由 github-actions[bot] 自动提交，涉及三个仓库",
+      "summary": "当天共产生 **33** 次本人提交和 18 次由 `github-actions[bot]` 自动提交，分布在三个仓库。在 `sogeisetsu/dsh-openchamber-plugins` 中，31 次提交更新了文档并修复 `dsh-selection-tools`：为全部十二个插件包补充了双语三层文档，在单词卡和翻译卡中新增目标语言选择，将机器翻译与 AI 翻译区域分离，把 **Retranslate** 按钮移入机器翻译标题栏，并刷新了概览图片。版本从 0.5.56 递增至 0.5.58。在 `sogeisetsu/opencode-agent-sandbox` 中，2 次提交将电商好物与路由器笔记合并为一条知识条目，并收录 2026 年平价好物参考榜与 OpenWrt 支持核对。在 `sogeisetsu/sogeisetsu` 中，记录了 18 次 `github-actions[bot]` 自动提交，无本人提交。同时发布了 `sogeisetsu/dsh-openchamber-plugins` 的 `v0.8.2` 版本，打包了文档刷新与 `dsh-selection-tools` 运行时修复。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/dsh-openchamber-plugins",
           "tag": "v0.8.2",
-          "summary": "为全部十二个包新增双语三层文档：本地化插件描述、带 16:9 横幅图的详情页概览、含最新安装命令版本与各包主页的中英 README。`dsh-selection-tools` 0.5.58 修复词卡与翻译卡的目标语言选择、新增词典查询目标语言选择器、更清晰地区分机器与 AI 翻译、重新定位**重译**按钮、刷新概览图片。`verification-planning` 技能描述被裁剪以符合目录限制。共 13 个资产：每包一个压缩包加上 `dsh-skills-0.8.2.tar.gz`。"
+          "summary": "v0.8.2 为全部十二个插件包新增双语三层文档：本地化插件描述、带 16:9 横幅图的详情页概览、以及更新了安装命令和各包主页的中英 README。`dsh-selection-tools` 0.5.58 包含单词卡与翻译卡的目标语言选择修复、词典查询的目标语言选择器、机器翻译与 AI 翻译区域的明确分离、**Retranslate** 按钮的位置调整，以及概览图片刷新。`verification-planning` 技能描述被裁剪以适应目录限制。共发布 13 个资产：每个包一个压缩包，外加 `dsh-skills-0.8.2.tar.gz`。"
         }
       ]
     }
@@ -379,5 +379,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "afbefa6d171edf7282e71a1155cf328f028bfa1a35b9df32c3380a95843229f7"
+  "dataHash": "ad97d5ff779f5428fadeabf67de7d1eb4e5a21a29d49b3d1445336487cdddb61"
 }
