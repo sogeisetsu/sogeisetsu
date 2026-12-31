@@ -3,10 +3,10 @@
   "windowStart": "2027-01-01T00:00:00+08:00",
   "windowEnd": "2027-01-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2026-12-31T16:54:24.788Z",
+  "generatedAt": "2026-12-31T17:56:18.010Z",
   "empty": false,
   "totals": {
-    "commits": 8,
+    "commits": 14,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,24 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 4,
+      "count": 7,
       "own": true,
       "messages": [
+        {
+          "sha": "448ea0a5fb75ee8ab90861d489261bcdd98ea8b2",
+          "message": "docs(agents): require exact patch context from fresh reads",
+          "ts": "2026-12-31T17:34:18Z"
+        },
+        {
+          "sha": "1dea122ba4c3b780c5bf939cec55bd09d1558e1b",
+          "message": "docs(agents): clarify app.asar source access in rules and audit skill",
+          "ts": "2026-12-31T17:28:14Z"
+        },
+        {
+          "sha": "f9fa12d7b2b672863ad0ee760ef49a391484a61b",
+          "message": "feat(skills): add write-plugin-docs skill",
+          "ts": "2026-12-31T17:00:58Z"
+        },
         {
           "sha": "6371835d03e94e9646c2fa05dfbdecb0d92b93f7",
           "message": "docs(release): add shared-update self-check before publishing",
@@ -36,6 +51,35 @@
           "sha": "29848d17a08a73f2f55c205acb9074a86fa94e58",
           "message": "docs(agents): add context discipline rules",
           "ts": "2026-12-31T16:11:26Z"
+        }
+      ],
+      "automated": 0,
+      "automatedBots": []
+    },
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "count": 4,
+      "own": true,
+      "messages": [
+        {
+          "sha": "4bb621090a4a32dce06d8dc90664ba1bf0769541",
+          "message": "chore(release): 2.2.2",
+          "ts": "2026-12-31T17:51:37Z"
+        },
+        {
+          "sha": "6437207af95c5d7563893ea5a629c0171b834cfc",
+          "message": "docs(plugin): add bilingual Overview images",
+          "ts": "2026-12-31T17:44:54Z"
+        },
+        {
+          "sha": "38129c1bbd17ded2b95f359a4aa22570115d28fe",
+          "message": "docs(plugin): split Detail docs and sharpen short descriptions",
+          "ts": "2026-12-31T17:11:12Z"
+        },
+        {
+          "sha": "fdd64e592d4d932ea2a7dacaa4410f19485c4436",
+          "message": "docs(agents): trim AGENTS.md, add verified-DSH source and drift checks",
+          "ts": "2026-12-31T16:21:40Z"
         }
       ],
       "automated": 0,
@@ -62,29 +106,26 @@
           "ts": "2026-12-31T16:20:30Z"
         }
       ],
-      "automated": 0,
-      "automatedBots": []
-    },
-    {
-      "repo": "sogeisetsu/subagent-preset-select",
-      "count": 1,
-      "own": true,
-      "messages": [
-        {
-          "sha": "fdd64e592d4d932ea2a7dacaa4410f19485c4436",
-          "message": "docs(agents): trim AGENTS.md, add verified-DSH source and drift checks",
-          "ts": "2026-12-31T16:21:40Z"
-        }
-      ],
-      "automated": 0,
-      "automatedBots": []
+      "automated": 2,
+      "automatedBots": [
+        "github-actions[bot]"
+      ]
     }
   ],
-  "automatedCommits": 0,
+  "automatedCommits": 2,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v2.2.2",
+      "name": "v2.2.2",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v2.2.2",
+      "publishedAt": "2026-12-31T17:52:30Z",
+      "notes": "# v2.2.2\n\n## 中文\n\n### 这个版本在做什么\n\n- **插件详情页（Overview）改用独立的双语简介**：新增 `docs/DETAIL.md` / `docs/DETAIL.zh.md`，插件的 `meta.detail` 指向它们；插件页不再把整本 README 当作详情展示，只保留面向使用者的功能、用法、限制与许可证，完整的安装与开发手册继续留在 README。\n- **新增中英文 Overview 图**：`docs/overview.png` / `docs/overview.zh.png`（1600×900，取自 DSH `0.4.0-rc.2` 的真实会话面板截图），展示 Lead 为每个子智能体选择预设、会话面板显示各子智能体所用的预设；图片在插件详情页与 README 顶部引用并随包发布。\n- **重写插件与组件短描述**：插件卡片与 Lead、Worker、Reader、Researcher、Reviewer、Verifier、pool、roster-filter 的描述改为面向使用者的两句话，`package.json` `description` 与 `locale/en.json` 保持一致。\n- **README 文案修正**：过期版本示例 `1.14.1` 改为 `2.2.2`；中文术语统一（预设、子智能体、Lead），并补上中英文目录。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-2.2.2.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、zod 依赖、版本 2.2.2\n├── README.md / README-zh.md # 双语完整手册\n├── docs/{DETAIL.md,DETAIL.zh.md} # 插件详情页（Overview）的中英文简介\n├── docs/{overview.png,overview.zh.png} # 中英文 16:9 Overview 图\n├── assets/subagent-row-preset-hover.png # README 里子智能体行悬浮卡的界面截图\n├── LICENSE # MIT\n├── icon.svg # 插件图标\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/ # lead 单元：编排主预设\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # 声明：工具列表 + allowedAgentPresets + persona + 池工具行\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # worker 单元：可写、可跑命令、可联网查文档的队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # reader 单元：只读队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # researcher 单元：只读调研，可搜索与抓取网页\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reviewer/ # reviewer 单元：只读审查队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── verifier/ # verifier 单元：只读文件 + shell 的验证队友预设\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── roster-filter/ # 预设可见性过滤单元\n│ ├── index.js # 读取 profile 的 subagent-only-presets.json 并过滤 agentPresets/list\n│ ├── cordis.patch.yml # profileDir: !!js baseUrl；hidden 默认/回退名单\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── preset-label/ # 状态/标签单元：会话面板预设分区与悬浮卡\n│ ├── index.js # 包根行宿主半边：presetSelectTurnOutcome 摘要投影\n│ ├── client.js # 浏览器产物：预设分区与 subagents 键 details 槽位\n│ └── cordis.patch.yml # 包根行声明（name 等于包名）\n└── pool/ # 池文件单元：播种、升级合并 + 编辑工具\n ├── index.js # 首次挂载播种与升级判断\n ├── tool.js # `preset_pool` 与 `preset_visibility` 工具\n ├── format.js # id/note 归一化规则\n ├── cordis.patch.yml # profileDir: !!js baseUrl\n ├── icon.svg\n └── locale/{en,zh}.json\n```\n\n### 升级注意\n\n- 直接升级即可，无需改动 profile 文件；`lead-presets.json`、`subagent-only-presets.json` 的格式与位置不变。\n- 本版本没有插件代码、预设声明、工具或 UI 逻辑变更；差异只在插件详情页、README、组件描述与随包发布的文档图片。升级后插件页会显示新的简介与 Overview 图。\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@2.2.2`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**，选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@2.2.2`\n- Release 压缩包：下载 `dsh-subagent-preset-select-2.2.2.tgz`，执行 `dsh plugin --profile <profile> add <文件>.tgz`\n- Git 地址：`dsh plugin --profile <profile> add github:sogeisetsu/subagent-preset-select#v2.2.2`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.4.0-rc.1` 或更高版本（`engines.dsh`: `>=0.4.0-rc.1`，无上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 需要降级时先卸载 2.2.2，再安装 `dsh-subagent-preset-select@2.2.1`；卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **The plugin Overview now uses dedicated bilingual Detail docs**: `docs/DETAIL.md` / `docs/DETAIL.zh.md` are added and `meta.detail` points to them, so the plugin page shows user-facing features, usage, limits, and license instead of the whole README; the full install and development manual stays in the README.\n- **Bilingual Overview images**: `docs/overview.png` / `docs/overview.zh.png` (1600×900, from real DSH `0.4.0-rc.2` session-panel screenshots) show Lead choosing a preset per subagent and the Session panel showing each child's preset; they are referenced at the top of Detail and README and ship in the package.\n- **Rewritten plugin and component short descriptions**: the plugin card and the Lead, Worker, Reader, Researcher, Reviewer, Verifier, pool, and roster-filter descriptions are two user-facing sentences; `package.json` `description` matches `locale/en.json`.\n- **README copy fixes**: the stale pinned example `1.14.1` becomes `2.2.2`, Chinese terminology is unified (预设, 子智能体, Lead), and both READMEs gain a table of contents.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-2.2.2.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, zod dependency, version 2.2.2\n├── README.md / README-zh.md # bilingual full manual\n├── docs/{DETAIL.md,DETAIL.zh.md} # plugin Overview docs per language\n├── docs/{overview.png,overview.zh.png} # bilingual 16:9 Overview images\n├── assets/subagent-row-preset-hover.png # README screenshot of the subagent row hover card\n├── LICENSE # MIT\n├── icon.svg # bundle icon\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/ # the lead unit: orchestrator preset\n│ ├── index.js # subpath plugin `dsh-subagent-preset-select/lead`\n│ ├── preset.patch.yml # declaration: tool list + allowedAgentPresets + persona + pool tool row\n│ ├── icon.svg\n│ └── locale/{en,zh}.json\n├── worker/ # the worker unit: writable, shell-enabled, web-enabled teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── reader/ # the reader unit: read-only teammate preset\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json\n├── researcher/ # the researcher unit: read-only research with web search and fetch\n│ └── index.js, preset.patch.yml, icon.svg, locale/{en,zh}.json…"
+    }
+  ],
   "stars": [],
   "starInventory": [
     {
@@ -219,18 +260,30 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "8 own commits across three repositories",
-      "summary": "The day produced **8** own commits with no automated commits, PRs, issues, reviews, releases, or discussions. In `sogeisetsu/dsh-openchamber-plugins`, four documentation commits tightened release workflow: a shared-update self-check before publishing, stating shared updates once outside per-bundle notes, splitting plugin guidance into on-demand references, and adding context discipline rules. In `sogeisetsu/sogeisetsu`, three commits removed the `sed` dependency from the pre-commit hook in favor of shell built-in `printf`, condensed `AGENTS.md` to a top-level red-line quick reference pointing only to authoritative sources, and added a pre-commit gate that blocks direct commits to `main`. In `sogeisetsu/subagent-preset-select`, one commit trimmed `AGENTS.md` and added a verified-DSH source reference plus drift checks.",
-      "releaseNotes": []
+      "headline": "14 own commits plus 2 automated across 3 repos",
+      "summary": "The day produced **14** own commits plus 2 automated commits by `github-actions[bot]` across three repositories. In `sogeisetsu/dsh-openchamber-plugins`, 7 commits updated agent documentation and added a `write-plugin-docs` skill. In `sogeisetsu/subagent-preset-select`, 4 commits prepared the v2.2.2 release, added bilingual Overview images, split Detail docs, and trimmed `AGENTS.md`. In `sogeisetsu/sogeisetsu`, 3 own commits removed the `sed` dependency from pre-commit hooks, condensed `AGENTS.md`, and added a pre-commit gate blocking direct commits to `main`. A release `v2.2.2` was published for `sogeisetsu/subagent-preset-select` with new bilingual Detail docs, Overview screenshots, rewritten short descriptions, and corrected README version references.",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v2.2.2",
+          "summary": "The plugin Overview now uses dedicated bilingual Detail docs (`docs/DETAIL.md` / `docs/DETAIL.zh.md`) instead of the full README. New bilingual Overview screenshots (`overview.png` / `overview.zh.png`, 1600×900) from a real DSH `0.4.0-rc.2` session are included. All plugin and component short descriptions were rewritten to two user-facing sentences. README version examples were corrected from `1.14.1` to `2.2.2` and Chinese terminology was unified."
+        }
+      ]
     },
     "zh": {
-      "headline": "三个仓库共 8 次本人提交",
-      "summary": "全天产出 **8** 次本人提交，无自动提交、PR、Issue、评审、发布或讨论。在 `sogeisetsu/dsh-openchamber-plugins` 中，四次文档提交收紧发布流程：发布前增加共享更新自检、在逐包说明外统一陈述一次共享更新、将插件指引拆分为按需参考、新增上下文纪律规则。在 `sogeisetsu/sogeisetsu` 中，三次提交将 pre-commit 钩子对 `sed` 的依赖改为 shell 内置 `printf`、将 `AGENTS.md` 压缩为顶部红线速查并仅指回权威来源、新增 pre-commit 闸门拦截对 `main` 的直接提交。在 `sogeisetsu/subagent-preset-select` 中，一次提交精简 `AGENTS.md` 并补充经验证的 DSH 来源引用与漂移检查。",
-      "releaseNotes": []
+      "headline": "3 个仓库共 14 次本人提交，另有 2 次自动提交",
+      "summary": "当天在三个仓库共产生 **14** 次本人提交，另有 2 次由 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 有 7 次提交，更新智能体文档并新增 `write-plugin-docs` 技能。`sogeisetsu/subagent-preset-select` 有 4 次提交，准备 v2.2.2 发布、新增双语 Overview 图片、拆分 Detail 文档、精简 `AGENTS.md`。`sogeisetsu/sogeisetsu` 有 3 次本人提交，移除 pre-commit 钩子对 `sed` 的依赖、收敛 `AGENTS.md`、新增拦截 `main` 直接提交的 pre-commit 闸门。`sogeisetsu/subagent-preset-select` 发布了 `v2.2.2`，包含新的双语 Detail 文档、Overview 截图、重写的短描述和修正后的 README 版本引用。",
+      "releaseNotes": [
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v2.2.2",
+          "summary": "插件 Overview 改用独立的双语 Detail 文档（`docs/DETAIL.md` / `docs/DETAIL.zh.md`），不再直接展示完整 README。新增双语 Overview 截图（`overview.png` / `overview.zh.png`，1600×900，取自 DSH `0.4.0-rc.2` 真实会话）。所有插件与组件的短描述改为面向使用者的两句话。README 中的过期版本示例 `1.14.1` 修正为 `2.2.2`，中文术语统一为预设、子智能体、Lead。"
+        }
+      ]
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "f0cd9c1cf23f0bf81076d950ee6a5c53095877f15fffbc16751e8cb8a7e021df"
+  "dataHash": "f2a69e2c836d77e368bc24b24056d45ae9d5f3b823073cbfca2caa005f93ac06"
 }
