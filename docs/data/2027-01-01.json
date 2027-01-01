@@ -3,7 +3,7 @@
   "windowStart": "2027-01-01T00:00:00+08:00",
   "windowEnd": "2027-01-02T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-01T12:51:06.676Z",
+  "generatedAt": "2027-01-01T14:51:15.126Z",
   "empty": false,
   "totals": {
     "commits": 60,
@@ -326,7 +326,7 @@
           "ts": "2026-12-31T16:20:30Z"
         }
       ],
-      "automated": 19,
+      "automated": 21,
       "automatedBots": [
         "github-actions[bot]"
       ]
@@ -351,7 +351,7 @@
       "automatedBots": []
     }
   ],
-  "automatedCommits": 19,
+  "automatedCommits": 21,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -507,34 +507,34 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "60 own commits plus 19 automated by github-actions[bot] across 4 repos",
-      "summary": "The day produced **60** own commits plus 19 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 43 commits refreshed Chinese documentation across ten plugins including `dsh-summary-command`, `dsh-style-switcher`, `dsh-selection-tools`, `dsh-model-favorites`, `dsh-mermaid`, `dsh-markdown-table-to-clipboard`, `dsh-large-text-paste`, `dsh-git-operations`, and `dsh-files-show-hidden`. In `sogeisetsu/subagent-preset-select`, 12 commits delivered two releases: `v2.3.0` added structured `task_report` endings for Worker, Reader, Researcher, Reviewer, and Verifier presets, derived six capabilities (`read`, `write`, `shell`, `web`, `team`, `delegate`) from mounted rows and `tool-fs` config, introduced `task-report/` and `capabilities/` directories with a `./task-report` export, and added `js-yaml` as a runtime dependency; `v2.2.2` replaced the plugin Overview with dedicated bilingual `DETAIL.md`/`DETAIL.zh.md`, added 1600×900 Overview screenshots from DSH `0.4.0-rc.2`, rewrote component descriptions to two user-facing sentences, and corrected README version references and terminology.",
+      "headline": "60 own commits plus 21 automated by github-actions[bot] across 4 repos",
+      "summary": "The day produced **60** own commits plus 21 automated commits by `github-actions[bot]` across four repositories. In `sogeisetsu/dsh-openchamber-plugins`, 43 commits refreshed Chinese documentation for ten plugins including `dsh-summary-command`, `dsh-style-switcher`, `dsh-selection-tools`, `dsh-model-favorites`, `dsh-mermaid`, `dsh-markdown-table-to-clipboard`, `dsh-large-text-paste`, `dsh-git-operations`, and `dsh-files-show-hidden`. In `sogeisetsu/subagent-preset-select`, 12 commits delivered two releases: `v2.3.0` added structured `task_report` endings for Worker, Reader, Researcher, Reviewer, and Verifier presets, derived six capabilities (`read`, `write`, `shell`, `web`, `team`, `delegate`) from mounted rows and `tool-fs` config, introduced `task-report/` and `capabilities/` directories with a `./task-report` export, and added `js-yaml` as a runtime dependency; `v2.2.2` replaced the plugin Overview with dedicated bilingual `docs/DETAIL.md` and `docs/DETAIL.zh.md`, added 1600×900 Overview screenshots `docs/overview.png` and `docs/overview.zh.png`, rewrote component descriptions to two user-facing sentences, and corrected README version references and terminology.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.3.0",
-          "summary": "Release v2.3.0 makes five teammate presets (Worker, Reader, Researcher, Reviewer, Verifier) end with a structured `task_report` containing `status`, `summary`, optional `changes`, `commands` with real exit codes, `evidence`, `blockers`, and `unverified`; Lead treats each report as a claim to verify. `preset_pool list`/`set` now derive six capabilities (`read`, `write`, `shell`, `web`, `team`, `delegate`) from active rows and `tool-fs` config, showing badges in the session panel hover cards and a capabilities line in the Subagent presets group hover card alongside the latest valid `task_report` status and summary. New `task-report/` and `capabilities/` directories and a `./task-report` export are added; `js-yaml` becomes a runtime dependency for parsing preset declaration configs. `subagent_fork` still inherits the parent preset and cannot switch roles — use a new `subagent` with a self-contained task description instead."
+          "summary": "Release v2.3.0 introduces structured `task_report` endings for five teammate presets (Worker, Reader, Researcher, Reviewer, Verifier) with status, summary, changes, commands with real exit codes, evidence, blockers, and unverified items. It derives six capabilities (read, write, shell, web, team, delegate) from active preset rows and tool-fs config, shows them in session panel hover cards and preset group hover cards, and adds `task-report/` and `capabilities/` directories plus a `./task-report` export. The release also adds `js-yaml` as a runtime dependency for parsing preset declarations and notes that `subagent_fork` still inherits the parent preset and cannot be used to switch roles."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.2",
-          "summary": "Release v2.2.2 replaces the plugin Overview with dedicated bilingual `docs/DETAIL.md` and `docs/DETAIL.zh.md` pointed to by `meta.detail`, so the plugin page shows user-facing features, usage, limits, and license instead of the full README. Adds 1600×900 Overview screenshots (`docs/overview.png`, `docs/overview.zh.png`) captured from DSH `0.4.0-rc.2` showing Lead selecting presets for each subagent and the session panel displaying the active presets. Rewrites plugin and component short descriptions to two user-facing sentences, aligning `package.json` `description` with `locale/en.json`. Fixes README by updating the stale version example from `1.14.1` to `2.2.2`, unifying Chinese terminology (预设, 子智能体, Lead), and adding bilingual tables of contents."
+          "summary": "Release v2.2.2 replaces the plugin Overview with dedicated bilingual detail documents `docs/DETAIL.md` and `docs/DETAIL.zh.md` referenced via `meta.detail`, adds 1600×900 Overview screenshots `docs/overview.png` and `docs/overview.zh.png` from real DSH 0.4.0-rc.2 session panels, rewrites all component descriptions to two user-facing sentences, and corrects README version examples from 1.14.1 to 2.2.2 while unifying Chinese terminology (预设, 子智能体, Lead) and adding bilingual tables of contents. No plugin code, preset declarations, tools, or UI logic changed."
         }
       ]
     },
     "zh": {
-      "headline": "4 个仓库共 60 次本人提交，另有 19 次由 github-actions[bot] 自动提交",
-      "summary": "全天产出 **60** 次本人提交，另有 19 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，43 次提交刷新了十个插件的中文文档，涵盖 `dsh-summary-command`、`dsh-style-switcher`、`dsh-selection-tools`、`dsh-model-favorites`、`dsh-mermaid`、`dsh-markdown-table-to-clipboard`、`dsh-large-text-paste`、`dsh-git-operations` 与 `dsh-files-show-hidden`。在 `sogeisetsu/subagent-preset-select` 中，12 次提交发布了两个版本：`v2.3.0` 让 Worker、Reader、Researcher、Reviewer、Verifier 五个队友预设都以结构化 `task_report` 收尾，包含 `status`、`summary`、可选 `changes`、`commands`（含真实退出码）、`evidence`、`blockers`、`unverified`，并把渲染报告作为最终答复；Lead 编排提示将队友报告视为待核对声明。`preset_pool list`/`set` 现在从实际挂载行与 `tool-fs` 配置推导 `read`、`write`、`shell`、`web`、`team`、`delegate` 六项能力，在会话面板悬浮卡显示能力徽章、分组悬浮卡增加能力行，并展示最近一次有效 `task_report` 的状态与摘要。新增 `task-report/` 与 `capabilities/` 目录及 `./task-report` 导出；`js-yaml` 纳入运行时依赖用于解析预设声明配置。`subagent_fork` 仍继承父预设，不能用它切换角色；需新角色时请用新的 `subagent` 并附自包含任务说明。`v2.2.2` 将插件详情页改用独立的双语 `DETAIL.md`/`DETAIL.zh.md`，新增 1600×900 的中英文 Overview 截图（取自 DSH `0.4.0-rc.2` 真实会话面板），重写组件短描述为面向使用者的两句话，修正 README 过期版本示例与中英文术语。在 `sogeisetsu/sogeisetsu` 中，3 次本人提交加 19 次自动提交移除了 pre-commit 钩子对 `sed` 的依赖，改用 shell 内置 `printf`；收敛 `AGENTS.md` 为顶部红线速查，纯事实指回权威来源；加入 pre-commit 闸门拦截 `main` 上的直接提交。在 `sogeisetsu/opencode-agent-sandbox` 中，2 次提交补充了 JIT 流程图的热点入口、退出分类与分派方式，并收录 CPython 3.15 分层执行与 Copy-and-Patch 机制。",
+      "headline": "60 次本人提交，另有 21 次由 github-actions[bot] 自动提交，涉及 4 个仓库",
+      "summary": "当天共产生 **60** 次本人提交，另有 21 次由 `github-actions[bot]` 自动提交，分布在四个仓库。在 `sogeisetsu/dsh-openchamber-plugins` 中，43 次提交刷新了十个插件的中文文档，包括 `dsh-summary-command`、`dsh-style-switcher`、`dsh-selection-tools`、`dsh-model-favorites`、`dsh-mermaid`、`dsh-markdown-table-to-clipboard`、`dsh-large-text-paste`、`dsh-git-operations` 和 `dsh-files-show-hidden`。在 `sogeisetsu/subagent-preset-select` 中，12 次提交发布了两个版本：`v2.3.0` 为 Worker、Reader、Researcher、Reviewer、Verifier 五个队友预设加入结构化 `task_report` 收尾，从实际挂载行与 `tool-fs` 配置推导 `read`、`write`、`shell`、`web`、`team`、`delegate` 六项能力并在会话面板悬浮卡与分组悬浮卡中展示，新增 `task-report/` 与 `capabilities/` 目录及 `./task-report` 导出，并引入 `js-yaml` 作为运行时依赖；`v2.2.2` 将插件详情页改为独立的双语 `docs/DETAIL.md` 与 `docs/DETAIL.zh.md`，新增 1600×900 的中英文 Overview 截图 `docs/overview.png` 与 `docs/overview.zh.png`，将所有组件短描述改写为面向使用者的两句话，并修正 README 中的版本示例与中英文术语。在 `sogeisetsu/sogeisetsu` 中，3 次本人提交加上 21 次自动提交移除了 pre-commit 钩子对 `sed` 的依赖，改用 shell 内置 `printf`；精简 `AGENTS.md` 为顶部红线速查并指回权威来源；新增 pre-commit 闸门拦截对 `main` 的直接提交。在 `sogeisetsu/opencode-agent-sandbox` 中，2 次提交补充了 JIT 流程图的热点入口、退出分类与分派方式，并收录了 CPython 3.15 分层执行与 Copy-and-Patch 细节。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.3.0",
-          "summary": "v2.3.0 让 Worker、Reader、Researcher、Reviewer、Verifier 五个队友预设都挂载 `task_report` 并以结构化报告收尾，包含 `status`、`summary`、可选 `changes`、`commands`（含真实退出码）、`evidence`、`blockers`、`unverified`，渲染后的报告作为最终答复；Lead 编排提示把队友报告当作待核对声明。`preset_pool list`/`set` 现在从活动组合行与 `tool-fs` 配置推导 `read`、`write`、`shell`、`web`、`team`、`delegate` 六项能力，在会话面板的 **Subagents** 悬浮卡显示能力徽章，**Subagent presets** 分组悬浮卡增加能力行，并显示最近一次有效 `task_report` 的状态与摘要。新增 `task-report/` 与 `capabilities/` 目录以及 `./task-report` 导出；`js-yaml` 成为运行时依赖，用于解析预设的声明配置。`subagent_fork` 仍继承父预设，不能用它切换角色；需要新角色时请用新的 `subagent` 并附上自包含的任务说明。"
+          "summary": "v2.3.0 为 Worker、Reader、Researcher、Reviewer、Verifier 五个队友预设加入结构化 `task_report` 收尾，包含 status、summary、可选 changes、commands（含真实退出码）、evidence、blockers、unverified，并以渲染报告作为最终答复；从活动预设行与 tool-fs 配置推导 read、write、shell、web、team、delegate 六项能力，在会话面板悬浮卡与预设分组悬浮卡中显示能力徽章与最近一次有效 task_report 的状态摘要；新增 task-report/ 与 capabilities/ 目录及 ./task-report 导出；引入 js-yaml 作为运行时依赖解析预设声明配置；说明 subagent_fork 仍继承父预设，不能用于切换角色。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.2.2",
-          "summary": "v2.2.2 将插件详情页（Overview）改用独立的双语简介 `docs/DETAIL.md` 与 `docs/DETAIL.zh.md`，`meta.detail` 指向它们，插件页不再把整本 README 当作详情展示，只保留面向使用者的功能、用法、限制与许可证。新增中英文 1600×900 Overview 图（`docs/overview.png`、`docs/overview.zh.png`），取自 DSH `0.4.0-rc.2` 的真实会话面板截图，展示 Lead 为每个子智能体选择预设、会话面板显示各子智能体所用的预设。重写插件与 Lead、Worker、Reader、Researcher、Reviewer、Verifier、pool、roster-filter 等组件的短描述为面向使用者的两句话，`package.json` `description` 与 `locale/en.json` 保持一致。修正 README：过期版本示例 `1.14.1` 改为 `2.2.2`，中文术语统一（预设、子智能体、Lead），补上中英文目录。"
+          "summary": "v2.2.2 将插件详情页改为独立的双语详情文档 docs/DETAIL.md 与 docs/DETAIL.zh.md，通过 meta.detail 引用，插件页不再展示整份 README；新增 1600×900 的中英文 Overview 截图 docs/overview.png 与 docs/overview.zh.png，取自 DSH 0.4.0-rc.2 真实会话面板；将插件卡片与 Lead、Worker、Reader、Researcher、Reviewer、Verifier、pool、roster-filter 的描述统一改写为面向使用者的两句话；修正 README 中过期版本示例 1.14.1 为 2.2.2，统一中文术语（预设、子智能体、Lead）并补全中英文目录。插件代码、预设声明、工具与 UI 逻辑均无变更。"
         }
       ]
     }
@@ -542,5 +542,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "cbc3e1298953947991b9a8160dcfc278551049df62443aea814b0c9eca8fdcf0"
+  "dataHash": "6845d894fdceb798b38380c57be72f7b2eb34d2c8f9ef16b90ee64e13073289a"
 }
