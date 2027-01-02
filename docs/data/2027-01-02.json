@@ -3,10 +3,10 @@
   "windowStart": "2027-01-02T00:00:00+08:00",
   "windowEnd": "2027-01-03T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-02T02:51:28.561Z",
+  "generatedAt": "2027-01-02T04:51:03.227Z",
   "empty": false,
   "totals": {
-    "commits": 6,
+    "commits": 11,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,34 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 5,
+      "count": 10,
       "own": true,
       "messages": [
+        {
+          "sha": "53917c60792a270b27613b5f16bef08d68dc665f",
+          "message": "docs(changelog): record dsh-mermaid 1.1.8 changes",
+          "ts": "2027-01-02T04:23:35Z"
+        },
+        {
+          "sha": "16b48a1aa8d2985cf63f22c496724d7cffafd1d4",
+          "message": "docs(dsh-mermaid): bump to 1.1.8 and document zoom button state",
+          "ts": "2027-01-02T04:20:23Z"
+        },
+        {
+          "sha": "2d23e73797a0c876a359002c0a6bce424b1465ef",
+          "message": "feat(dsh-mermaid): disable zoom control when a diagram fails to render",
+          "ts": "2027-01-02T04:20:21Z"
+        },
+        {
+          "sha": "0571f6512858035008024c2dde24e869d9cc2f1b",
+          "message": "docs(dsh-mermaid): bump to 1.1.7 and document composer image zoom",
+          "ts": "2027-01-02T03:01:16Z"
+        },
+        {
+          "sha": "705965c589bce7f111fe2e8bd68ba1eb238df0ef",
+          "message": "feat(dsh-mermaid): zoom composer draft image attachments",
+          "ts": "2027-01-02T03:01:15Z"
+        },
         {
           "sha": "0482e60d41593238e59d0fef525c430a2139153e",
           "message": "docs(selection-tools): bump to 0.5.60 and document quote dividers",
@@ -65,13 +90,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 12,
+      "automated": 14,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 12,
+  "automatedCommits": 14,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -210,18 +235,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "6 own commits plus 12 automated by github-actions[bot]",
-      "summary": "Across three repositories, the day produced **6** own commits and 12 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, five commits updated documentation and added a feature: bumped `selection-tools` to 0.5.60 with notes on quote dividers, introduced presentational dividers between sent quotes, unwrapped CJK soft line breaks that rendered as spaces in Chinese docs, redirected README reference links to the docs index, and corrected the `translate-zh-en` skill origin to self-written. In `sogeisetsu/opencode-agent-sandbox`, one commit added a Chinese knowledge entry analyzing ingredients and recipe differences for 松莪粉皮炖鸡. The `sogeisetsu/sogeisetsu` repo received only the 12 automated commits. No pull requests, issues, reviews, releases, stars, or discussions were recorded.",
+      "headline": "11 own commits plus 14 automated",
+      "summary": "Across three repositories, **11** own commits were made and 14 automated commits by `github-actions[bot]` landed in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, ten commits updated documentation and added features for `dsh-mermaid` and `selection-tools`: changelog entries for `dsh-mermaid` 1.1.8 and 1.1.7, a zoom control disable when diagrams fail to render, composer draft image zoom, `selection-tools` 0.5.60 with presentational dividers between sent quotes, CJK soft line break fixes, README reference note updates, and a correction to `translate-zh-en` origin. In `sogeisetsu/opencode-agent-sandbox`, one commit added a knowledge entry for 松莪粉皮炖鸡 ingredient analysis and two recipe variants.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "6 次本人提交，另有 12 次由 github-actions[bot] 自动提交",
-      "summary": "在三个仓库中，当天产生 **6** 次本人提交和 12 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，五次提交更新了文档并新增功能：将 `selection-tools` 升级到 0.5.60 并记录引用分隔符，增加发送引用间的展示性分隔符，去除中文文档中渲染为空格的 CJK 软换行，将 README 参考链接指向文档索引，并将 `translate-zh-en` 技能来源修正为自写。在 `sogeisetsu/opencode-agent-sandbox` 中，一次提交新增中文知识条目，辨析松莪粉皮炖鸡的食材与两份菜谱的差异。`sogeisetsu/sogeisetsu` 仅收到 12 次自动提交。当天无拉取请求、Issue、评审、发布、Star 或讨论记录。",
+      "headline": "11 次本人提交，另有 14 次自动提交",
+      "summary": "在三个仓库中共完成 **11** 次本人提交，另有 14 次由 `github-actions[bot]` 自动提交至 `sogeisetsu/sogeisetsu`。`sogeisetsu/dsh-openchamber-plugins` 十次提交涉及文档与功能：为 `dsh-mermaid` 1.1.8 与 1.1.7 写入更新日志、渲染失败时禁用缩放控制、支持草稿图片缩放；`selection-tools` 升至 0.5.60 并新增引用间的展示性分隔线；修复 CJK 软换行渲染为空格、更新 README 参考链接、修正 `translate-zh-en` 来源为自写。`sogeisetsu/opencode-agent-sandbox` 一次提交收录松莪粉皮炖鸡食材辨析与两份菜谱差异。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "4faa90ca5bf16d67ad1478cebc98d500d8c80e512d30b37ae966a6f748f26016"
+  "dataHash": "71b9c8e841bc1daef5d74430d20cb4ba8fb22ff532b094237b76ab3af70d3bab"
 }
