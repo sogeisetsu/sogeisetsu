@@ -3,10 +3,10 @@
   "windowStart": "2027-01-02T00:00:00+08:00",
   "windowEnd": "2027-01-03T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-02T08:51:06.750Z",
+  "generatedAt": "2027-01-02T10:51:07.042Z",
   "empty": false,
   "totals": {
-    "commits": 30,
+    "commits": 40,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,54 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 26,
+      "count": 35,
       "own": true,
       "messages": [
+        {
+          "sha": "9e8efb260c0de5281c9db877503b2e2b698073fb",
+          "message": "docs(model-picker): correct group label weight to 600",
+          "ts": "2027-01-02T09:20:04Z"
+        },
+        {
+          "sha": "39e9158aec0774cdc89d6791c75229e802a28b7a",
+          "message": "docs(sticky-headers): add sticky group header and wheel detent note",
+          "ts": "2027-01-02T09:20:02Z"
+        },
+        {
+          "sha": "d5e516f187d1db503967fbb6f00268bd37e5fd9d",
+          "message": "fix(large-text-paste): use txt file wording in Chinese copy",
+          "ts": "2027-01-02T09:11:16Z"
+        },
+        {
+          "sha": "da0f2929d62f9c5b38ed84d8da1edb8ad5fb4af7",
+          "message": "fix(large-text-paste): simplify keep-attachments tooltip copy",
+          "ts": "2027-01-02T09:05:26Z"
+        },
+        {
+          "sha": "53c9187fbd6078fe23069762a67bbc5fd0bc0efe",
+          "message": "docs(dsh-style-switcher): update changelog for 1.20.0",
+          "ts": "2027-01-02T08:58:18Z"
+        },
+        {
+          "sha": "ea237f7fe4b0bf0991d9b9962b2796605c17888e",
+          "message": "fix(style-switcher): update IBM Chinese slogan",
+          "ts": "2027-01-02T08:53:36Z"
+        },
+        {
+          "sha": "5bd76a91ba2b20d9c42d29484019c7eb53add6e9",
+          "message": "fix(style-switcher): disallow terminal punctuation in slogans",
+          "ts": "2027-01-02T08:48:20Z"
+        },
+        {
+          "sha": "b2c04eb75f443e8167871903a480ef3e94837f76",
+          "message": "fix(style-switcher): update OpenCode Chinese slogan",
+          "ts": "2027-01-02T08:45:42Z"
+        },
+        {
+          "sha": "dfea0b9524b63286bf034cb2177cd3626500a788",
+          "message": "feat(style-switcher): add per-look localized hero slogans",
+          "ts": "2027-01-02T08:43:59Z"
+        },
         {
           "sha": "a07ca0fa093cfdb793d50546e2cc14cf3b8e122a",
           "message": "fix(selection-tools): show quote dividers on unclamped bubbles",
@@ -177,9 +222,14 @@
     },
     {
       "repo": "sogeisetsu/opencode-agent-sandbox",
-      "count": 1,
+      "count": 2,
       "own": true,
       "messages": [
+        {
+          "sha": "822f855c1c000185317f9f127b28300ab8e8d5af",
+          "message": "docs(knowledge): 收录吸顶分组与滚动落点的滚轮钳位机制",
+          "ts": "2027-01-02T09:20:07Z"
+        },
         {
           "sha": "c09021e2be6953dc48e63c80a77504e75e3e2d22",
           "message": "docs(knowledge): 收录松莪粉皮炖鸡食材辨析与两份菜谱差异",
@@ -194,13 +244,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 18,
+      "automated": 20,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 18,
+  "automatedCommits": 20,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -348,24 +398,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "30 own commits plus 18 automated by github-actions[bot]",
-      "summary": "Across four repositories, **30** own commits were made and 18 automated commits by `github-actions[bot]` landed in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, 26 commits updated selection tools and style switcher: fixed quote dividers on unclamped bubbles, kept comment blocks on their own line after typed text, tinted ZCode composer chips with link accent, colored plain-text composer skill refs, and bumped docs to 0.5.64/1.19.13 with changelogs. A contributing guard was added to pre-commit checks and a human contributor guide replaced trimmed README sections. In `sogeisetsu/subagent-preset-select`, 3 commits shipped v2.4.0: added full task reports with exit codes, evidence, blockers, and unverified items to hover cards; introduced stale/missing markers for earlier-turn reports and teammates lacking latest-turn reports; improved turn tracking via Host projections and request-header tool detection. In `sogeisetsu/opencode-agent-sandbox`, 1 commit added a Chinese knowledge entry comparing two chicken recipes. The v2.4.0 release of `sogeisetsu/subagent-preset-select` bundles presets for lead, worker, reader, researcher, reviewer, verifier, roster-filter, preset-label, pool, task-report, and capabilities, requires DSH >=0.4.0-rc.1, and includes SHA256 checksums.",
+      "headline": "40 own commits plus 20 automated by github-actions[bot] across 4 repos",
+      "summary": "The day produced **40** own commits and 20 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` (35 commits), changes covered documentation fixes for model-picker group label weight, sticky-headers wheel detent notes, large-text-paste Chinese copy and tooltip wording, dsh-style-switcher changelog for 1.20.0, IBM and OpenCode Chinese slogan updates, per-look localized hero slogans, and selection-tools quote dividers on unclamped bubbles. In `sogeisetsu/subagent-preset-select` (3 commits), a release chore for v2.4.0 was cut, live report hover-card acceptance was documented, and full task reports with freshness markers were added to the hover card. In `sogeisetsu/opencode-agent-sandbox` (2 commits), knowledge docs were added for sticky group scrolling wheel detent mechanics and a culinary comparison of two chicken recipes. The `sogeisetsu/sogeisetsu` repo received only the 20 automated commits. A release `v2.4.0` was published for `sogeisetsu/subagent-preset-select`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "Release v2.4.0 makes subagent hover cards show complete task reports with full summary, changes, commands (real exit codes and output), evidence, blockers, and unverified items. Stale reports from earlier turns are marked \"earlier turn; no report for the latest turn\"; teammates exposing `task_report` but missing the latest ended turn are marked \"no report for the latest turn\". Host projections now record each report's `turn` and detect `task_report` availability from request-header tool lists, rebuilding older sessions from logs. The bundle includes presets for lead, worker, reader, researcher, reviewer, verifier, roster-filter, preset-label, pool, task-report, and capabilities."
+          "summary": "The hover card for subagents now displays the complete task report including full summary, changes, commands with real exit codes and output, evidence, blockers, and unverified items. Stale and missing markers were added: reports from earlier turns are labeled \"earlier turn; no report for the latest turn\", and teammates exposing `task_report` but not reporting in the latest ended turn are marked \"no report for the latest turn\". Turn tracking was improved by recording each report's turn and detecting `task_report` availability from request header tool lists; older sessions rebuild projections from logs. The bundle includes updated presets for lead, worker, reader, researcher, reviewer, verifier, roster-filter, preset-label, pool, task-report, and capabilities, with no new exports or dependencies."
         }
       ]
     },
     "zh": {
-      "headline": "30 次本人提交，另有 18 次由 github-actions[bot] 自动提交",
-      "summary": "跨四个仓库共完成 **30** 次本人提交，`github-actions[bot]` 在 `sogeisetsu/sogeisetsu` 产生 18 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 26 次提交：修复未钳制气泡的引用分隔符显示、让注释块在输入文本后保持独立行、为 ZCode 编辑器技能芯片着色链接强调色、给纯文本编辑器技能引用上色、文档版本号分别升至 0.5.64 与 1.19.13 并更新变更日志；在 pre-commit 检查中加入贡献守卫、用人工贡献者指南替换精简的 README 章节。`sogeisetsu/subagent-preset-select` 3 次提交发布 v2.4.0：悬浮卡现显示完整任务回报（含退出码、输出、证据、阻塞项、未验证项）；引入过期/缺失标记——更早一轮回报标注「较早一轮，最近一轮未回报」，暴露 `task_report` 却在最近一轮未回报的队友标注「最近一轮未回报」；Host 投影记录每份回报与回合结束的 `turn`，并从请求头工具列表检测 `task_report` 可用性，旧会话按日志重建。`sogeisetsu/opencode-agent-sandbox` 1 次提交新增中文知识条目，对比两份松莪粉皮炖鸡食谱差异。`sogeisetsu/subagent-preset-select` v2.4.0 打包 lead/worker/reader/researcher/reviewer/verifier/roster-filter/preset-label/pool/task-report/capabilities 等预设，要求 DSH >=0.4.0-rc.1，无新增导出或依赖，浏览器产物需完整重启 DSH，附带 SHA256 校验和。",
+      "headline": "40 次本人提交，另有 20 次由 github-actions[bot] 自动提交，涉及 4 个仓库",
+      "summary": "当天产出 **40** 次本人提交，另有 20 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins`（35 次提交）中，修正了 model-picker 分组标签字重、sticky-headers 滚轮钳位说明、large-text-paste 中文文案与工具提示、dsh-style-switcher 1.20.0 更新日志、IBM 与 OpenCode 中文口号、按外观本地化的 Hero 口号，以及 selection-tools 未钳位气泡上的引用分隔线。在 `sogeisetsu/subagent-preset-select`（3 次提交）中，发布了 v2.4.0 版本，记录了悬浮卡完整任务回报的验收，并在悬浮卡中展示完整任务回报与新鲜度标记。在 `sogeisetsu/opencode-agent-sandbox`（2 次提交）中，新增了吸顶分组与滚动落点滚轮钳位机制、松莪粉皮炖鸡食材辨析与两份菜谱差异的知识文档。`sogeisetsu/sogeisetsu` 仅收到 20 次自动提交。`sogeisetsu/subagent-preset-select` 发布了 v2.4.0 版本。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "v2.4.0 让子智能体悬浮卡展示完整任务回报：完整摘要、改动、命令（真实退出码与输出）、证据、阻塞项、未验证项。过期回报标注「较早一轮，最近一轮未回报」；暴露 `task_report` 却在最近结束一轮未回报的队友标注「最近一轮未回报」。Host 投影现在记录每份回报与回合结束的 `turn`，并从请求头工具列表检测 `task_report` 可用性；旧会话按日志重建投影。打包含 lead/worker/reader/researcher/reviewer/verifier/roster-filter/preset-label/pool/task-report/capabilities 等预设。"
+          "summary": "子智能体悬浮卡现在显示完整任务回报，包含完整摘要、改动、命令（含真实退出码与输出）、证据、阻塞项和未验证项。新增过期与缺失标记：来自更早一轮的回报标注「较早一轮，最近一轮未回报」；暴露 `task_report` 工具却在最近结束的一轮未回报的队友标注「最近一轮未回报」。回报轮次追踪更准确：Host 投影记录每份回报和每次回合结束的 `turn`，并从请求头工具列表检测 `task_report` 可用性；旧会话按日志重建投影。打包包含 lead、worker、reader、researcher、reviewer、verifier、roster-filter、preset-label、pool、task-report、capabilities 等预设的更新，无新增导出或依赖。"
         }
       ]
     }
@@ -373,5 +423,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "79c500e7abc37d314c9c56550e0c8a4c7dd9512bf710588862a4d4a1a72ecf05"
+  "dataHash": "90895bdb4af83b8962177c3c9f8d7296dd95055f3cfd55b09117d425475fb029"
 }
