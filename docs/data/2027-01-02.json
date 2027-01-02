@@ -3,10 +3,10 @@
   "windowStart": "2027-01-02T00:00:00+08:00",
   "windowEnd": "2027-01-03T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-02T04:51:03.227Z",
+  "generatedAt": "2027-01-02T06:36:36.455Z",
   "empty": false,
   "totals": {
-    "commits": 11,
+    "commits": 20,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,54 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 10,
+      "count": 19,
       "own": true,
       "messages": [
+        {
+          "sha": "8dd74119781125a12a42a3ece8310488491f98d9",
+          "message": "docs(checks): add contributing guard to pre-commit checks",
+          "ts": "2027-01-02T05:44:39Z"
+        },
+        {
+          "sha": "a0524d9f7543f11685b5cd10474b94da3bf62027",
+          "message": "docs(contributing): add human contributor guide and trim README sections",
+          "ts": "2027-01-02T05:44:38Z"
+        },
+        {
+          "sha": "539f44bd6ffd6b120f42d0335b83d675d6c40e30",
+          "message": "docs(selection-tools): bump to 0.5.63 and update changelog",
+          "ts": "2027-01-02T05:30:57Z"
+        },
+        {
+          "sha": "8471293747678375062689595ec7a0d8b87b657b",
+          "message": "fix(selection-tools): merge off-effort and reasoning note into one line",
+          "ts": "2027-01-02T05:30:56Z"
+        },
+        {
+          "sha": "afb9af65265dc8ffc2ceb53ae6c7a7c3e88e6511",
+          "message": "docs(changelog): separate numbered items with a single <br> and document rule",
+          "ts": "2027-01-02T05:09:45Z"
+        },
+        {
+          "sha": "4e3f45f245bb2c17c2b7e03b541429b1e8337c4d",
+          "message": "docs(selection-tools): bump to 0.5.62 and document connect fallback",
+          "ts": "2027-01-02T04:52:06Z"
+        },
+        {
+          "sha": "46be07322091a6a87e1e12eb689817f5a9941715",
+          "message": "fix(selection-tools): fall back to conversation model on pinned connect timeout",
+          "ts": "2027-01-02T04:52:05Z"
+        },
+        {
+          "sha": "30e7ebb81e17a8182ec5e59c3bf8d4e69fadce7d",
+          "message": "docs(selection-tools): bump to 0.5.61 and document pinned model ids",
+          "ts": "2027-01-02T04:41:28Z"
+        },
+        {
+          "sha": "ae8321ae64085392542855b550d32179d135eaeb",
+          "message": "fix(selection-tools): accept slash-containing pinned model ids",
+          "ts": "2027-01-02T04:41:27Z"
+        },
         {
           "sha": "53917c60792a270b27613b5f16bef08d68dc665f",
           "message": "docs(changelog): record dsh-mermaid 1.1.8 changes",
@@ -90,13 +135,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 14,
+      "automated": 16,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 14,
+  "automatedCommits": 16,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -235,18 +280,18 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "11 own commits plus 14 automated",
-      "summary": "Across three repositories, **11** own commits were made and 14 automated commits by `github-actions[bot]` landed in `sogeisetsu/sogeisetsu`. In `sogeisetsu/dsh-openchamber-plugins`, ten commits updated documentation and added features for `dsh-mermaid` and `selection-tools`: changelog entries for `dsh-mermaid` 1.1.8 and 1.1.7, a zoom control disable when diagrams fail to render, composer draft image zoom, `selection-tools` 0.5.60 with presentational dividers between sent quotes, CJK soft line break fixes, README reference note updates, and a correction to `translate-zh-en` origin. In `sogeisetsu/opencode-agent-sandbox`, one commit added a knowledge entry for 松莪粉皮炖鸡 ingredient analysis and two recipe variants.",
+      "headline": "20 own commits plus 16 automated commits by github-actions[bot]",
+      "summary": "Across three repositories, the day produced **20** own commits and 16 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins`, 19 commits updated documentation and fixed selection-tools behavior: added a contributing guard to pre-commit checks, introduced a human contributor guide, trimmed README sections, bumped selection-tools to 0.5.63/0.5.62/0.5.61 with changelog entries, merged off-effort and reasoning notes into one line, standardized changelog separators to a single `<br>`, documented pinned model IDs and a connect fallback, and made pinned model IDs accept slashes. In `sogeisetsu/opencode-agent-sandbox`, one commit added a Chinese knowledge entry comparing 松莪粉皮炖鸡 ingredients and two recipes. The `sogeisetsu/sogeisetsu` repository received only the 16 automated commits.",
       "releaseNotes": []
     },
     "zh": {
-      "headline": "11 次本人提交，另有 14 次自动提交",
-      "summary": "在三个仓库中共完成 **11** 次本人提交，另有 14 次由 `github-actions[bot]` 自动提交至 `sogeisetsu/sogeisetsu`。`sogeisetsu/dsh-openchamber-plugins` 十次提交涉及文档与功能：为 `dsh-mermaid` 1.1.8 与 1.1.7 写入更新日志、渲染失败时禁用缩放控制、支持草稿图片缩放；`selection-tools` 升至 0.5.60 并新增引用间的展示性分隔线；修复 CJK 软换行渲染为空格、更新 README 参考链接、修正 `translate-zh-en` 来源为自写。`sogeisetsu/opencode-agent-sandbox` 一次提交收录松莪粉皮炖鸡食材辨析与两份菜谱差异。",
+      "headline": "20 次本人提交，另有 16 次由 github-actions[bot] 自动提交",
+      "summary": "三个仓库共产生 **20** 次本人提交，另有 16 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins` 中，19 次提交更新了文档并修复了 selection-tools 行为：为 pre-commit 检查添加贡献守卫、新增人工贡献者指南并精简 README、将 selection-tools 依次升级到 0.5.63/0.5.62/0.5.61 并记录变更、将 off-effort 与 reasoning 备注合并为一行、统一 changelog 分隔符为单个 `<br>`、记录固定模型 ID 与 connect 回退策略、使固定模型 ID 支持斜杠。在 `sogeisetsu/opencode-agent-sandbox` 中，1 次提交新增中文知识条目，对比松莪粉皮炖鸡食材与两份菜谱差异。`sogeisetsu/sogeisetsu` 仅收到 16 次自动提交。",
       "releaseNotes": []
     }
   },
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "71b9c8e841bc1daef5d74430d20cb4ba8fb22ff532b094237b76ab3af70d3bab"
+  "dataHash": "3c02a2173cede0885866138a92cd4ceda3fb556b984bc4ec8d27e63b4eeb08ac"
 }
