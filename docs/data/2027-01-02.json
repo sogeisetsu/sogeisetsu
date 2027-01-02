@@ -3,10 +3,10 @@
   "windowStart": "2027-01-02T00:00:00+08:00",
   "windowEnd": "2027-01-03T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-02T12:51:11.395Z",
+  "generatedAt": "2027-01-02T14:51:10.170Z",
   "empty": false,
   "totals": {
-    "commits": 47,
+    "commits": 51,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -233,9 +233,29 @@
     },
     {
       "repo": "sogeisetsu/subagent-preset-select",
-      "count": 3,
+      "count": 7,
       "own": true,
       "messages": [
+        {
+          "sha": "60548789cbf4423b5cbe4508415917b1a23dbff0",
+          "message": "chore(release): 3.0.0",
+          "ts": "2027-01-02T12:58:25Z"
+        },
+        {
+          "sha": "4846b1d82febf71654221303dc5519c40e65a9f7",
+          "message": "docs: record stale and missing report marker acceptance",
+          "ts": "2027-01-02T12:52:02Z"
+        },
+        {
+          "sha": "c708be959f8e9ac019cce53247ce63b13f531114",
+          "message": "docs: record compact hover-card live acceptance",
+          "ts": "2027-01-02T12:09:40Z"
+        },
+        {
+          "sha": "e901651d9f2f7bab4206f63461bcf0deb2582d4c",
+          "message": "fix(preset-label): compact report status in hover card",
+          "ts": "2027-01-02T11:58:29Z"
+        },
         {
           "sha": "0dfacf6a081a668663996d04b046e7200300356d",
           "message": "chore(release): 2.4.0",
@@ -279,17 +299,25 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 22,
+      "automated": 24,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 22,
+  "automatedCommits": 24,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
   "releases": [
+    {
+      "repo": "sogeisetsu/subagent-preset-select",
+      "tag": "v3.0.0",
+      "name": "v3.0.0",
+      "url": "https://github.com/sogeisetsu/subagent-preset-select/releases/tag/v3.0.0",
+      "publishedAt": "2027-01-02T13:00:10Z",
+      "notes": "# v3.0.0\n\n## 中文\n\n### 这个版本在做什么\n\n- **子智能体悬浮卡收缩为状态与短摘要（破坏性变更）**：悬浮卡不再铺开 `task_report` 的改动、命令（含退出码与输出）、证据、阻塞项和未验证项，只保留预设行、能力徽章、状态行（含过期/缺失标记）和一行截断到 100 字符的摘要；文本两行夹紧，容器带高度上限与滚动兜底。DSH 随包 HoverCard 固定 244px 宽且无高度上限与滚动条，完整明细会把卡片撑出屏幕且无法滚动。\n- **完整报告仍在**：`task_report` 工具的结构化字段与渲染不变，子智能体仍以完整报告作为最终答复；需要明细时打开该子智能体的会话或查看会话事件即可。\n- **过期与缺失标记保留**：来自更早一轮的回报标注「较早一轮，最近一轮未回报」；暴露 `task_report` 却在一轮结束后没有回报的队友标注「最近一轮未回报」。\n\n### 升级注意（MAJOR 迁移）\n\n- 这是**破坏性 UI 变更**：若你此前依赖悬浮卡直接阅读改动/命令/证据等明细，升级后请改为打开对应子智能体会话查看最终答复与会话事件，或读取会话日志。\n- 无需改动 `lead-presets.json`、`subagent-only-presets.json` 或 profile 中的其他文件；Host 投影与工具 schema 均未变化。\n- `preset-label` 的浏览器产物需要**完整退出并重开 DSH** 后才会更新，仅开关插件不会重载客户端半边。\n\n### 安装包内容\n\n```text\ndsh-subagent-preset-select-3.0.0.tgz\n├── package.json # manifest：bundle 补丁列表、files、exports、peer/engines、js-yaml/zod 依赖、版本 3.0.0\n├── README.md / README-zh.md # 双语完整手册\n├── LICENSE # MIT\n├── icon.svg # 插件图标\n├── assets/subagent-row-preset-hover.png # README 里的子智能体行悬浮卡截图\n├── docs/{DETAIL.md,DETAIL.zh.md} # 插件详情页（Overview）的中英文简介\n├── docs/{overview.png,overview.zh.png} # 中英文 Overview 图\n├── locale/{en,zh}.json # bundle 卡片文案 + 按 UI 语言的 meta.detail\n├── lead/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # 编排主预设：agent_preset + preset_pool + 能力/回报指引\n├── worker/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # 可写、可跑命令、可联网的队友预设\n├── reader/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # 只读队友预设\n├── researcher/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # 只读、可搜索与抓取网页的队友预设\n├── reviewer/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # 只读审查队友预设\n├── verifier/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # 只读文件 + shell 的验证队友预设\n├── roster-filter/{index.js,cordis.patch.yml,icon.svg,locale/{en,zh}.json} # 预设可见性过滤单元\n├── preset-label/{index.js,client.js,cordis.patch.yml} # 包根行：摘要投影、会话面板分区与紧凑回报悬浮卡\n├── pool/{index.js,tool.js,format.js,cordis.patch.yml,icon.svg,locale/{en,zh}.json} # 池播种/升级与 preset_pool/preset_visibility 工具\n├── task-report/{index.js,format.js} # task_report 工具与共享校验/渲染\n└── capabilities/index.js # 从活动组合行与 tool-fs 配置推导预设能力\n```\n\n### 安装\n\n**通过 DeepSeek Harness 界面安装（推荐）：**\n\n1. 点击左侧边栏的 **插件**。\n2. 点击 **添加插件**，粘贴 `dsh-subagent-preset-select@3.0.0`（不写版本则安装最新版）或 GitHub 仓库地址 `https://github.com/sogeisetsu/subagent-preset-select`。\n3. 确认安装，等插件出现在列表里并处于启用状态。\n4. 打开 **设置 → Agent 预设**（设置里的顶层入口），选择 **Lead**。\n5. 新建一个**新会话**（预设会在会话启动时绑定，已打开的会话保持原预设）；浏览器产物更新需完整退出并重开 DSH。\n\n其它方式（装到的都是同一个精简包）：\n\n- npm CLI：`dsh plugin --profile desktop add dsh-subagent-preset-select@3.0.0`\n- Release 压缩包：下载 `dsh-subagent-preset-select-3.0.0.tgz`，执行 `dsh plugin --profile desktop add dsh-subagent-preset-select-3.0.0.tgz`\n- Git 地址：`dsh plugin --profile desktop add github:sogeisetsu/subagent-preset-select#v3.0.0`\n- 本地仓库：在 Plugins → Add plugin 里填仓库根目录的绝对路径\n\n### 要求\n\n- DSH `0.4.0-rc.1` 或更高版本（`engines.dsh`: `>=0.4.0-rc.1`，无上限）。\n\n### 回滚\n\n- 在 **设置 → Agent 预设** 把新会话默认切回 `Standard`，或在 Plugins 页禁用/卸载。\n- 若要恢复悬浮卡里的完整明细，先卸载 3.0.0，再安装 `dsh-subagent-preset-select@2.4.0` 并完整重启 DSH；卸载不会删除 `lead-presets.json` 或 `subagent-only-presets.json`。\n\n### 校验和\n\n- 附 `SHA256SUMS.txt`，用 `sha256sum -c SHA256SUMS.txt` 或 Windows `Get-FileHash` 核对。\n\n## English\n\n### What this release changes\n\n- **The subagent hover card is compact again (breaking UI change)**: it no longer expands `task_report` details (changes, commands with exit codes and output, evidence, blockers, unverified). It keeps the preset line, capability badges, status line with stale/missing markers, and one summary line capped at 100 characters with a two-line clamp, height cap, and scroll fallback. DSH's shipped compact HoverCard is 244px wide with no height cap or scrollbar, so full details overflowed the viewport with no way to scroll.\n- **Full reports are still available**: the `task_report` schema and rendered output are unchanged, and a teammate still ends with the full report as its final answer. Open the child session or inspect Session events when you need the details.\n- **Stale and missing markers stay**: a report from an earlier turn reads \"Report: <status> (earlier turn; no report for the latest turn)\"; a teammate that exposes `task_report` but ended a turn without reporting reads \"Report: no report for the latest turn\".\n\n### Migration notes (MAJOR)\n\n- This is a **breaking UI change**: if you relied on reading changes, commands, or evidence directly in the hover card, open the child session to read its final answer and Session events, or inspect the session log instead.\n- No changes are needed to `lead-presets.json`, `subagent-only-presets.json`, or other profile files; Host projections and the tool schema are unchanged.\n- The `preset-label` browser artifact updates only after a **full quit and reopen of DSH**; toggling the plugin does not reload the client half.\n\n### Bundled files\n\n```text\ndsh-subagent-preset-select-3.0.0.tgz\n├── package.json # manifest: bundle patch list, files, exports, peer/engines, js-yaml/zod deps, version 3.0.0\n├── README.md / README-zh.md # bilingual full manual\n├── LICENSE # MIT\n├── icon.svg # bundle icon\n├── assets/subagent-row-preset-hover.png # README screenshot of the subagent row hover card\n├── docs/{DETAIL.md,DETAIL.zh.md} # plugin Overview docs per language\n├── docs/{overview.png,overview.zh.png} # bilingual 16:9 Overview images\n├── locale/{en,zh}.json # bundle card text + meta.detail per UI language\n├── lead/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # orchestrator preset: agent_preset + preset_pool + report/capability guidance\n├── worker/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # writable, shell-enabled, web-enabled teammate preset\n├── reader/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # read-only teammate preset\n├── researcher/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # read-only teammate with web search and fetch\n├── reviewer/{index.js,preset.patch.yml,icon.svg,locale/{en,zh}.json} # read-only review teammate…"
+    },
     {
       "repo": "sogeisetsu/subagent-preset-select",
       "tag": "v2.4.0",
@@ -433,24 +461,34 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "47 own commits plus 22 automated by github-actions[bot]",
-      "summary": "Across four repositories the user authored **47 commits** and bots added **22 automated commits** by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` there were **42 commits** tightening CI and documentation: a zero-dependency PR checks workflow was added, contributing guides were rewritten to make checkout, verification, conventions and PR steps actionable, a PR template was introduced, the `npm-publish-no-release` skill was documented, and several Chinese copy fixes were applied. `sogeisetsu/subagent-preset-select` received **3 commits** — a release chore for `v2.4.0`, a note recording live hover-card acceptance, and a feature showing full task reports with freshness markers in the hover card. `sogeisetsu/opencode-agent-sandbox` got **2 commits** adding Chinese knowledge entries about sticky group headers with wheel detents and a chicken-stew recipe comparison. The profile repo `sogeisetsu/sogeisetsu` had no user commits but **22 automated commits** from `github-actions[bot]`. A release `v2.4.0` was published for `sogeisetsu/subagent-preset-select` with complete task reports in hover cards, stale/missing turn markers, and improved turn tracking; it bundles presets for lead, worker, reader, researcher, reviewer and verifier roles and requires DSH `>=0.4.0-rc.1`.",
+      "headline": "51 own commits plus 24 automated by github-actions[bot]",
+      "summary": "Across four repositories the user made **51** commits and the bot `github-actions[bot]` added 24 automated commits. In `sogeisetsu/dsh-openchamber-plugins` 42 commits touched CI workflows, contributing docs, agent skill docs, and a Chinese copy fix for large-text paste. In `sogeisetsu/subagent-preset-select` 7 commits delivered two releases — `v2.4.0` (full hover-card reports with stale/missing markers) and `v3.0.0` (breaking UI change: hover card collapsed to status + one-line summary, full reports moved to child sessions). In `sogeisetsu/opencode-agent-sandbox` 2 commits added Chinese knowledge entries on sticky-group wheel detents and a chicken-stew recipe comparison. The `sogeisetsu/sogeisetsu` repo received only the 24 automated commits. Two releases were published on the same day for `subagent-preset-select`: `v2.4.0` at 07:45 UTC and `v3.0.0` at 13:00 UTC.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v3.0.0",
+          "summary": "Breaking UI change: the subagent hover card no longer expands task_report details (changes, commands, evidence, blockers, unverified). It now shows only the preset line, capability badges, status line with stale/missing markers, and a single summary line capped at 100 characters with a two-line clamp, height cap, and scroll fallback. Full reports remain available via the child session or session events. Stale and missing markers are preserved."
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "The hover card now displays the full task report including summary, changes, commands with real exit codes and output, evidence, blockers and unverified items. Reports from earlier turns are marked \"earlier turn; no report for the latest turn\"; teammates exposing `task_report` but silent in the latest ended turn are marked \"no report for the latest turn\". Host projections record each report's `turn` and detect `task_report` availability from request headers, rebuilding older sessions from logs. The bundle contains presets for lead, worker, reader, researcher, reviewer, verifier, roster-filter, preset-label, pool and task-report, plus capability inference."
+          "summary": "Hover card now displays the complete task report: full summary, changes, commands with real exit codes and output, evidence, blockers, and unverified items. Adds stale and missing markers — reports from earlier turns marked \"earlier turn; no report for latest turn\", teammates exposing task_report but not reporting in the latest ended turn marked \"no report for latest turn\". Host projections now record turn of each report and turn end, and detect task_report availability from request header tool list; older sessions rebuild projections from logs."
         }
       ]
     },
     "zh": {
-      "headline": "47 次本人提交，另有 22 次由 github-actions[bot] 自动提交",
-      "summary": "在四个仓库中，用户共提交 **47 次**，机器人 `github-actions[bot]` 另产生 **22 次自动提交**。`sogeisetsu/dsh-openchamber-plugins` 有 **42 次提交**，完善 CI 与文档：新增零依赖 PR 检查工作流，重写贡献指南使检出、验证、规范与 PR 步骤可落地，引入 PR 模板，记录 `npm-publish-no-release` 技能，并修正多处中文文案。`sogeisetsu/subagent-preset-select` 有 **3 次提交** —— `v2.4.0` 发布例行提交、记录悬浮卡实测通过、新增在悬浮卡展示完整任务回报与新鲜度标记。`sogeisetsu/opencode-agent-sandbox` 有 **2 次提交**，新增吸顶分组与滚轮钳位机制、松莪粉皮炖鸡食材辨析两篇中文知识条目。个人主页仓库 `sogeisetsu/sogeisetsu` 无本人提交，仅 **22 次自动提交** 来自 `github-actions[bot]`。`sogeisetsu/subagent-preset-select` 发布 `v2.4.0`：悬浮卡现显示完整任务回报（摘要、改动、含退出码与输出的命令、证据、阻塞项、未验证项），较早轮次与最近一轮未回报分别标记，Host 投影按 `turn` 记录并从请求头工具列表检测 `task_report` 可用性；打包含 lead/worker/reader/researcher/reviewer/verifier 等预设，需 DSH `>=0.4.0-rc.1`，升级无需改配置，浏览器产物需完整重启 DSH。",
+      "headline": "51 次本人提交，另有 24 次由 github-actions[bot] 自动提交",
+      "summary": "在四个仓库中，用户共提交 **51** 次，`github-actions[bot]` 另贡献 24 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 42 次提交涉及 CI 工作流、贡献文档、智能体技能文档及大文本粘贴的中文文案修正。`sogeisetsu/subagent-preset-select` 7 次提交发布两个版本 —— `v2.4.0`（悬浮卡显示完整任务回报并带过期/缺失标记）与 `v3.0.0`（破坏性 UI 变更：悬浮卡收缩为状态行 + 单行摘要，完整报告改为在子会话查看）。`sogeisetsu/opencode-agent-sandbox` 2 次提交新增中文知识条目：吸顶分组滚轮钳位机制与松莪粉皮炖鸡食材辨析。`sogeisetsu/sogeisetsu` 仅收到 24 次自动提交。当天同一仓库连发两版：`v2.4.0` 于 07:45 UTC，`v3.0.0` 于 13:00 UTC。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
+          "tag": "v3.0.0",
+          "summary": "破坏性 UI 变更：子智能体悬浮卡不再展开 task_report 明细（改动、命令、证据、阻塞项、未验证项），仅保留预设行、能力徽章、状态行（含过期/缺失标记）及单行 100 字符上限摘要，配合两行钳位、高度上限与滚动兜底。完整报告仍可通过子会话或会话事件查看。过期与缺失标记保留。需完整退出并重开 DSH 以重载浏览器产物。"
+        },
+        {
+          "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "悬浮卡现显示完整任务回报：摘要、改动、含真实退出码与输出的命令、证据、阻塞项、未验证项。较早轮次标记为「较早一轮，最近一轮未回报」；暴露 `task_report` 却在最近结束一轮未回报的队友标记为「最近一轮未回报」。Host 投影记录每份回报与每次回合结束的 `turn`，并从请求头工具列表检测 `task_report` 可用性，旧会话按日志重建。打包含 lead、worker、reader、researcher、reviewer、verifier、roster-filter、preset-label、pool、task-report 等预设与能力推导。"
+          "summary": "悬浮卡现显示完整任务回报：完整摘要、改动、命令（含真实退出码与输出）、证据、阻塞项、未验证项。新增过期与缺失标记 —— 更早一轮的回报标注「较早一轮，最近一轮未回报」；暴露 task_report 却在最近结束一轮未回报的队友标注「最近一轮未回报」。Host 投影现记录每份回报与每次回合结束的 turn，并从请求头工具列表检测 task_report 可用性；旧会话按日志重建投影。"
         }
       ]
     }
@@ -458,5 +496,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "6c581d67346746a973b51877eecaecf2fc237a07f475b53c80b321839fc28237"
+  "dataHash": "ac4e9a1c1e5767983eaa4aa75b7ad55e8224f814e5956c690a12e3dc2d9f3c1e"
 }
