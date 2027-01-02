@@ -3,7 +3,7 @@
   "windowStart": "2027-01-02T00:00:00+08:00",
   "windowEnd": "2027-01-03T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-02T15:25:06.712Z",
+  "generatedAt": "2027-01-02T16:51:01.530Z",
   "empty": false,
   "totals": {
     "commits": 51,
@@ -299,13 +299,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 26,
+      "automated": 28,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 26,
+  "automatedCommits": 28,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -461,34 +461,34 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "51 own commits plus 26 automated by github-actions[bot]",
-      "summary": "Across four repositories the day produced **51** own commits and 26 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` there were 42 commits adding a zero-dependency PR checks workflow, updating contributing docs with actionable checkout, verification, conventions and PR steps, adding a PR template, documenting the `npm-publish-no-release` skill, correcting a group label weight, adding a sticky group header note, and fixing Chinese copy for large text paste. In `sogeisetsu/subagent-preset-select` 7 commits shipped two releases: `v2.4.0` introduced full task reports in hover cards with stale/missing markers and improved turn tracking, while `v3.0.0` (breaking) compacted hover cards to status, badges and a 100-character summary with scroll fallback, keeping full reports in child sessions. In `sogeisetsu/opencode-agent-sandbox` 2 commits added knowledge entries for a wheel detent mechanism and a chicken recipe comparison. `sogeisetsu/sogeisetsu` had no own commits but recorded the 26 automated commits.",
+      "headline": "51 own commits plus 28 automated by github-actions[bot]",
+      "summary": "Across four repositories the user made **51** commits and github-actions[bot] added 28 automated commits. In `sogeisetsu/dsh-openchamber-plugins` 42 commits introduced a zero-dependency PR checks workflow, tightened contributing docs (actionable checkout/verification/conventions/PR steps, PR template, removed unavailable private reporting channel), added the npm-publish-no-release project skill, corrected a model-picker group label weight to 600, documented sticky group headers with wheel detent, and adjusted Chinese copy for large-text paste. In `sogeisetsu/subagent-preset-select` 7 commits shipped two releases: v2.4.0 added full task reports with stale/missing markers to hover cards and improved turn tracking; v3.0.0 (breaking) collapsed hover cards to a compact status line plus a 100-character summary with height cap and scroll fallback while keeping full reports in child sessions. In `sogeisetsu/opencode-agent-sandbox` 2 commits added Chinese knowledge entries on sticky-group wheel detent mechanics and a chicken-stew recipe comparison. In `sogeisetsu/sogeisetsu` the user had 0 own commits; 28 automated commits came from github-actions[bot].",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v3.0.0",
-          "summary": "Breaking UI change: hover cards now show only preset line, capability badges, status with stale/missing markers, and a one-line summary capped at 100 characters with two-line clamp, height cap and scroll fallback. Full task_report details (changes, commands, evidence, blockers, unverified) are removed from the card but remain available in the child session or session events. Stale and missing report markers are preserved. Requires full DSH restart to reload browser bundle."
+          "summary": "Breaking UI change: hover cards no longer expand task_report details (changes, commands, evidence, blockers, unverified). They now show preset line, capability badges, status line with stale/missing markers, and a single summary line capped at 100 characters with two-line clamp, height cap, and scroll fallback. Full reports remain available in child sessions or session events. Stale/missing markers are preserved."
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "Hover cards now display complete task reports including full summary, changes, commands with real exit codes and output, evidence, blockers and unverified items. Adds stale/missing markers: reports from earlier turns marked \"earlier turn; no report for latest turn\", teammates exposing task_report but not reporting in latest ended turn marked \"no report for latest turn\". Host projections now record turn of each report and turn end, and detect task_report availability from request header tool list; older sessions rebuild projections from logs. No new exports or dependencies; requires full DSH restart for browser bundle."
+          "summary": "Hover cards now display complete task reports: full summary, changes, commands with real exit codes and output, evidence, blockers, and unverified items. Added stale and missing markers based on turn tracking. Host projections record each report's turn and detect task_report availability from request header tool list; older sessions rebuild projections from logs. No new exports or dependencies; requires full DSH restart for browser artifacts."
         }
       ]
     },
     "zh": {
-      "headline": "51 次本人提交，另有 26 次由 github-actions[bot] 自动提交",
-      "summary": "四个仓库共产生 **51** 次本人提交与 26 次 `github-actions[bot]` 自动提交。`sogeisetsu/dsh-openchamber-plugins` 42 次提交：新增零依赖 PR 检查工作流、完善贡献文档的检出/验证/规范/PR 步骤、添加 PR 模板、记录 `npm-publish-no-release` 技能、修正分组标签字重、补充吸顶分组与滚动落点的滚轮钳位说明、修正大文本粘贴的中文文案。`sogeisetsu/subagent-preset-select` 7 次提交发布两个版本：`v2.4.0` 在悬浮卡展示完整任务回报（摘要、改动、命令含退出码输出、证据、阻塞、未验证）并引入过期/缺失标记与更准确的轮次追踪；`v3.0.0`（破坏性）将悬浮卡压缩为预设行、能力徽章、状态行（含过期/缺失标记）与 100 字符截断摘要，完整明细改为在子会话或会话事件查看。`sogeisetsu/opencode-agent-sandbox` 2 次提交收录吸顶分组滚轮钳位机制与松莪粉皮炖鸡食材辨析两份菜谱差异。`sogeisetsu/sogeisetsu` 无本人提交，仅记录 26 次自动提交。",
+      "headline": "51 次本人提交，另有 28 次由 github-actions[bot] 自动提交",
+      "summary": "在四个仓库中，用户共提交 **51** 次，github-actions[bot] 另贡献 28 次自动提交。`sogeisetsu/dsh-openchamber-plugins` 42 次提交：新增零依赖 PR 检查工作流、完善贡献文档（可执行的检出/验证/规范/PR 步骤、PR 模板、移除不可用的私有举报渠道）、加入 npm-publish-no-release 项目技能、修正 model-picker 分组标签权重为 600、记录吸顶分组与滚动落点的滚轮钳位、调整大文本粘贴的中文文案。`sogeisetsu/subagent-preset-select` 7 次提交发布两个版本：v2.4.0 让悬浮卡展示完整任务回报并新增过期/缺失标记与更准确的轮次追踪；v3.0.0（破坏性）将悬浮卡收缩为状态行加 100 字符摘要（两行钳位、高度上限、滚动兜底），完整报告保留在子会话或会话事件中。`sogeisetsu/opencode-agent-sandbox` 2 次提交新增中文知识条目：吸顶分组滚轮钳位机制、松莪粉皮炖鸡食材辨析与两份菜谱差异。`sogeisetsu/sogeisetsu` 本人 0 次提交，28 次自动提交来自 github-actions[bot]。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v3.0.0",
-          "summary": "破坏性 UI 变更：悬浮卡仅保留预设行、能力徽章、状态行（含过期/缺失标记）与单行 100 字符截断摘要（两行钳位、高度上限、滚动兜底）。完整 task_report 明细（改动、命令、证据、阻塞、未验证）从卡片移除，但仍可在子会话或会话事件中查看。保留过期与缺失回报标记。需完整退出并重开 DSH 以重载浏览器产物。"
+          "summary": "破坏性 UI 变更：悬浮卡不再展开 task_report 明细（改动、命令、证据、阻塞、未验证），仅保留预设行、能力徽章、带过期/缺失标记的状态行、单行 100 字符摘要（两行钳位、高度上限、滚动兜底）。完整报告仍可在子会话或会话事件中查看。过期/缺失标记保留。需完整重启 DSH 以重载浏览器产物。"
         },
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "悬浮卡现显示完整任务回报：完整摘要、改动、命令（含真实退出码与输出）、证据、阻塞项、未验证项。新增过期/缺失标记：更早一轮回报标注「较早一轮，最近一轮未回报」；暴露 task_report 却在最近结束一轮未回报的队友标注「最近一轮未回报」。Host 投影记录每份回报与每次回合结束的 turn，并从请求头工具列表检测 task_report 可用性；旧会话按日志重建投影。无新增导出或依赖；浏览器产物需完整重启 DSH 更新。"
+          "summary": "悬浮卡现显示完整任务回报：完整摘要、改动、含真实退出码与输出的命令、证据、阻塞项、未验证项。新增过期与缺失标记，基于轮次追踪。Host 投影记录每份回报的 turn 并从请求头工具列表检测 task_report 可用性；旧会话按日志重建投影。无新导出或依赖；浏览器产物需完整重启 DSH 更新。"
         }
       ]
     }
@@ -496,5 +496,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "82efe525050b8e39ff484ad72833fed81e3d61bb8161fe5d773ebed30b64dc19"
+  "dataHash": "10d67e50e0338338554ac5e2c438543a0790cd5718c5a8664bb79cd27ab6579a"
 }
