@@ -3,10 +3,10 @@
   "windowStart": "2027-01-02T00:00:00+08:00",
   "windowEnd": "2027-01-03T00:00:00+08:00",
   "username": "sogeisetsu",
-  "generatedAt": "2027-01-02T10:51:07.042Z",
+  "generatedAt": "2027-01-02T12:51:11.395Z",
   "empty": false,
   "totals": {
-    "commits": 40,
+    "commits": 47,
     "prs": 0,
     "issues": 0,
     "reviews": 0
@@ -14,9 +14,44 @@
   "commits": [
     {
       "repo": "sogeisetsu/dsh-openchamber-plugins",
-      "count": 35,
+      "count": 42,
       "own": true,
       "messages": [
+        {
+          "sha": "36c701b9d0b8a281e09d5efbcb9cddf54cb63cf7",
+          "message": "ci(pr): add zero-dependency PR checks workflow",
+          "ts": "2027-01-02T12:19:20Z"
+        },
+        {
+          "sha": "bfe450bd03927f6e1298d5812c8005b2900c4f23",
+          "message": "docs(contributing): avoid claiming an unavailable private reporting channel",
+          "ts": "2027-01-02T12:07:33Z"
+        },
+        {
+          "sha": "42f599b65510a21f7dbcc9877c0069d17b8795c6",
+          "message": "docs(contributing): make checkout, verification, conventions, and PR steps actionable",
+          "ts": "2027-01-02T12:04:48Z"
+        },
+        {
+          "sha": "7b93c0de2dddab470be2ad114648dbd6947f280c",
+          "message": "docs(contributing): add PR workflow and pull request template",
+          "ts": "2027-01-02T11:58:40Z"
+        },
+        {
+          "sha": "4be28f71fe9da9ae4bbcfdf2df3794bf75cd3da7",
+          "message": "docs(agents): list npm-publish-no-release in project skills",
+          "ts": "2027-01-02T11:49:30Z"
+        },
+        {
+          "sha": "0ca486213d368d226233310777d113acea364d28",
+          "message": "docs(npm-publish): apply review fixes to npm-publish-no-release skill",
+          "ts": "2027-01-02T11:49:21Z"
+        },
+        {
+          "sha": "b84fdb4f665f35ddd61ed621bcf337056592f535",
+          "message": "docs(npm-publish): add npm-publish-no-release project skill",
+          "ts": "2027-01-02T11:41:13Z"
+        },
         {
           "sha": "9e8efb260c0de5281c9db877503b2e2b698073fb",
           "message": "docs(model-picker): correct group label weight to 600",
@@ -244,13 +279,13 @@
       "count": 0,
       "own": true,
       "messages": [],
-      "automated": 20,
+      "automated": 22,
       "automatedBots": [
         "github-actions[bot]"
       ]
     }
   ],
-  "automatedCommits": 20,
+  "automatedCommits": 22,
   "pullRequests": [],
   "reviews": [],
   "issues": [],
@@ -398,24 +433,24 @@
   "discussions": [],
   "ai": {
     "en": {
-      "headline": "40 own commits plus 20 automated by github-actions[bot] across 4 repos",
-      "summary": "The day produced **40** own commits and 20 automated commits by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` (35 commits), changes covered documentation fixes for model-picker group label weight, sticky-headers wheel detent notes, large-text-paste Chinese copy and tooltip wording, dsh-style-switcher changelog for 1.20.0, IBM and OpenCode Chinese slogan updates, per-look localized hero slogans, and selection-tools quote dividers on unclamped bubbles. In `sogeisetsu/subagent-preset-select` (3 commits), a release chore for v2.4.0 was cut, live report hover-card acceptance was documented, and full task reports with freshness markers were added to the hover card. In `sogeisetsu/opencode-agent-sandbox` (2 commits), knowledge docs were added for sticky group scrolling wheel detent mechanics and a culinary comparison of two chicken recipes. The `sogeisetsu/sogeisetsu` repo received only the 20 automated commits. A release `v2.4.0` was published for `sogeisetsu/subagent-preset-select`.",
+      "headline": "47 own commits plus 22 automated by github-actions[bot]",
+      "summary": "Across four repositories the user authored **47 commits** and bots added **22 automated commits** by `github-actions[bot]`. In `sogeisetsu/dsh-openchamber-plugins` there were **42 commits** tightening CI and documentation: a zero-dependency PR checks workflow was added, contributing guides were rewritten to make checkout, verification, conventions and PR steps actionable, a PR template was introduced, the `npm-publish-no-release` skill was documented, and several Chinese copy fixes were applied. `sogeisetsu/subagent-preset-select` received **3 commits** — a release chore for `v2.4.0`, a note recording live hover-card acceptance, and a feature showing full task reports with freshness markers in the hover card. `sogeisetsu/opencode-agent-sandbox` got **2 commits** adding Chinese knowledge entries about sticky group headers with wheel detents and a chicken-stew recipe comparison. The profile repo `sogeisetsu/sogeisetsu` had no user commits but **22 automated commits** from `github-actions[bot]`. A release `v2.4.0` was published for `sogeisetsu/subagent-preset-select` with complete task reports in hover cards, stale/missing turn markers, and improved turn tracking; it bundles presets for lead, worker, reader, researcher, reviewer and verifier roles and requires DSH `>=0.4.0-rc.1`.",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "The hover card for subagents now displays the complete task report including full summary, changes, commands with real exit codes and output, evidence, blockers, and unverified items. Stale and missing markers were added: reports from earlier turns are labeled \"earlier turn; no report for the latest turn\", and teammates exposing `task_report` but not reporting in the latest ended turn are marked \"no report for the latest turn\". Turn tracking was improved by recording each report's turn and detecting `task_report` availability from request header tool lists; older sessions rebuild projections from logs. The bundle includes updated presets for lead, worker, reader, researcher, reviewer, verifier, roster-filter, preset-label, pool, task-report, and capabilities, with no new exports or dependencies."
+          "summary": "The hover card now displays the full task report including summary, changes, commands with real exit codes and output, evidence, blockers and unverified items. Reports from earlier turns are marked \"earlier turn; no report for the latest turn\"; teammates exposing `task_report` but silent in the latest ended turn are marked \"no report for the latest turn\". Host projections record each report's `turn` and detect `task_report` availability from request headers, rebuilding older sessions from logs. The bundle contains presets for lead, worker, reader, researcher, reviewer, verifier, roster-filter, preset-label, pool and task-report, plus capability inference."
         }
       ]
     },
     "zh": {
-      "headline": "40 次本人提交，另有 20 次由 github-actions[bot] 自动提交，涉及 4 个仓库",
-      "summary": "当天产出 **40** 次本人提交，另有 20 次由 `github-actions[bot]` 自动提交。在 `sogeisetsu/dsh-openchamber-plugins`（35 次提交）中，修正了 model-picker 分组标签字重、sticky-headers 滚轮钳位说明、large-text-paste 中文文案与工具提示、dsh-style-switcher 1.20.0 更新日志、IBM 与 OpenCode 中文口号、按外观本地化的 Hero 口号，以及 selection-tools 未钳位气泡上的引用分隔线。在 `sogeisetsu/subagent-preset-select`（3 次提交）中，发布了 v2.4.0 版本，记录了悬浮卡完整任务回报的验收，并在悬浮卡中展示完整任务回报与新鲜度标记。在 `sogeisetsu/opencode-agent-sandbox`（2 次提交）中，新增了吸顶分组与滚动落点滚轮钳位机制、松莪粉皮炖鸡食材辨析与两份菜谱差异的知识文档。`sogeisetsu/sogeisetsu` 仅收到 20 次自动提交。`sogeisetsu/subagent-preset-select` 发布了 v2.4.0 版本。",
+      "headline": "47 次本人提交，另有 22 次由 github-actions[bot] 自动提交",
+      "summary": "在四个仓库中，用户共提交 **47 次**，机器人 `github-actions[bot]` 另产生 **22 次自动提交**。`sogeisetsu/dsh-openchamber-plugins` 有 **42 次提交**，完善 CI 与文档：新增零依赖 PR 检查工作流，重写贡献指南使检出、验证、规范与 PR 步骤可落地，引入 PR 模板，记录 `npm-publish-no-release` 技能，并修正多处中文文案。`sogeisetsu/subagent-preset-select` 有 **3 次提交** —— `v2.4.0` 发布例行提交、记录悬浮卡实测通过、新增在悬浮卡展示完整任务回报与新鲜度标记。`sogeisetsu/opencode-agent-sandbox` 有 **2 次提交**，新增吸顶分组与滚轮钳位机制、松莪粉皮炖鸡食材辨析两篇中文知识条目。个人主页仓库 `sogeisetsu/sogeisetsu` 无本人提交，仅 **22 次自动提交** 来自 `github-actions[bot]`。`sogeisetsu/subagent-preset-select` 发布 `v2.4.0`：悬浮卡现显示完整任务回报（摘要、改动、含退出码与输出的命令、证据、阻塞项、未验证项），较早轮次与最近一轮未回报分别标记，Host 投影按 `turn` 记录并从请求头工具列表检测 `task_report` 可用性；打包含 lead/worker/reader/researcher/reviewer/verifier 等预设，需 DSH `>=0.4.0-rc.1`，升级无需改配置，浏览器产物需完整重启 DSH。",
       "releaseNotes": [
         {
           "repo": "sogeisetsu/subagent-preset-select",
           "tag": "v2.4.0",
-          "summary": "子智能体悬浮卡现在显示完整任务回报，包含完整摘要、改动、命令（含真实退出码与输出）、证据、阻塞项和未验证项。新增过期与缺失标记：来自更早一轮的回报标注「较早一轮，最近一轮未回报」；暴露 `task_report` 工具却在最近结束的一轮未回报的队友标注「最近一轮未回报」。回报轮次追踪更准确：Host 投影记录每份回报和每次回合结束的 `turn`，并从请求头工具列表检测 `task_report` 可用性；旧会话按日志重建投影。打包包含 lead、worker、reader、researcher、reviewer、verifier、roster-filter、preset-label、pool、task-report、capabilities 等预设的更新，无新增导出或依赖。"
+          "summary": "悬浮卡现显示完整任务回报：摘要、改动、含真实退出码与输出的命令、证据、阻塞项、未验证项。较早轮次标记为「较早一轮，最近一轮未回报」；暴露 `task_report` 却在最近结束一轮未回报的队友标记为「最近一轮未回报」。Host 投影记录每份回报与每次回合结束的 `turn`，并从请求头工具列表检测 `task_report` 可用性，旧会话按日志重建。打包含 lead、worker、reader、researcher、reviewer、verifier、roster-filter、preset-label、pool、task-report 等预设与能力推导。"
         }
       ]
     }
@@ -423,5 +458,5 @@
   "aiProvider": "nvidia-nemotron-ultra",
   "aiModel": "nvidia/nemotron-3-ultra-550b-a55b",
   "aiFailure": null,
-  "dataHash": "90895bdb4af83b8962177c3c9f8d7296dd95055f3cfd55b09117d425475fb029"
+  "dataHash": "6c581d67346746a973b51877eecaecf2fc237a07f475b53c80b321839fc28237"
 }
